@@ -648,16 +648,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 22\" FHD Monitor",
-    "spec": "22\" screen",
-    "price": "R3 034",
-    "price_n": 3034,
-    "sku": "9U5A2AA",
-    "handle": "hp-series-3-pro-22-fhd-monitor",
-    "url": "/products/hp-series-3-pro-22-fhd-monitor",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
+    "brand": "Acer",
+    "title": "Acer PM161QT 15.6\" FHD Monitor (UM.ZP1EE.009)",
+    "spec": "15.6\" screen",
+    "price": "R2 832",
+    "price_n": 2832,
+    "sku": "UM.ZP1EE.009",
+    "handle": "acer-monitor-commercial-pm161qt-black-flat-15-6-ips-response-time-6ms-resolution-1920x1080-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-60hz-interface-hdmi-1-4-2type-c-speaker-yes",
+    "url": "/products/acer-monitor-commercial-pm161qt-black-flat-15-6-ips-response-time-6ms-resolution-1920x1080-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-60hz-interface-hdmi-1-4-2type-c-speaker-yes",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.ZP1EE.009_default.png"
    },
    {
     "brand": "Xiaomi",
@@ -769,28 +769,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 322pv 21.45\" FHD 100Hz 5ms LED VA Monitor",
-    "spec": "45\" screen",
-    "price": "R2 517",
-    "price_n": 2517,
-    "sku": "HP-9U5A2AA",
-    "handle": "hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "url": "/products/hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "qty": 50,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
+    "brand": "MSI",
+    "title": "MSI MAG 255F E20 25\" FHD 200Hz Rapid IPS Gaming Monitor",
+    "spec": "25\" screen",
+    "price": "R2 467",
+    "price_n": 2467,
+    "sku": "MAG 255F E20",
+    "handle": "msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "url": "/products/msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/MAG-255F-E20_MSI-MAG-255F-E20-25-inch-FHD-200Hz-IPS-Gaming-Monitor-Black_wr_01a.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
+    "brand": "Samsung",
+    "title": "Samsung Odyssey G5 Gaming 27\" QHD Monitor (LS27FG530EUXEN)",
     "spec": "27\" screen",
-    "price": "R4 240",
-    "price_n": 4240,
-    "sku": "ELA6556EU",
-    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 106,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
+    "price": "R4 406",
+    "price_n": 4406,
+    "sku": "LS27FG530EUXEN",
+    "handle": "samsung-odyssey-g5-gaming-flat-27-display-ips-response-1ms-mprt-ar-16-09-resolution-2560x1440-qhd-rr-200hz-hdmi-x2-dp-headphone-speaker-no-power-supply-external-tilt-yes-swivel-no-pivot-no-height",
+    "url": "/products/samsung-odyssey-g5-gaming-flat-27-display-ips-response-1ms-mprt-ar-16-09-resolution-2560x1440-qhd-rr-200hz-hdmi-x2-dp-headphone-speaker-no-power-supply-external-tilt-yes-swivel-no-pivot-no-height",
+    "qty": 19,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27FG530EUXEN_default.jpg"
    },
    {
     "brand": "Asus",
@@ -3106,6 +3106,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-28T19:01:16Z",
+ "generated": "2026-11-28T20:01:15Z",
  "v": 3
 }
