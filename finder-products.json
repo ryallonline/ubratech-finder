@@ -91,7 +91,7 @@
     "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "qty": 118,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/X/1/X1504VAP_I382BL0W_a78d.jpg"
+    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
     "brand": "Acer",
@@ -140,20 +140,20 @@
     "sku": "PV15250_RPLU_002_M_HOM",
     "handle": "dell-pro-15-essential-pv15250-i7-1355u-intel-rpl-p-u15-i7-8-layer-pcb-15-6-non-touch-fhd-120hz-wva-ips-anti-glare-250-nit-16gb-ddr5-4400-mt-s-512-gb-m-2-pcie-nvme-ssd-intel-uhd-graphics-fingerprint",
     "url": "/products/dell-pro-15-essential-pv15250-i7-1355u-intel-rpl-p-u15-i7-8-layer-pcb-15-6-non-touch-fhd-120hz-wva-ips-anti-glare-250-nit-16gb-ddr5-4400-mt-s-512-gb-m-2-pcie-nvme-ssd-intel-uhd-graphics-fingerprint",
-    "qty": 32,
+    "qty": 30,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP Probook 4 14\" Ryzen-R7 16GB 512GB Win 11 Pro Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R29 662",
-    "price_n": 29662,
-    "sku": "E40XQET",
-    "handle": "hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__77__5e45.png"
+    "title": "HP Probook 4 G2a 16\" Ryzen-7-250 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 7 · 16\" screen · 16GB RAM",
+    "price": "R29 660",
+    "price_n": 29660,
+    "sku": "E40X3ET",
+    "handle": "hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
    },
    {
     "brand": "Dell",
@@ -250,7 +250,7 @@
     "price": "R20 147",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg"
    },
    {
@@ -286,7 +286,7 @@
     "sku": "PCB_CUBE_I58G_HOME_V2",
     "handle": "pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
     "url": "/products/pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
-    "qty": 32,
+    "qty": 31,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_CUBE_I58G_HOME_V2_PCBuilder-CUBE-Intel-i5-1235U-8GB-DDR4-512GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
@@ -310,7 +310,7 @@
     "price": "R20 147",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg"
    },
    {
@@ -392,7 +392,7 @@
     "sku": "BTO104_QCT1250_EMEA",
     "handle": "dell-pro-tower-qct1250-intel-core-ultra-5-235-13-tops-14-cores-up-to-5-0-ghz-8gb-1x8gb-5600mt-s-ddr5-512gb-ssd-pcie-integrated-graphics-dell-kb216-multimedia-usb-keyboard-no-mouse-included-180w-power",
     "url": "/products/dell-pro-tower-qct1250-intel-core-ultra-5-235-13-tops-14-cores-up-to-5-0-ghz-8gb-1x8gb-5600mt-s-ddr5-512gb-ssd-pcie-integrated-graphics-dell-kb216-multimedia-usb-keyboard-no-mouse-included-180w-power",
-    "qty": 14,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO104_QCT1250_EMEA_default.jpg"
    },
    {
@@ -409,15 +409,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-intel-core-ultra-7-265-13-tops-up-to-5-3-ghz-16gb-1x16gb-5600mt-s-ddr5-512gb-ssd-tlc-integrated-graphics-no-wi-fi-bluetooth-dell-kb216-multimedia-usb-keyboard-dell-ms116-optical",
-    "url": "/products/dell-pro-slim-qcs1250-intel-core-ultra-7-265-13-tops-up-to-5-3-ghz-16gb-1x16gb-5600mt-s-ddr5-512gb-ssd-tlc-integrated-graphics-no-wi-fi-bluetooth-dell-kb216-multimedia-usb-keyboard-dell-ms116-optical",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell 27 AIO EC27250 25 06 2025:Intel Desktop PC — 1TB SSD (EC27250_RPLU-R_008S)",
+    "spec": "1TB SSD",
+    "price": "R39 160",
+    "price_n": 39160,
+    "sku": "EC27250_RPLU-R_008S",
+    "handle": "dell-27-aio-ec27250-25-06-2025-intel-core-7-150u-12mb-cache-up-to-5-4-ghz-27-fhd-touch-1920x1080-16g-5200mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-intel-grapphics-camera-mic-5mp-ir-tilt-cam-intel-dual-band",
+    "url": "/products/dell-27-aio-ec27250-25-06-2025-intel-core-7-150u-12mb-cache-up-to-5-4-ghz-27-fhd-touch-1920x1080-16g-5200mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-intel-grapphics-camera-mic-5mp-ir-tilt-cam-intel-dual-band",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/EC27250_RPLU-R_008S_default.jpg"
    },
    {
     "brand": "Dell",
@@ -741,7 +741,7 @@
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 52,
+    "qty": 50,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
@@ -854,7 +854,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 279,
+    "qty": 278,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -911,8 +911,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 643",
-    "price_n": 1643,
+    "price": "R1 655",
+    "price_n": 1655,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -974,8 +974,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 643",
-    "price_n": 1643,
+    "price": "R1 655",
+    "price_n": 1655,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -1623,7 +1623,7 @@
     "sku": "CM219-70336",
     "handle": "ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
     "url": "/products/ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
-    "qty": 213,
+    "qty": 205,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/cm219-70336-wr-01a.jpg"
    },
    {
@@ -1678,18 +1678,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon H889W SPECTRA PRO Over-Ear Wireless Headphones - White",
-    "spec": "Headsets",
-    "price": "R740",
-    "price_n": 740,
-    "sku": "RD-H889WG",
-    "handle": "redragon-h889w-spectra-pro-over-ear-wireless-headphones-white",
-    "url": "/products/redragon-h889w-spectra-pro-over-ear-wireless-headphones-white",
-    "qty": 47,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889WG_Redragon-H889W-SPECTRA-PRO-Over-Ear-Wireless-Headphones-White_wr_01a.jpg"
-   },
-   {
     "brand": "Logitech",
     "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
     "spec": "Headsets",
@@ -1710,7 +1698,7 @@
     "sku": "7Y8G4AA",
     "handle": "hp-poly-vfree-60-cb-earbuds-bt700c-tschc",
     "url": "/products/hp-poly-vfree-60-cb-earbuds-bt700c-tschc",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/7Y8G4AA_default.png"
    }
   ],
@@ -1742,27 +1730,27 @@
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
-    "spec": "16 ports",
-    "price": "R364",
-    "price_n": 364,
-    "sku": "TL-SF1016D",
-    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
-    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
+    "title": "TP-Link 5 Port Gigabit Smart Switch",
+    "spec": "5 ports",
+    "price": "R326",
+    "price_n": 326,
+    "sku": "TL-SG105E",
+    "handle": "tp-link-5-port-gigabit-smart-switch",
+    "url": "/products/tp-link-5-port-gigabit-smart-switch",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SG105E_ef37.jpg"
    },
    {
-    "brand": "Hikvision",
-    "title": "Hikvision 4 Port Gigabit Smart Managed Industrial Solar PoE Switch",
-    "spec": "4 ports",
-    "price": "R2 426",
-    "price_n": 2426,
-    "sku": "DS-3T1506HP-EI-UPS",
-    "handle": "hikvision-4-port-gigabit-smart-managed-industrial-solar-poe-switch",
-    "url": "/products/hikvision-4-port-gigabit-smart-managed-industrial-solar-poe-switch",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__1__0e1c.png"
+    "brand": "Huawei",
+    "title": "Huawei S310 24P4S 24-Ports POE Switch",
+    "spec": "Networking And Wireless",
+    "price": "R3 776",
+    "price_n": 3776,
+    "sku": "98012201",
+    "handle": "huawei-s310-24p4s-24-ports-poe-switch",
+    "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
+    "qty": 169,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
    },
    {
     "brand": "Huawei",
@@ -1791,17 +1779,17 @@
     "enquiry": true
    },
    {
-    "brand": "BDCOM",
-    "title": "BDCOM 48 Port Gigabit SFP - Switch - Dual PSU optional",
-    "spec": "Managed - Layer 3, 48 GBE auto-adaptive SFP ports, 4 Combo GBE ports, ",
-    "price": "R21 263",
-    "price_n": 21263,
-    "uid": "UT-6545C37E",
-    "pn": "S3756F",
-    "handle": "bdcom-48-port-gigabit-sfp-switch-dual-psu-optional",
-    "url": "/pages/bdcom-48-port-gigabit-sfp-switch-dual-psu-optional",
+    "brand": "Ubiquiti",
+    "title": "Ubiquiti UniFi Pro HD 24 Port PoE Switch 600W",
+    "spec": "1.3\" touch LCM; 22 x 2.5Gbps ; 4 x 10G SFP+; 2 x 10Gbps, Etherlighting",
+    "price": "R24 003",
+    "price_n": 24003,
+    "uid": "UT-5D8B1490",
+    "pn": "USW-Pro-HD-24-PoE",
+    "handle": "ubiquiti-unifi-pro-hd-24-port-poe-switch-600w-usw-pro-hd-24-poe",
+    "url": "/pages/ubiquiti-unifi-pro-hd-24-port-poe-switch-600w-usw-pro-hd-24-poe",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/5/6/156.jpg",
+    "image": "https://miro.co.za/img/p/1/6/2/2/2/16222.jpg",
     "enquiry": true
    }
   ],
@@ -1830,17 +1818,17 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
    },
    {
-    "brand": "Acconet",
-    "title": "Acconet 4U Unassembled Fixed Wall Mount Box 450mm",
-    "spec": "Flat Pack, Glass Door",
-    "price": "R1 300",
-    "price_n": 1300,
-    "uid": "UT-89D2D16A",
-    "pn": "WS3-6404",
-    "handle": "acconet-4u-unassembled-fixed-wall-mount-box-450mm",
-    "url": "/pages/acconet-4u-unassembled-fixed-wall-mount-box-450mm",
+    "brand": "Ubiquiti",
+    "title": "Ubiquiti 24-Port Blank Keystone Patch Panel",
+    "spec": "1U 24-port blank patch panel, cable management bar, Ideal for keystone",
+    "price": "R715",
+    "price_n": 715,
+    "uid": "UT-D5C2D3D5",
+    "pn": "UACC-Rack-Panel-Patch-Blank-24",
+    "handle": "ubiquiti-24-port-blank-keystone-patch-panel-uacc-rack-panel-patch-blank-24",
+    "url": "/pages/ubiquiti-24-port-blank-keystone-patch-panel-uacc-rack-panel-patch-blank-24",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/3/4/2/6/13426.jpg",
+    "image": "https://miro.co.za/img/p/1/9/8/1/7/19817.jpg",
     "enquiry": true
    },
    {
@@ -1905,7 +1893,7 @@
     "sku": "ST4000NT001",
     "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
     "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "qty": 19,
+    "qty": 18,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
    },
    {
@@ -2028,7 +2016,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 279,
+    "qty": 278,
     "sku": "GU30WPRO"
    },
    {
@@ -2163,7 +2151,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 180,
+    "qty": 175,
     "sku": "QBH4261GL"
    },
    {
@@ -2191,15 +2179,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
+    "title": "REDRAGON Over-Ear AURORA Gaming Headset - White",
     "spec": "Headsets",
-    "price": "R573",
-    "price_n": 573,
-    "sku": "RD-H894",
-    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
-    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 150,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
+    "price": "R578",
+    "price_n": 578,
+    "sku": "RD-H376WG",
+    "handle": "redragon-over-ear-aurora-gaming-headset-white",
+    "url": "/products/redragon-over-ear-aurora-gaming-headset-white",
+    "qty": 113,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-H376WG_REDRAGON-OVER-EAR-AURORA-WH_wr_01.jpg"
    },
    {
     "brand": "Nearity",
@@ -2262,16 +2250,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
+    "brand": "Ugreen",
+    "title": "UGREEN Bluetooth 6.0 USB Adapter",
     "spec": "Cables And Adapters",
     "price": "R126",
     "price_n": 126,
-    "sku": "GCPCDP18",
-    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "qty": 115,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
+    "sku": "CM748-75073",
+    "handle": "ugreen-bluetooth-6-0-usb-adapter",
+    "url": "/products/ugreen-bluetooth-6-0-usb-adapter",
+    "qty": 197,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM748-75073_UGREEN-Bluetooth-6.0-USB-Adapter_hr01.jpeg"
    },
    {
     "brand": "TP-Link",
@@ -2307,7 +2295,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 42,
+    "qty": 41,
     "sku": "920-008685"
    },
    {
@@ -2331,7 +2319,7 @@
     "sku": "920-007931",
     "handle": "logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
     "url": "/products/logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
-    "qty": 73,
+    "qty": 68,
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-007931_default.jpg"
    },
    {
@@ -2407,7 +2395,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 75,
+    "qty": 73,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -2664,31 +2652,31 @@
  },
  "wifi_ap": [
   {
-   "brand": "Ubiquiti",
-   "title": "Ubiquiti UniFi U7 Pro Wall Paintable Flush Mount",
-   "spec": "WIRELESS ACCESS POINTS",
-   "price": "R888",
-   "price_n": 888,
-   "uid": "UT-44881DCA",
-   "pn": "UACC-U7-Pro-Wall-FM",
-   "handle": "ubiquiti-unifi-u7-pro-wall-paintable-flush-mount-uacc-u7-pro-wall-fm",
-   "url": "/pages/ubiquiti-unifi-u7-pro-wall-paintable-flush-mount-uacc-u7-pro-wall-fm",
+   "brand": "MikroTik",
+   "title": "MikroTik mAP 2nD - 2.4GHz mini Indoor AP/CPE",
+   "spec": "650MHz CPU, 64MB RAM, 802.11b/g/n dual chain, 2 x 10/100 LAN, RouterOS",
+   "price": "R884",
+   "price_n": 884,
+   "uid": "UT-4E6A680B",
+   "pn": "RBmAP2nD",
+   "handle": "mikrotik-map-2nd-2-4ghz-mini-indoor-ap-cpe",
+   "url": "/pages/mikrotik-map-2nd-2-4ghz-mini-indoor-ap-cpe",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/4/0/9/6/14096.jpg",
+   "image": "https://miro.co.za/img/p/4/8/3/1/4831.jpg",
    "enquiry": true
   },
   {
-   "brand": "Grandstream",
-   "title": "Grandstream Enterprise in-Wall WiFi 5 Wave 2 Indoor Access Point",
-   "spec": "2.03Gbps, 5GHz 4x4 MU-MIMO,2GHz 2x2 MIMO,Embedded control",
-   "price": "R1 399",
-   "price_n": 1399,
-   "uid": "UT-75A223AE",
-   "pn": "GWN7624",
-   "handle": "grandstream-enterprise-in-wall-wifi-5-wave-2-indoor-access-point-gwn7624",
-   "url": "/pages/grandstream-enterprise-in-wall-wifi-5-wave-2-indoor-access-point-gwn7624",
+   "brand": "Teltonika",
+   "title": "Teltonika Wi-Fi 4 Industrial Wireless Access Point",
+   "spec": "Wi-Fi Mesh, Fast Roaming, 2x RJ45 ports (10/100), Integrated Din Rail ",
+   "price": "R1 389",
+   "price_n": 1389,
+   "uid": "UT-6C8D50BD",
+   "pn": "DAP140000000",
+   "handle": "teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
+   "url": "/pages/teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/5/8/3/3/15833.jpg",
+   "image": "https://miro.co.za/img/p/1/6/3/9/2/16392.jpg",
    "enquiry": true
   },
   {
@@ -2782,8 +2770,8 @@
     "brand": "MikroTik",
     "title": "MikroTik Cloud Core 16 Port Gigabit 2SFP+ Passive Cooling Router · MT-RBCCR2004-16G-2S+PC",
     "spec": "4 x 1.2GHz CPU, 4GB RAM, 128MB NAND storage, RouterOS v7 L6",
-    "price": "R8 765",
-    "price_n": 8765,
+    "price": "R8 737",
+    "price_n": 8737,
     "uid": "UT-362B4A65",
     "pn": "CCR2004-16G-2S+PC",
     "handle": "mikrotik-cloud-core-16-port-gigabit-2sfp-passive-cooling-router-mt-rbccr2004-16g-2s-pc",
@@ -2810,24 +2798,24 @@
    },
    {
     "brand": "BDCOM",
-    "title": "BDCOM 16 Port Gigabit PoE Switch",
-    "spec": "Managed - 16 x GB PoE Ports and 4 x SFP Ports, Layer 2",
-    "price": "R5 791",
-    "price_n": 5791,
-    "uid": "UT-8144DA6B",
-    "pn": "S2520-P",
-    "handle": "bdcom-16-port-gigabit-poe-switch",
-    "url": "/pages/bdcom-16-port-gigabit-poe-switch",
+    "title": "BDCOM 24 Port Managed Gigabit PoE Switch",
+    "spec": "Managed - 370W Power Budget, 24 x GB PoE Ports and 4 x SFP Ports, Laye",
+    "price": "R6 097",
+    "price_n": 6097,
+    "uid": "UT-E20B43F7",
+    "pn": "S2528P",
+    "handle": "bdcom-24-port-managed-gigabit-poe-switch",
+    "url": "/pages/bdcom-24-port-managed-gigabit-poe-switch",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/8/4/6/3/8463.jpg",
+    "image": "https://miro.co.za/img/p/3/8/1/4/3814.jpg",
     "enquiry": true
    },
    {
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi 24 Port Gigabit 16 PoE 95W Switch 2SFP",
     "spec": "16 x 802.3at PoE+ ports. 2 x SFP ports. 95W total PoE availability",
-    "price": "R9 188",
-    "price_n": 9188,
+    "price": "R9 159",
+    "price_n": 9159,
     "uid": "UT-9C89402D",
     "pn": "USW-24-POE",
     "handle": "ubiquiti-unifi-24-port-gigabit-16-poe-95w-switch-2sfp-usw-24-poe",
@@ -2839,17 +2827,17 @@
   ],
   "wifi": [
    {
-    "brand": "Grandstream",
-    "title": "Grandstream Enterprise WiFi 6 Indoor Access Point",
-    "spec": "3Gbps, 2×2:2 2.4G, 3×3:2 5G, 1x GbE, 256 client devices, Embedded Cont",
-    "price": "R1 200",
-    "price_n": 1200,
-    "uid": "UT-8D6FBEBE",
-    "pn": "GWN7660E",
-    "handle": "grandstream-enterprise-wifi-6-indoor-access-point-gwn7660e",
-    "url": "/pages/grandstream-enterprise-wifi-6-indoor-access-point-gwn7660e",
+    "brand": "TP-Link Omada",
+    "title": "TP-Link AC1750 Ceiling Mount Dual-Band Access Point",
+    "spec": "450Mbps at 2.4GHz+1300Mbps at 5GHz, 2 x Gb LAN, 802.3at PoE Supported,",
+    "price": "R1 439",
+    "price_n": 1439,
+    "uid": "UT-5BDF31FC",
+    "pn": "EAP245",
+    "handle": "tp-link-ac1750-ceiling-mount-dual-band-access-point-tp-eap245",
+    "url": "/pages/tp-link-ac1750-ceiling-mount-dual-band-access-point-tp-eap245",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/8/7/6/8/18768.jpg",
+    "image": "https://miro.co.za/img/p/1/5/8/2/1582.jpg",
     "enquiry": true
    },
    {
@@ -2870,8 +2858,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi Wi-Fi 7 Pro XGS Indoor Access Point",
     "spec": "POE++, No PoE Injector included, 8 Spatial Streams, 500+ connected dev",
-    "price": "R7 377",
-    "price_n": 7377,
+    "price": "R7 343",
+    "price_n": 7343,
     "uid": "UT-EA187C13",
     "pn": "U7-Pro-XGS",
     "handle": "ubiquiti-unifi-wi-fi-7-pro-xgs-indoor-access-point-u7-pro-xgs",
@@ -3083,6 +3071,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-30T13:01:50Z",
+ "generated": "2026-11-30T14:01:35Z",
  "v": 3
 }
