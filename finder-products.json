@@ -156,16 +156,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Elitebook 8 G2i 14\" Core-i5 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Core i5 · 14\" screen · 16GB RAM",
-    "price": "R42 371",
-    "price_n": 42371,
-    "sku": "DS9B9ET",
-    "handle": "hp-elitebook-8-g2i-14-core-i5-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-elitebook-8-g2i-14-core-i5-16gb-512gb-win-11-pro-notebook",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__79__7ec4.png"
+    "brand": "Dell",
+    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB (BTO211_PB16250_EMEA)",
+    "spec": "Core Ultra 7",
+    "price": "R42 433",
+    "price_n": 42433,
+    "sku": "BTO211_PB16250_EMEA",
+    "handle": "dell-pro-16-plus-intel-core-ultra-7-266v-vpro-48-tops-npu-8-cores-up-to-5-0-ghz-16-gb-lpddr5x-8533-mt-s-dual-channel-onboard-512gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-7-266v-vpro",
+    "url": "/products/dell-pro-16-plus-intel-core-ultra-7-266v-vpro-48-tops-npu-8-cores-up-to-5-0-ghz-16-gb-lpddr5x-8533-mt-s-dual-channel-onboard-512gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-7-266v-vpro",
+    "qty": 72,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -619,7 +619,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 35,
+    "qty": 33,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -718,7 +718,7 @@
     "sku": "PA32QCV",
     "handle": "asus-proart-ips-32-6k-60hz-monitor-with-usb-type-c-96w-pd",
     "url": "/products/asus-proart-ips-32-6k-60hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 10,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA32QCV_Asus_ProArt_IPS_32_6K_60Hz_Monitor_with__wr_02.jpg"
    }
   ],
@@ -802,7 +802,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 35,
+    "qty": 33,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -815,7 +815,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 88,
+    "qty": 87,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -879,7 +879,7 @@
     "sku": "GUP60W",
     "handle": "gizzu-60w-65wh-17600mah-mini-poe-dc-ups-lithium-black",
     "url": "/products/gizzu-60w-65wh-17600mah-mini-poe-dc-ups-lithium-black",
-    "qty": 290,
+    "qty": 295,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/GUP60W_wr_01.jpg"
    },
    {
@@ -1137,15 +1137,15 @@
    },
    {
     "brand": "Cudy",
-    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
-    "spec": "Wi-Fi 6",
-    "price": "R1 111",
-    "price_n": 1111,
-    "sku": "M3000W 1PACK",
-    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "qty": 205,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
+    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
+    "spec": "Router",
+    "price": "R1 064",
+    "price_n": 1064,
+    "sku": "M1200 2PACK -2",
+    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
+    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
+    "qty": 200,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
    },
    {
     "brand": "Xiaomi",
@@ -1225,16 +1225,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
-    "spec": "Router",
-    "price": "R2 427",
-    "price_n": 2427,
-    "sku": "DVB4484GL",
-    "handle": "xiaomi-mesh-system-ac1200-3-pack",
-    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 75,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
+    "brand": "Cudy",
+    "title": "Cudy BE11000 Wi-Fi7 Gigabit Mesh Router",
+    "spec": "Wi-Fi 7",
+    "price": "R2 461",
+    "price_n": 2461,
+    "sku": "WR11000",
+    "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
+    "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
+    "qty": 44,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
    },
    {
     "brand": "Asus",
@@ -1314,16 +1314,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-2PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-2-Pack_wr_01a.jpg"
    },
    {
-    "brand": "Mercusys",
-    "title": "Mercusys BE6500 Whole Home Mesh Wi-Fi 7 System",
+    "brand": "Cudy",
+    "title": "Cudy BE11000 Wi-Fi7 Tri-band Mesh Wi-Fi System - 2 Pack",
     "spec": "Wi-Fi 7",
-    "price": "R4 599",
-    "price_n": 4599,
-    "sku": "HALO-H37BE-3-PACK",
-    "handle": "mercusys-be6500-whole-home-mesh-wi-fi-7-system",
-    "url": "/products/mercusys-be6500-whole-home-mesh-wi-fi-7-system",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/5/_/5__3__426b.png"
+    "price": "R5 092",
+    "price_n": 5092,
+    "sku": "M11000 2PACK",
+    "handle": "cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-2-pack",
+    "url": "/products/cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-2-pack",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M11000-2PACK_Cudy-BE11000-Mesh-Kit-2.5G-Wifi7.jpeg"
    },
    {
     "brand": "Asus",
@@ -1540,16 +1540,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
+    "brand": "Targus",
+    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
     "spec": "Docking Station",
-    "price": "R1 489",
-    "price_n": 1489,
-    "sku": "470-BGCG",
-    "handle": "dell-pro-7-in-1-usb-c-mobile-docking-station",
-    "url": "/products/dell-pro-7-in-1-usb-c-mobile-docking-station",
-    "qty": 47,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
+    "price": "R2 267",
+    "price_n": 2267,
+    "sku": "DOCK430EUZ",
+    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
+    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
+    "qty": 31,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
    {
     "brand": "Dell",
@@ -1624,7 +1624,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 57,
+    "qty": 44,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1636,7 +1636,7 @@
     "sku": "CM219-70336",
     "handle": "ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
     "url": "/products/ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
-    "qty": 218,
+    "qty": 213,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/cm219-70336-wr-01a.jpg"
    },
    {
@@ -1755,27 +1755,27 @@
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link 5 Port Gigabit Smart Switch",
-    "spec": "5 ports",
-    "price": "R326",
-    "price_n": 326,
-    "sku": "TL-SG105E",
-    "handle": "tp-link-5-port-gigabit-smart-switch",
-    "url": "/products/tp-link-5-port-gigabit-smart-switch",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SG105E_ef37.jpg"
+    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
+    "spec": "16 ports",
+    "price": "R364",
+    "price_n": 364,
+    "sku": "TL-SF1016D",
+    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
+    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
+    "qty": 26,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
    },
    {
-    "brand": "Huawei",
-    "title": "Huawei S310 24P4S 24-Ports POE Switch",
-    "spec": "Networking And Wireless",
-    "price": "R3 776",
-    "price_n": 3776,
-    "sku": "98012201",
-    "handle": "huawei-s310-24p4s-24-ports-poe-switch",
-    "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
-    "qty": 169,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
+    "brand": "Hikvision",
+    "title": "Hikvision 4 Port Gigabit Smart Managed Industrial Solar PoE Switch",
+    "spec": "4 ports",
+    "price": "R2 426",
+    "price_n": 2426,
+    "sku": "DS-3T1506HP-EI-UPS",
+    "handle": "hikvision-4-port-gigabit-smart-managed-industrial-solar-poe-switch",
+    "url": "/products/hikvision-4-port-gigabit-smart-managed-industrial-solar-poe-switch",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__1__0e1c.png"
    },
    {
     "brand": "Huawei",
@@ -1829,6 +1829,18 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/GS2018PS2_wr_01.jpg",
     "qty": 8,
     "sku": "GS2018PS2"
+   },
+   {
+    "brand": "TP-Link",
+    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
+    "spec": "16 ports",
+    "price": "R364",
+    "price_n": 364,
+    "sku": "TL-SF1016D",
+    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
+    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
+    "qty": 26,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
    },
    {
     "brand": "Acconet",
@@ -1886,16 +1898,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
+    "brand": "Patriot",
+    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
     "spec": "Storage",
     "price": "R2 265",
     "price_n": 2265,
-    "sku": "HS-SSD-FUTURE-L-512G",
-    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "qty": 37,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
+    "sku": "PVP301TB28UDG",
+    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "qty": 18,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
    },
    {
     "brand": "Kingston",
@@ -1924,17 +1936,6 @@
   ],
   "memory": [
    {
-    "brand": "GeIL",
-    "title": "GeIL Orion RGB 16GB 6000MHz DDR5 Gaming Memory",
-    "spec": "Fast RGB · gaming desktops",
-    "price": "R5 815",
-    "handle": "geil-orion-rgb-16gb-6000mhz-ddr5-desktop-gaming-memory-grey",
-    "url": "https://ubratech.co.za/products/geil-orion-rgb-16gb-6000mhz-ddr5-desktop-gaming-memory-grey",
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/GAVSG516GB6000C36CSC_Geil-Orion-V-RGB-16GB-6000MHz-DDR5-Desktop-Gaming-Memory-Grey_wr_01.jpg",
-    "qty": 5,
-    "sku": "GAVSG516GB6000C36CSC"
-   },
-   {
     "brand": "Hiksemi",
     "title": "Hiksemi Future 8GB 1600MHz 8GB X 1 SO-DIMM Memory Module",
     "spec": "Memory",
@@ -1943,7 +1944,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 102,
+    "qty": 97,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1959,16 +1960,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
+    "brand": "GeIL",
+    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
     "spec": "Memory",
-    "price": "R5 036",
-    "price_n": 5036,
-    "sku": "PVSR432G360C8K",
-    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 169,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
+    "price": "R4 784",
+    "price_n": 4784,
+    "sku": "GP432GB3200C22SC",
+    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "qty": 65,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2052,7 +2053,7 @@
     "sku": "ATOM V650",
     "handle": "antec-atom-v650-non-modular-power-supply",
     "url": "/products/antec-atom-v650-non-modular-power-supply",
-    "qty": 117,
+    "qty": 116,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/ATOM-V650_wr_05.jpg"
    },
    {
@@ -2151,7 +2152,7 @@
     "sku": "BHR0883EU",
     "handle": "xiaomi-smart-double-stack-air-fryer-12l",
     "url": "/products/xiaomi-smart-double-stack-air-fryer-12l",
-    "qty": 85,
+    "qty": 84,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR0883EU_Xiaomi-Smart-Double-Stack-Air-Fryer-12L_wr_01a.jpg"
    }
   ],
@@ -2214,16 +2215,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Nearity",
-    "title": "Nearity AW-SP100 Wireless Speakerphone",
+    "brand": "HP",
+    "title": "HP HyperX Cloud Stinger 3 Wired Gaming Headset Black",
     "spec": "Headsets",
-    "price": "R1 132",
-    "price_n": 1132,
-    "sku": "AW-SP100",
-    "handle": "nearity-aw-sp100-wireless-speakerphone",
-    "url": "/products/nearity-aw-sp100-wireless-speakerphone",
-    "qty": 15,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_Design__67__28ea.png"
+    "price": "R1 081",
+    "price_n": 1081,
+    "sku": "BS1T5AA",
+    "handle": "hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
+    "url": "/products/hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
+    "qty": 22,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/S/BS1T5AA_5dbd.jpg"
    },
    {
     "brand": "HP",
@@ -2274,28 +2275,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link AC650 High Gain Wi-Fi USB Adapter",
+    "brand": "Gizzu",
+    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
     "spec": "Cables And Adapters",
-    "price": "R125",
-    "price_n": 125,
-    "sku": "MU6H",
-    "handle": "tp-link-ac650-high-gain-wi-fi-usb-adapter",
-    "url": "/products/tp-link-ac650-high-gain-wi-fi-usb-adapter",
-    "qty": 62,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__77__2632.png"
+    "price": "R126",
+    "price_n": 126,
+    "sku": "GCPCDP18",
+    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "qty": 115,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port 45W Universal AC Adapter (900096B-EU)",
-    "spec": "Cables And Adapters",
+    "brand": "Redragon",
+    "title": "Redragon HARROW Wireless X/D-input(Digital/Analog) PC Controller - Black",
+    "spec": "Accessories",
     "price": "R414",
     "price_n": 414,
-    "sku": "900096B-EU",
-    "handle": "port-45w-universal-ac-adapter-900096b-eu",
-    "url": "/products/port-45w-universal-ac-adapter-900096b-eu",
-    "qty": 90,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__2__35ed.png"
+    "sku": "RD-G808",
+    "handle": "redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
+    "url": "/products/redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
+    "qty": 147,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2018/03/Redragon_RD-G808_wr_01b.jpg"
    },
    {
     "brand": "HP",
@@ -2348,15 +2349,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon EISA 100 Retro RGB Wireless Mechanical Keyboard - Cream/Grey",
+    "title": "Redragon K673 UCAL 75% Magnetic Ultramag Switch Wired Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R743",
-    "price_n": 743,
-    "sku": "RD-K768WGR-WL",
-    "handle": "redragon-eisa-100-retro-rgb-wireless-mechanical-keyboard-cream-grey",
-    "url": "/products/redragon-eisa-100-retro-rgb-wireless-mechanical-keyboard-cream-grey",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K768WGR-WL_Redragon_EISA_100_Retro_RGB_Wireless_Mec_wr_01.png"
+    "price": "R738",
+    "price_n": 738,
+    "sku": "RD-K673WB-RGB-M",
+    "handle": "redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
+    "url": "/products/redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
+    "qty": 120,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-K673WB-RGB-M_Redragon-K673-UCAL-75-Magnetic-Ultramag-Switch-Wired-Keyboard-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2395,7 +2396,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 185,
+    "qty": 184,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2445,7 +2446,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 185,
+    "qty": 184,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2488,15 +2489,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 4mm Powered by Darkfighter Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
     "spec": "4MP",
-    "price": "R2 951",
-    "price_n": 2951,
-    "sku": "DS-2CD2046G2H-I-4MM",
-    "handle": "hikvision-4mp-4mm-powered-by-darkfighter-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-4mm-powered-by-darkfighter-fixed-mini-bullet-network-camera",
-    "qty": 79,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_4MM_888c.jpg"
+    "price": "R2 931",
+    "price_n": 2931,
+    "sku": "DS-2CD2146G2H-I-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "qty": 218,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
    },
    {
     "brand": "Hikvision",
@@ -2704,17 +2705,17 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada BE3600 Ceiling Mount Wi-Fi 7 Access Point",
-   "spec": "1×2.5G RJ45 Port, 688Mbps at 2.4 GHz + 4324 Mbps at 5 GHz, 802.3at PoE",
-   "price": "R2 056",
-   "price_n": 2056,
-   "uid": "UT-854B5586",
-   "pn": "EAP723",
-   "handle": "tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
-   "url": "/pages/tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise WiFi 7 Indoor Access Point",
+   "spec": "3.6Gbps, Dual-band 2x2:2 MU-MIMO, 256 client devices, 2x 2.5GbE, BLE, ",
+   "price": "R1 914",
+   "price_n": 1914,
+   "uid": "UT-80DA7A3B",
+   "pn": "GWN7670",
+   "handle": "grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
+   "url": "/pages/grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/6/9/5/7/16957.jpg",
+   "image": "https://miro.co.za/img/p/1/6/8/1/2/16812.jpg",
    "enquiry": true
   },
   {
@@ -2732,17 +2733,17 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada Tri-Band Wi-Fi 7 Outdoor AP",
-   "spec": "1×2.5G RJ45 Port, 688 Mbps (2.4 GHz) + 2882 Mbps (5 GHz) + 5765 Mbps (",
-   "price": "R4 525",
-   "price_n": 4525,
-   "uid": "UT-0ECC68AF",
-   "pn": "EAP772-Outdoor",
-   "handle": "tp-link-omada-tri-band-wi-fi-7-outdoor-ap-eap772-o",
-   "url": "/pages/tp-link-omada-tri-band-wi-fi-7-outdoor-ap-eap772-o",
+   "brand": "Ubiquiti",
+   "title": "Ubiquiti UniFi6 Indoor / Outdoor Dual Band Mesh WiFi 6 AP",
+   "spec": "PoE Injector included, 5 GHz (4x4 MU-MIMO & OFDMA), 2.4 GHz (2x2 MIMO)",
+   "price": "R4 469",
+   "price_n": 4469,
+   "uid": "UT-6880D84A",
+   "pn": "U6-MESH-EU",
+   "handle": "ubiquiti-unifi6-indoor-outdoor-dual-band-mesh-wifi-6-ap-u6-mesh",
+   "url": "/pages/ubiquiti-unifi6-indoor-outdoor-dual-band-mesh-wifi-6-ap-u6-mesh",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/8/1/0/2/18102.jpg",
+   "image": "https://miro.co.za/img/p/1/0/8/4/4/10844.jpg",
    "enquiry": true
   },
   {
@@ -3095,6 +3096,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-30T08:02:03Z",
+ "generated": "2026-11-30T09:01:42Z",
  "v": 3
 }
