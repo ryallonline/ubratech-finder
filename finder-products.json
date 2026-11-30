@@ -94,16 +94,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/X/1/X1504VAP_I382BL0W_a78d.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 747",
-    "price_n": 16747,
-    "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-intel-core-ultra-5-processor-115u-16-wuxga-ips-uma-no-external-video-memory-16gb-lpddr5-memory-512gb-pcie-nvme-ssd-n-wifi6-bt-2x2-ax-bt-n-2m-full-hd-camera-53wh-battery-65w-typec",
-    "url": "/products/acer-exo16-51-53w7-intel-core-ultra-5-processor-115u-16-wuxga-ips-uma-no-external-video-memory-16gb-lpddr5-memory-512gb-pcie-nvme-ssd-n-wifi6-bt-2x2-ax-bt-n-2m-full-hd-camera-53wh-battery-65w-typec",
-    "qty": 24,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
+    "brand": "HP",
+    "title": "HP 250R G10 15.6\" Core-i5 8GB 512GB Win 11 Pro Silver Notebook",
+    "spec": "Core i5 · 15.6\" screen · 8GB RAM",
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "C78E7AT",
+    "handle": "hp-250r-g10-15-6-core-i5-8gb-512gb-win-11-pro-silver-notebook",
+    "url": "/products/hp-250r-g10-15-6-core-i5-8gb-512gb-win-11-pro-silver-notebook",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/C/7/C78E7AT_7923.jpg"
    },
    {
     "brand": "HP",
@@ -114,7 +114,7 @@
     "sku": "C38KYAT",
     "handle": "hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
     "url": "/products/hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "qty": 14,
+    "qty": 16,
     "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KYAT_6615.jpg"
    },
    {
@@ -619,7 +619,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 44,
+    "qty": 41,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -813,7 +813,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 44,
+    "qty": 41,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -890,7 +890,7 @@
     "sku": "GUP60W",
     "handle": "gizzu-60w-65wh-17600mah-mini-poe-dc-ups-lithium-black",
     "url": "/products/gizzu-60w-65wh-17600mah-mini-poe-dc-ups-lithium-black",
-    "qty": 291,
+    "qty": 290,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/GUP60W_wr_01.jpg"
    },
    {
@@ -1159,16 +1159,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
-    "brand": "Mercusys",
-    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
-    "spec": "Networking And Wireless",
-    "price": "R1 637",
-    "price_n": 1637,
-    "sku": "HALO-H80X-2-PACK",
-    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 69,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
+    "brand": "Xiaomi",
+    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
+    "spec": "Router",
+    "price": "R1 522",
+    "price_n": 1522,
+    "sku": "DVB4451GL",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
+    "qty": 105,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
     "brand": "Cudy",
@@ -1248,16 +1248,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE3600 Gigabit Mesh Wi-Fi 7 System – 2 Pack",
+    "brand": "Asus",
+    "title": "Asus WiFi 7 AI Mesh Extensible Router",
     "spec": "Wi-Fi 7",
-    "price": "R2 710",
-    "price_n": 2710,
-    "sku": "M3600 2PACK",
-    "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
-    "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
-    "qty": 116,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-2PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-2-Pack_wr_01a.jpg"
+    "price": "R3 191",
+    "price_n": 3191,
+    "sku": "RT-BE59",
+    "handle": "asus-wifi-7-ai-mesh-extensible-router",
+    "url": "/products/asus-wifi-7-ai-mesh-extensible-router",
+    "qty": 4,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_Design__82__616d.png"
    },
    {
     "brand": "Xiaomi",
@@ -1746,7 +1746,7 @@
     "brand": "TP-Link",
     "title": "TP-Link 5-Port Gigabit Desktop Switch",
     "spec": "More wired ports",
-    "price": "R130",
+    "price": "R125",
     "handle": "tp-link-5-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-5-port-desktop-switch",
     "qty": 42,
@@ -1757,7 +1757,7 @@
     "brand": "TP-Link",
     "title": "TP-Link 8-Port Desktop Switch",
     "spec": "More wired ports",
-    "price": "R146",
+    "price": "R137",
     "handle": "tp-link-8-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-8-port-desktop-switch",
     "qty": 33,
@@ -2029,7 +2029,7 @@
     "handle": "asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "url": "https://ubratech.co.za/products/asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/PRIME-750B-BLACK_Asus-PRIME-750W-80-PLUS-Bronze-ATX-Non-modular-Power-Supply_wr_01a.jpg",
-    "qty": 57,
+    "qty": 55,
     "sku": "PRIME-750B-BLACK"
    },
    {
@@ -2285,16 +2285,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
+    "brand": "TP-Link",
+    "title": "TP-Link N300 High Gain USB Wi-Fi Adapter",
     "spec": "Cables And Adapters",
-    "price": "R126",
-    "price_n": 126,
-    "sku": "GCPCDP18",
-    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "qty": 119,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
+    "price": "R125",
+    "price_n": 125,
+    "sku": "MW300UH",
+    "handle": "tp-link-n300-high-gain-usb-wi-fi-adapter",
+    "url": "/products/tp-link-n300-high-gain-usb-wi-fi-adapter",
+    "qty": 65,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__18__825e.png"
    },
    {
     "brand": "Port",
@@ -3106,6 +3106,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-29T20:01:19Z",
+ "generated": "2026-11-30T03:50:18Z",
  "v": 3
 }
