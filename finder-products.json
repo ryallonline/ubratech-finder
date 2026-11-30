@@ -44,7 +44,7 @@
     "sku": "X1504VAP-I382BL0W",
     "handle": "asus-vivobook-15-x1504vap-15-6-core-3-100u-8gb-256gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-3-100u-8gb-256gb-win-11-home-notebook-quiet-blue",
-    "qty": 672,
+    "qty": 670,
     "image": "https://www.pinnacle.co.za/media/catalog/product/X/1/X1504VAP_I382BL0W_2231.jpg"
    },
    {
@@ -90,7 +90,7 @@
     "sku": "X1504VAP-I58512BL4W",
     "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "qty": 19,
+    "qty": 18,
     "image": "https://www.pinnacle.co.za/media/catalog/product/X/1/X1504VAP_I382BL0W_a78d.jpg"
    },
    {
@@ -636,18 +636,6 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 118,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
-   },
-   {
     "brand": "Acer",
     "title": "Acer PM161QT 15.6\" FHD Monitor (UM.ZP1EE.009)",
     "spec": "15.6\" screen",
@@ -706,7 +694,7 @@
     "sku": "210-BMDW",
     "handle": "dell-p2722he-27-fhd-ips-monitor",
     "url": "/products/dell-p2722he-27-fhd-ips-monitor",
-    "qty": 21,
+    "qty": 20,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BMDW_1_c0eb.png"
    },
    {
@@ -830,16 +818,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 27\" FHD IPS 5ms Monitor",
-    "spec": "27\" screen",
-    "price": "R2 517",
-    "price_n": 2517,
-    "sku": "B0CG8AS",
-    "handle": "hp-series-3-pro-27-fhd-ips-5ms-monitor",
-    "url": "/products/hp-series-3-pro-27-fhd-ips-5ms-monitor",
-    "qty": 10,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/0/B0CG8AS_da71.jpg"
+    "brand": "MSI",
+    "title": "MSI MAG 255F E20 25\" FHD 200Hz Rapid IPS Gaming Monitor",
+    "spec": "25\" screen",
+    "price": "R2 467",
+    "price_n": 2467,
+    "sku": "MAG 255F E20",
+    "handle": "msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "url": "/products/msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/MAG-255F-E20_MSI-MAG-255F-E20-25-inch-FHD-200Hz-IPS-Gaming-Monitor-Black_wr_01a.jpg"
    },
    {
     "brand": "Dell",
@@ -3106,6 +3094,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-30T04:01:22Z",
+ "generated": "2026-11-30T05:01:16Z",
  "v": 3
 }
