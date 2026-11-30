@@ -127,8 +127,8 @@
     "price": "R21 419",
     "price_n": 21419,
     "sku": "DS5M0ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-8gb-512gb-ssd",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-8gb-512gb-ssd",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
     "qty": 45,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DS5M0ET_default.png"
    }
@@ -3067,6 +3067,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-30T16:01:43Z",
+ "generated": "2026-11-30T17:01:26Z",
  "v": 3
 }
