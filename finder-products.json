@@ -9,7 +9,8 @@
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 38,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg",
+    "sku": "DF6L7ET"
    },
    {
     "brand": "Acer",
@@ -69,7 +70,8 @@
     "handle": "lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
     "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
     "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg",
+    "sku": "83GW006CZA"
    },
    {
     "brand": "Lenovo",
@@ -79,7 +81,8 @@
     "handle": "lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
     "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
     "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0078ZA_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0078ZA_default.jpg",
+    "sku": "83GW0078ZA"
    },
    {
     "brand": "Asus",
@@ -100,8 +103,8 @@
     "price": "R16 747",
     "price_n": 16747,
     "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-intel-core-ultra-5-processor-115u-16-wuxga-ips-uma-no-external-video-memory-16gb-lpddr5-memory-512gb-pcie-nvme-ssd-n-wifi6-bt-2x2-ax-bt-n-2m-full-hd-camera-53wh-battery-65w-typec",
-    "url": "/products/acer-exo16-51-53w7-intel-core-ultra-5-processor-115u-16-wuxga-ips-uma-no-external-video-memory-16gb-lpddr5-memory-512gb-pcie-nvme-ssd-n-wifi6-bt-2x2-ax-bt-n-2m-full-hd-camera-53wh-battery-65w-typec",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
     "qty": 24,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
@@ -114,7 +117,7 @@
     "sku": "C38KYAT",
     "handle": "hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
     "url": "/products/hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "qty": 10,
+    "qty": 9,
     "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KYAT_6615.jpg"
    },
    {
@@ -133,13 +136,13 @@
   "high": [
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — 16GB (PV15250_RPLU_002_M_HOM)",
-    "spec": "Notebooks",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — 16GB · 512GB SSD (PV15250_RPLU_002_M_HOM)",
+    "spec": "512GB SSD",
     "price": "R22 021",
     "price_n": 22021,
     "sku": "PV15250_RPLU_002_M_HOM",
-    "handle": "dell-pro-15-essential-pv15250-i7-1355u-intel-rpl-p-u15-i7-8-layer-pcb-15-6-non-touch-fhd-120hz-wva-ips-anti-glare-250-nit-16gb-ddr5-4400-mt-s-512-gb-m-2-pcie-nvme-ssd-intel-uhd-graphics-fingerprint",
-    "url": "/products/dell-pro-15-essential-pv15250-i7-1355u-intel-rpl-p-u15-i7-8-layer-pcb-15-6-non-touch-fhd-120hz-wva-ips-anti-glare-250-nit-16gb-ddr5-4400-mt-s-512-gb-m-2-pcie-nvme-ssd-intel-uhd-graphics-fingerprint",
+    "handle": "dell-pro-15-essential-pv15250-laptop-16gb-pv15250_rplu_002_m_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-16gb-pv15250_rplu_002_m_hom",
     "qty": 30,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
@@ -156,16 +159,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 14 Plus 14\" Core-U7 16GB 512GB Win 11 Pro Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R43 269",
-    "price_n": 43269,
-    "sku": "BTO216_PB14250-5G",
-    "handle": "dell-pro-14-plus-14-core-u7-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-14-plus-14-core-u7-16gb-512gb-win-11-pro-notebook",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__77__34fe.png"
+    "brand": "Lenovo",
+    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R42 816",
+    "price_n": 42816,
+    "sku": "21WT001TZA",
+    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-512gb-ssd-21wt001tza",
+    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-512gb-ssd-21wt001tza",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -174,58 +177,58 @@
     "price": "R87 897",
     "price_n": 87897,
     "sku": "21RQ0003ZA",
-    "handle": "lenovo-p16-u7-255hx-32gb-16-16-ddr5-512gb-ssd-m-2-2280-tlc-g5p-nvidia-rtx-pro-1000-bw-8gb-windows-11-pro-64-16-0-wuxga-ag-500nits-lp-5m-rgb-ir-camera-intel-be200-2x2-be-bluetooth-ai-now-y-fpr-4-cell",
-    "url": "/products/lenovo-p16-u7-255hx-32gb-16-16-ddr5-512gb-ssd-m-2-2280-tlc-g5p-nvidia-rtx-pro-1000-bw-8gb-windows-11-pro-64-16-0-wuxga-ag-500nits-lp-5m-rgb-ir-camera-intel-be200-2x2-be-bluetooth-ai-now-y-fpr-4-cell",
+    "handle": "lenovo-p16-laptop-core-ultra-7-512gb-ssd-21rq0003za",
+    "url": "/products/lenovo-p16-laptop-core-ultra-7-512gb-ssd-21rq0003za",
     "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/21RQ0003ZA_default.jpg"
    }
   ],
   "creator": [
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Yoga 7 14\" WUXGA OLED Touch Ultra 7-355 16GB 512GB Win 11 Home 2-in-1 Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R28 084",
-    "price_n": 28084,
-    "sku": "83TC004ESA",
-    "handle": "lenovo-yoga-7-14-wuxga-oled-touch-ultra-7-355-16gb-512gb-win-11-home-2-in-1-notebook",
-    "url": "/products/lenovo-yoga-7-14-wuxga-oled-touch-ultra-7-355-16gb-512gb-win-11-home-2-in-1-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/8/3/83TC004ESA_704b.jpg"
+    "brand": "Acer",
+    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 5 · 16GB · 512GB SSD · RTX 5050",
+    "spec": "Ryzen 5 · 512GB SSD",
+    "price": "R22 668",
+    "price_n": 22668,
+    "sku": "NH.U3NEA.001",
+    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5",
+    "qty": 55,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus Zenbook 14 UX3405CA 14\" 3K OLED 120Hz Core U9-285H 16GB 1TB Win 11 Pro Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R35 887",
-    "price_n": 35887,
-    "sku": "UX3405CA-OU91610BL1X",
-    "handle": "asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
-    "url": "/products/asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
-    "qty": 49,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/Z/e/Zenbook_14_UX3405CA_Product_photo_3B_Ponder_Blue_03_62bf.jpg"
+    "brand": "Acer",
+    "title": "Acer NITRO V 15 Gaming Laptop — Core 7 · 8GB · 512GB SSD · RTX 5050",
+    "spec": "Core 7 · 512GB SSD",
+    "price": "R29 568",
+    "price_n": 29568,
+    "sku": "NH.QZ9EA.00P",
+    "handle": "acer-nitro-v-15-gaming-laptop-15-6-laptop-nh-qz9ea-00p",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-15-6-laptop-nh-qz9ea-00p",
+    "qty": 128,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZ9EA_00P_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
+   },
+   {
+    "brand": "Acer",
+    "title": "Acer Predator HELIOS NEO 16 AI Gaming Laptop — Core Ultra 9 · 16GB · 1TB SSD · RTX 5070",
+    "spec": "Core Ultra 9 · 1TB SSD",
+    "price": "R50 255",
+    "price_n": 50255,
+    "sku": "NH.U42EA.003",
+    "handle": "acer-predator-helios-neo-16-ai-gaming-laptop-1-laptop",
+    "url": "/products/acer-predator-helios-neo-16-ai-gaming-laptop-1-laptop",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/NH_U42EA_003_Acer_Predator_HELIOS_NEO_16_AI_Gaming_La_wr_01.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Alienware 16 Aurora 16\" RTX 5060 Core-7 32GB 1TB Win 11 Pro Notebook",
-    "spec": "Core 7 · 16\" screen · 32GB RAM",
-    "price": "R64 627",
-    "price_n": 64627,
-    "sku": "AC16250_RPLH-R_010",
-    "handle": "dell-alienware-16-aurora-16-rtx-5060-core-7-32gb-1tb-win-11-pro-notebook",
-    "url": "/products/dell-alienware-16-aurora-16-rtx-5060-core-7-32gb-1tb-win-11-pro-notebook",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/C/AC16250_RPLH_R_010_7f52.jpg"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell Alienware 16:Intel Laptop — 1TB SSD (AC16251_ARLHX_013_OLED)",
+    "title": "Dell Alienware 16:Intel Laptop — 32GB · 1TB SSD · RTX 5070 (AC16251_ARLHX_013_OLED)",
     "spec": "1TB SSD",
     "price": "R81 790",
     "price_n": 81790,
     "sku": "AC16251_ARLHX_013_OLED",
-    "handle": "dell-alienware-16-intel-core-9-290hx-36mb-up-to-5-5-ghz-32gb-2x16gb-5600mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-16-0-wqxga-2560x1600-oled-240hz-comfortviewplus-nvidia-geforce-rtx-5070-8gb-mediatek-wi-fi-6",
-    "url": "/products/dell-alienware-16-intel-core-9-290hx-36mb-up-to-5-5-ghz-32gb-2x16gb-5600mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-16-0-wqxga-2560x1600-oled-240hz-comfortviewplus-nvidia-geforce-rtx-5070-8gb-mediatek-wi-fi-6",
+    "handle": "dell-alienware-16-intel-laptop-1tb-ssd-ac16251_arlhx_013_oled",
+    "url": "/products/dell-alienware-16-intel-laptop-1tb-ssd-ac16251_arlhx_013_oled",
     "qty": 6,
     "image": "https://s3.amazonaws.com/tarsus.co.za/AC16251_ARLHX_013_OLED_default.jpg"
    }
@@ -241,7 +244,8 @@
     "handle": "dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
     "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO001_QVS1260_EMEA_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO001_QVS1260_EMEA_default.png",
+    "sku": "BTO001_QVS1260_EMEA"
    },
    {
     "brand": "Lenovo",
@@ -251,7 +255,8 @@
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
+    "sku": "13DM0038SA"
    },
    {
     "brand": "Giada",
@@ -311,7 +316,8 @@
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
+    "sku": "13DM0038SA"
    },
    {
     "brand": "Dell",
@@ -321,7 +327,8 @@
     "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
    },
    {
     "brand": "PCBuilder",
@@ -354,20 +361,20 @@
     "price": "R18 511",
     "price_n": 18511,
     "sku": "13DK0011SA",
-    "handle": "lenovo-tc-neo-30s-g5-intel-core-i5-13420h-4-6-ghz-1x-16gb-ddr5-5200-512gb-ssd-m-2-2280-pcie-4-0x4-nvme-opal-2-0-usb-calliope-keyboard-black-english-eu-usb-calliope-mouse-black-integrated-100-1000m",
-    "url": "/products/lenovo-tc-neo-30s-g5-intel-core-i5-13420h-4-6-ghz-1x-16gb-ddr5-5200-512gb-ssd-m-2-2280-pcie-4-0x4-nvme-opal-2-0-usb-calliope-keyboard-black-english-eu-usb-calliope-mouse-black-integrated-100-1000m",
+    "handle": "lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
+    "url": "/products/lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
     "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DK0011SA_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i5 (D6RR1EA)",
-    "spec": "Core i5",
+    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i5 · 8GB · 512GB SSD (D6RR1EA)",
+    "spec": "Core i5 · 512GB SSD",
     "price": "R21 255",
     "price_n": 21255,
     "sku": "D6RR1EA",
-    "handle": "hp-pro-tower-290-g9-e-pci-desktop-pc-intel-core-i5-14500-1-90-ghz-up-to-5-00-ghz-14-cores-20-threads-14th-generation-with-intel-uhd-graphics-770-512gb-m-2-pcie-nvme-2280-value-3x4-ssd-8gb-3200mt-s",
-    "url": "/products/hp-pro-tower-290-g9-e-pci-desktop-pc-intel-core-i5-14500-1-90-ghz-up-to-5-00-ghz-14-cores-20-threads-14th-generation-with-intel-uhd-graphics-770-512gb-m-2-pcie-nvme-2280-value-3x4-ssd-8gb-3200mt-s",
+    "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-d6rr1ea",
+    "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-d6rr1ea",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RR1EA_default.jpg"
    }
@@ -381,17 +388,18 @@
     "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 512GB SSD (BTO104_QCT1250_EMEA)",
+    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 8GB · 512GB SSD (BTO104_QCT1250_EMEA)",
     "spec": "Core Ultra 5 · 512GB SSD",
     "price": "R24 023",
     "price_n": 24023,
     "sku": "BTO104_QCT1250_EMEA",
-    "handle": "dell-pro-tower-qct1250-intel-core-ultra-5-235-13-tops-14-cores-up-to-5-0-ghz-8gb-1x8gb-5600mt-s-ddr5-512gb-ssd-pcie-integrated-graphics-dell-kb216-multimedia-usb-keyboard-no-mouse-included-180w-power",
-    "url": "/products/dell-pro-tower-qct1250-intel-core-ultra-5-235-13-tops-14-cores-up-to-5-0-ghz-8gb-1x8gb-5600mt-s-ddr5-512gb-ssd-pcie-integrated-graphics-dell-kb216-multimedia-usb-keyboard-no-mouse-included-180w-power",
+    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto104_qct1250_emea",
+    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto104_qct1250_emea",
     "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO104_QCT1250_EMEA_default.jpg"
    },
@@ -402,32 +410,32 @@
     "price": "R26 896",
     "price_n": 26896,
     "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-desktop-ai-pc-intel-core-ultra-5-225-16gb-ddr5-5600-mt-s-2-slots-max-64gb-512-gb-pcie-nvme-m-2-ssd-no-optical-drive-intel-graphics-windows-11-pro-intel-wi-fi-6e-ax211-2x2-and",
-    "url": "/products/hp-prodesk-4-sff-g1i-desktop-ai-pc-intel-core-ultra-5-225-16gb-ddr5-5600-mt-s-2-slots-max-64gb-512-gb-pcie-nvme-m-2-ssd-no-optical-drive-intel-graphics-windows-11-pro-intel-wi-fi-6e-ax211-2x2-and",
+    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
     "qty": 16,
     "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell 27 AIO EC27250 25 06 2025:Intel Desktop PC — 1TB SSD (EC27250_RPLU-R_008S)",
-    "spec": "1TB SSD",
+    "title": "Dell 27 AIO EC27250 25 06 2025:Intel Desktop PC — Core 7 · 1TB SSD (EC27250_RPLU-R_008S)",
+    "spec": "Core 7 · 1TB SSD",
     "price": "R39 160",
     "price_n": 39160,
     "sku": "EC27250_RPLU-R_008S",
-    "handle": "dell-27-aio-ec27250-25-06-2025-intel-core-7-150u-12mb-cache-up-to-5-4-ghz-27-fhd-touch-1920x1080-16g-5200mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-intel-grapphics-camera-mic-5mp-ir-tilt-cam-intel-dual-band",
-    "url": "/products/dell-27-aio-ec27250-25-06-2025-intel-core-7-150u-12mb-cache-up-to-5-4-ghz-27-fhd-touch-1920x1080-16g-5200mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-intel-grapphics-camera-mic-5mp-ir-tilt-cam-intel-dual-band",
+    "handle": "dell-27-aio-ec27250-25-06-2025-intel-desktop-pc-1tb-ssd-ec27250_rplu-r_008s",
+    "url": "/products/dell-27-aio-ec27250-25-06-2025-intel-desktop-pc-1tb-ssd-ec27250_rplu-r_008s",
     "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/EC27250_RPLU-R_008S_default.jpg"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 1TB SSD (PW516261-U7-321TB-5G)",
+    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 32GB · 1TB SSD (PW516261-U7-321TB-5G)",
     "spec": "Core Ultra 7 · 1TB SSD",
     "price": "R72 632",
     "price_n": 72632,
     "sku": "PW516261-U7-321TB-5G",
-    "handle": "dell-pro-precision-5-16-pw516261-intel-core-ultra-7-366h-18mb-16-cores-484-16-threads-up-to-4-8-ghz-turbo-up-to-80w-turbo-32gb-lpcamm2-8533mt-s-dual-channel-1tb-ssd-gen-4-nvidia-rtx-pro-500-blackwell",
-    "url": "/products/dell-pro-precision-5-16-pw516261-intel-core-ultra-7-366h-18mb-16-cores-484-16-threads-up-to-4-8-ghz-turbo-up-to-80w-turbo-32gb-lpcamm2-8533mt-s-dual-channel-1tb-ssd-gen-4-nvidia-rtx-pro-500-blackwell",
+    "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-1tb-ssd-pw516261-u7-321tb-5g",
+    "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-1tb-ssd-pw516261-u7-321tb-5g",
     "qty": 16,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
@@ -435,13 +443,13 @@
   "creator": [
    {
     "brand": "Dell",
-    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 1TB SSD (PW516261-U7-321TB-5G)",
+    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 32GB · 1TB SSD (PW516261-U7-321TB-5G)",
     "spec": "Core Ultra 7 · 1TB SSD",
     "price": "R72 632",
     "price_n": 72632,
     "sku": "PW516261-U7-321TB-5G",
-    "handle": "dell-pro-precision-5-16-pw516261-intel-core-ultra-7-366h-18mb-16-cores-484-16-threads-up-to-4-8-ghz-turbo-up-to-80w-turbo-32gb-lpcamm2-8533mt-s-dual-channel-1tb-ssd-gen-4-nvidia-rtx-pro-500-blackwell",
-    "url": "/products/dell-pro-precision-5-16-pw516261-intel-core-ultra-7-366h-18mb-16-cores-484-16-threads-up-to-4-8-ghz-turbo-up-to-80w-turbo-32gb-lpcamm2-8533mt-s-dual-channel-1tb-ssd-gen-4-nvidia-rtx-pro-500-blackwell",
+    "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-1tb-ssd-pw516261-u7-321tb-5g",
+    "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-1tb-ssd-pw516261-u7-321tb-5g",
     "qty": 16,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
@@ -474,26 +482,26 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 5",
-    "spec": "Ryzen 5",
-    "price": "R22 668",
-    "price_n": 22668,
-    "sku": "NH.U3NEA.001",
-    "handle": "acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-5-16gb-512gb-rtx-5050-8gb-windows-11-home",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-5-16gb-512gb-rtx-5050-8gb-windows-11-home",
-    "qty": 55,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
+    "brand": "Asus",
+    "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
+    "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
+    "price": "R19 391",
+    "price_n": 19391,
+    "sku": "FA506NCG-78512B0W",
+    "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "qty": 30,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
    },
    {
     "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 7",
-    "spec": "Ryzen 7",
+    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 7 · 16GB · 512GB SSD · RTX 5050",
+    "spec": "Ryzen 7 · 512GB SSD",
     "price": "R24 637",
     "price_n": 24637,
     "sku": "NH.U3NEA.002",
-    "handle": "acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-7-16gb-512gb-rtx-5050-8gb-windows-11-home",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-7-16gb-512gb-rtx-5050-8gb-windows-11-home",
+    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-7",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-7",
     "qty": 12,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.002_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr01.jpg"
    }
@@ -501,49 +509,49 @@
   "ultra": [
    {
     "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop 15.6″ · Laptop — Ryzen 7",
-    "spec": "Ryzen 7 · 15.6\" screen",
+    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 7 · 16GB · 512GB SSD · RTX 5060",
+    "spec": "Ryzen 7 · 512GB SSD",
     "price": "R26 605",
     "price_n": 26605,
     "sku": "NH.U3PEA.001",
-    "handle": "acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-7-16gb-512gb-rtx-5060-8gb-windows-11-home",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-15-6-amd-ryzen-7-16gb-512gb-rtx-5060-8gb-windows-11-home",
+    "handle": "acer-nitro-v-15-gaming-laptop-15-6-laptop-ryzen-7",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-15-6-laptop-ryzen-7",
     "qty": 16,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3PEA.001_Acer-NITRO-V-15-Gaming-Laptop-15.6-inch-AMD-Ryzen-7-16GB-512GB-RTX-5060-8GB-Windows-11-Home_wr_02a-1.jpg"
    },
    {
     "brand": "Asus",
-    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7",
-    "spec": "Ryzen 7",
+    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
+    "spec": "Ryzen 7 · 512GB SSD",
     "price": "R35 636",
     "price_n": 35636,
     "sku": "FA608UMI-716512G0W",
-    "handle": "asus-tuf-gaming-a16-fa608umi-16-rtx5060-8gb-ryzen-7-250-16gb-512gb-win-11-home-gaming-notebook",
-    "url": "/products/asus-tuf-gaming-a16-fa608umi-16-rtx5060-8gb-ryzen-7-250-16gb-512gb-win-11-home-gaming-notebook",
+    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7",
+    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7",
     "qty": 41,
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Predator HELIOS NEO 16 AI Gaming Laptop 1 Laptop",
-    "spec": "Notebooks",
-    "price": "R50 255",
-    "price_n": 50255,
-    "sku": "NH.U42EA.003",
-    "handle": "acer-predator-helios-neo-16-ai-gaming-laptop-16-intel-ultra-9-290hx-plus-16gb-1tb-rtx-5070-8gb-windows-11-home",
-    "url": "/products/acer-predator-helios-neo-16-ai-gaming-laptop-16-intel-ultra-9-290hx-plus-16gb-1tb-rtx-5070-8gb-windows-11-home",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/NH_U42EA_003_Acer_Predator_HELIOS_NEO_16_AI_Gaming_La_wr_01.png"
+    "brand": "Asus",
+    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
+    "spec": "Ryzen 9 · 1TB SSD",
+    "price": "R50 621",
+    "price_n": 50621,
+    "sku": "G614PP-91610GR0W",
+    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9",
+    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Alienware 16:Intel Laptop — 1TB SSD (AC16251_ARLHX_013_OLED)",
+    "title": "Dell Alienware 16:Intel Laptop — 32GB · 1TB SSD · RTX 5070 (AC16251_ARLHX_013_OLED)",
     "spec": "1TB SSD",
     "price": "R81 790",
     "price_n": 81790,
     "sku": "AC16251_ARLHX_013_OLED",
-    "handle": "dell-alienware-16-intel-core-9-290hx-36mb-up-to-5-5-ghz-32gb-2x16gb-5600mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-16-0-wqxga-2560x1600-oled-240hz-comfortviewplus-nvidia-geforce-rtx-5070-8gb-mediatek-wi-fi-6",
-    "url": "/products/dell-alienware-16-intel-core-9-290hx-36mb-up-to-5-5-ghz-32gb-2x16gb-5600mt-s-ddr5-1tb-ssd-pcie-nvme-m-2-16-0-wqxga-2560x1600-oled-240hz-comfortviewplus-nvidia-geforce-rtx-5070-8gb-mediatek-wi-fi-6",
+    "handle": "dell-alienware-16-intel-laptop-1tb-ssd-ac16251_arlhx_013_oled",
+    "url": "/products/dell-alienware-16-intel-laptop-1tb-ssd-ac16251_arlhx_013_oled",
     "qty": 6,
     "image": "https://s3.amazonaws.com/tarsus.co.za/AC16251_ARLHX_013_OLED_default.jpg"
    }
@@ -618,8 +626,8 @@
     "price": "R1 258",
     "price_n": 1258,
     "sku": "UM.IV6EE.024",
-    "handle": "acer-monitor-v206h-flat-19-5-tn-led-response-time-5-ms-resolution-1600-x-900-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-100hz-interface-x1-hdmi-1x-vga-speaker-none-power-supply",
-    "url": "/products/acer-monitor-v206h-flat-19-5-tn-led-response-time-5-ms-resolution-1600-x-900-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-100hz-interface-x1-hdmi-1x-vga-speaker-none-power-supply",
+    "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
+    "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
@@ -630,8 +638,8 @@
     "price": "R2 832",
     "price_n": 2832,
     "sku": "UM.ZP1EE.009",
-    "handle": "acer-monitor-commercial-pm161qt-black-flat-15-6-ips-response-time-6ms-resolution-1920x1080-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-60hz-interface-hdmi-1-4-2type-c-speaker-yes",
-    "url": "/products/acer-monitor-commercial-pm161qt-black-flat-15-6-ips-response-time-6ms-resolution-1920x1080-viewing-angle-178-h-178-v-aspect-ratio-16-09-digital-frequency-60hz-interface-hdmi-1-4-2type-c-speaker-yes",
+    "handle": "acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
+    "url": "/products/acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
     "qty": 6,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.ZP1EE.009_default.png"
    },
@@ -649,6 +657,17 @@
    }
   ],
   "creative": [
+   {
+    "brand": "Dell",
+    "title": "Dell UltraSharp 24 USB-C Hub — U2424HE",
+    "spec": "Colour-accurate · USB-C",
+    "price": "R6 260",
+    "handle": "dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
+    "url": "https://ubratech.co.za/products/dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
+    "qty": 49,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKJF_default.png",
+    "sku": "210-BKJF"
+   },
    {
     "brand": "Dell",
     "title": "Dell Pro 27 Plus QHD USB-C Hub Monitor - P2725DE, 68.6cm (27.0\")",
@@ -763,8 +782,8 @@
     "price": "R4 406",
     "price_n": 4406,
     "sku": "LS27FG530EUXEN",
-    "handle": "samsung-odyssey-g5-gaming-flat-27-display-ips-response-1ms-mprt-ar-16-09-resolution-2560x1440-qhd-rr-200hz-hdmi-x2-dp-headphone-speaker-no-power-supply-external-tilt-yes-swivel-no-pivot-no-height",
-    "url": "/products/samsung-odyssey-g5-gaming-flat-27-display-ips-response-1ms-mprt-ar-16-09-resolution-2560x1440-qhd-rr-200hz-hdmi-x2-dp-headphone-speaker-no-power-supply-external-tilt-yes-swivel-no-pivot-no-height",
+    "handle": "samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
+    "url": "/products/samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
     "qty": 16,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS27FG530EUXEN_default.jpg"
    },
@@ -824,8 +843,8 @@
     "price": "R3 424",
     "price_n": 3424,
     "sku": "210-BSZD",
-    "handle": "dell-24-plus-s2425hsm-23-8-fhd-1ms-ips-monitor",
-    "url": "/products/dell-24-plus-s2425hsm-23-8-fhd-1ms-ips-monitor",
+    "handle": "dell-24-plus-monitor-s2425hsm-23-8-inch-fhd-monitor-featuring-210-bszd",
+    "url": "/products/dell-24-plus-monitor-s2425hsm-23-8-inch-fhd-monitor-featuring-210-bszd",
     "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BSZD_165e.jpg"
    },
@@ -845,6 +864,17 @@
  },
  "ups": {
   "router": [
+   {
+    "brand": "Lalela",
+    "title": "Lalela Wi-Fi UPS for router (4–6 hour runtime)",
+    "spec": "Keeps Wi-Fi on through outages",
+    "price": "R442",
+    "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
+    "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
+    "qty": 55,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
+    "sku": "LAL-R1818"
+   },
    {
     "brand": "Gizzu",
     "title": "GIZZU 30W 38Wh 10400mAh Mini DC UPS - Black",
@@ -1124,15 +1154,15 @@
    },
    {
     "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
-    "spec": "Router",
-    "price": "R1 064",
-    "price_n": 1064,
-    "sku": "M1200 2PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "qty": 200,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
+    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
+    "spec": "Wi-Fi 6",
+    "price": "R1 111",
+    "price_n": 1111,
+    "sku": "M3000W 1PACK",
+    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "qty": 205,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1141,8 +1171,8 @@
     "price": "R1 522",
     "price_n": 1522,
     "sku": "DVB4451GL",
-    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
-    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
     "qty": 105,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
@@ -1206,22 +1236,22 @@
     "price": "R1 522",
     "price_n": 1522,
     "sku": "DVB4451GL",
-    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
-    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-2-pack",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
     "qty": 105,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE11000 Wi-Fi7 Gigabit Mesh Router",
-    "spec": "Wi-Fi 7",
-    "price": "R2 461",
-    "price_n": 2461,
-    "sku": "WR11000",
-    "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
-    "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
-    "qty": 44,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
+    "spec": "Router",
+    "price": "R2 427",
+    "price_n": 2427,
+    "sku": "DVB4484GL",
+    "handle": "xiaomi-mesh-system-ac1200-3-pack",
+    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
+    "qty": 75,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
     "brand": "Asus",
@@ -1244,7 +1274,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 10,
+    "qty": 14,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1301,16 +1331,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-2PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-2-Pack_wr_01a.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE11000 Wi-Fi7 Tri-band Mesh Wi-Fi System - 2 Pack",
+    "brand": "Mercusys",
+    "title": "Mercusys BE6500 Whole Home Mesh Wi-Fi 7 System",
     "spec": "Wi-Fi 7",
-    "price": "R5 092",
-    "price_n": 5092,
-    "sku": "M11000 2PACK",
-    "handle": "cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-2-pack",
-    "url": "/products/cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-2-pack",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M11000-2PACK_Cudy-BE11000-Mesh-Kit-2.5G-Wifi7.jpeg"
+    "price": "R4 599",
+    "price_n": 4599,
+    "sku": "HALO-H37BE-3-PACK",
+    "handle": "mercusys-be6500-whole-home-mesh-wi-fi-7-system",
+    "url": "/products/mercusys-be6500-whole-home-mesh-wi-fi-7-system",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/5/_/5__3__426b.png"
    },
    {
     "brand": "Asus",
@@ -1385,8 +1415,8 @@
     "price": "R725",
     "price_n": 725,
     "sku": "0727C067AA",
-    "handle": "canon-pixma-mg2541s-inkjet-mfp-3-in-1-a4-grey-a4-mfp-print-copy-and-scan-8ipm-mono-4-0ipm-colour-4800-x-600-print-resolution-600-x-1200-dpi-scan-resolution-60-sheet-rear-tray-manual-duplex-usb-4-ink",
-    "url": "/products/canon-pixma-mg2541s-inkjet-mfp-3-in-1-a4-grey-a4-mfp-print-copy-and-scan-8ipm-mono-4-0ipm-colour-4800-x-600-print-resolution-600-x-1200-dpi-scan-resolution-60-sheet-rear-tray-manual-duplex-usb-4-ink",
+    "handle": "canon-pixma-mg2541s-inkjet-mfp-3-in-1-a4-grey-a4-mfp-print-copy-and-scan-8ipm-mono-4-0ipm-colour-4800-x-600-print-resolution-600-x-1200-dpi-scan-resolution-60-sheet-rear-tray-manual-duplex-usb-4-ink-system-2pl-black-and-tri-0727c067aa",
+    "url": "/products/canon-pixma-mg2541s-inkjet-mfp-3-in-1-a4-grey-a4-mfp-print-copy-and-scan-8ipm-mono-4-0ipm-colour-4800-x-600-print-resolution-600-x-1200-dpi-scan-resolution-60-sheet-rear-tray-manual-duplex-usb-4-ink-system-2pl-black-and-tri-0727c067aa",
     "qty": 8,
     "image": "https://s3.amazonaws.com/tarsus.co.za/0727C067AA_default.png"
    },
@@ -1446,8 +1476,8 @@
     "price": "R58 277",
     "price_n": 58277,
     "sku": "CF066A",
-    "handle": "hp-laserjet-enterprise-700-mfp-m725dn-3in1-print-copy-scan-10-30-users-prints-up-to-41ppm-a4-mono-100-sheet-adf-2-x-250-input-trays-250-sheet-output-bin-integrated-nic-walk-up-usb-input-to-print-or",
-    "url": "/products/hp-laserjet-enterprise-700-mfp-m725dn-3in1-print-copy-scan-10-30-users-prints-up-to-41ppm-a4-mono-100-sheet-adf-2-x-250-input-trays-250-sheet-output-bin-integrated-nic-walk-up-usb-input-to-print-or",
+    "handle": "hp-laserjet-enterprise-700-mfp-m725dn-3in1-all-in-one-printer-cf066a",
+    "url": "/products/hp-laserjet-enterprise-700-mfp-m725dn-3in1-all-in-one-printer-cf066a",
     "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/CF066A_default.jpg"
    }
@@ -1482,8 +1512,8 @@
     "price": "R76",
     "price_n": 76,
     "sku": "T12.5*74+35-65YELLOW CABL",
-    "handle": "niimbot-d11-d110-d101-h1s-thermal-label-12-5x74mm-65-labels-per-roll-yellow-for-cable",
-    "url": "/products/niimbot-d11-d110-d101-h1s-thermal-label-12-5x74mm-65-labels-per-roll-yellow-for-cable",
+    "handle": "niimbot-d11-d110-d101-h1s-thermal-label-12-5x7-printer",
+    "url": "/products/niimbot-d11-d110-d101-h1s-thermal-label-12-5x7-printer",
     "qty": 33,
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/09/T12.5x7435-65YELLOW-CABL_wr_01.jpg"
    }
@@ -1533,8 +1563,8 @@
     "price": "R2 267",
     "price_n": 2267,
     "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
+    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
     "qty": 31,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
@@ -1571,8 +1601,8 @@
     "price": "R2 267",
     "price_n": 2267,
     "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-power-supports-single-4k-or-dual-2k-video-via-two-displayport-1-4-and-one-hdmi-2-0-monitor-port-1-usb-c-3-2-gen2-port-10gbps-1-usb-3",
+    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
     "qty": 31,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
@@ -1684,8 +1714,8 @@
     "price": "R1 423",
     "price_n": 1423,
     "sku": "981-001407",
-    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual-noise-cancelling-mics-20-hour-battery-multi-device-support",
-    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual-noise-cancelling-mics-20-hour-battery-multi-device-support",
+    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
+    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
     "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
@@ -1806,18 +1836,6 @@
     "sku": "GS2018PS2"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
-    "spec": "16 ports",
-    "price": "R364",
-    "price_n": 364,
-    "sku": "TL-SF1016D",
-    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
-    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
-   },
-   {
     "brand": "Ubiquiti",
     "title": "Ubiquiti 24-Port Blank Keystone Patch Panel",
     "spec": "1U 24-port blank patch panel, cable management bar, Ideal for keystone",
@@ -1873,16 +1891,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
+    "brand": "Hiksemi",
+    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
     "spec": "Storage",
     "price": "R2 265",
     "price_n": 2265,
-    "sku": "PVP301TB28UDG",
-    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "qty": 18,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
+    "sku": "HS-SSD-FUTURE-L-512G",
+    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "qty": 36,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
    },
    {
     "brand": "Seagate",
@@ -2113,8 +2131,8 @@
     "price": "R2 045",
     "price_n": 2045,
     "sku": "BHR8755EU",
-    "handle": "xiaomi-smart-camera-c500-dual-4mp-360-ptz-ai-detection-night-vision",
-    "url": "/products/xiaomi-smart-camera-c500-dual-4mp-360-ptz-ai-detection-night-vision",
+    "handle": "xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
+    "url": "/products/xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
     "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/Xiaomi-Smart-Camera-C500-Dual-Front.jpg"
    },
@@ -2162,7 +2180,7 @@
     "handle": "winx-call-elite-ai-noise-cancelling-wireless-headset",
     "url": "https://ubratech.co.za/products/winx-call-elite-ai-noise-cancelling-wireless-headset",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/WX-HS114_WINX-CALL-Elite-AI-Noise-Cancelling-Wireless-Headset-Black_wr_01a.jpg",
-    "qty": 195,
+    "qty": 194,
     "sku": "WX-HS114"
    },
    {
@@ -2186,7 +2204,7 @@
     "sku": "RD-H376WG",
     "handle": "redragon-over-ear-aurora-gaming-headset-white",
     "url": "/products/redragon-over-ear-aurora-gaming-headset-white",
-    "qty": 113,
+    "qty": 111,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-H376WG_REDRAGON-OVER-EAR-AURORA-WH_wr_01.jpg"
    },
    {
@@ -2250,16 +2268,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN Bluetooth 6.0 USB Adapter",
+    "brand": "Gizzu",
+    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
     "spec": "Cables And Adapters",
     "price": "R126",
     "price_n": 126,
-    "sku": "CM748-75073",
-    "handle": "ugreen-bluetooth-6-0-usb-adapter",
-    "url": "/products/ugreen-bluetooth-6-0-usb-adapter",
-    "qty": 197,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM748-75073_UGREEN-Bluetooth-6.0-USB-Adapter_hr01.jpeg"
+    "sku": "GCPCDP18",
+    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "qty": 115,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
     "brand": "TP-Link",
@@ -2311,16 +2329,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Logitech",
-    "title": "Logitech MK235 Wireless Mouse & Keyboard Combo - Black.…",
-    "spec": "Wired Mouse",
-    "price": "R359",
-    "price_n": 359,
-    "sku": "920-007931",
-    "handle": "logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
-    "url": "/products/logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
-    "qty": 68,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/920-007931_default.jpg"
+    "brand": "Redragon",
+    "title": "REDRAGON Mirage Pro 8000DPI RGB Wireless Gaming Mouse - Black",
+    "spec": "Mice",
+    "price": "R360",
+    "price_n": 360,
+    "sku": "RD-M690-PRO",
+    "handle": "redragon-mirage-pro-8000dpi-rgb-wireless-gaming-mouse-black",
+    "url": "/products/redragon-mirage-pro-8000dpi-rgb-wireless-gaming-mouse-black",
+    "qty": 139,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/RD-M690-PRO_wr_01.jpg"
    },
    {
     "brand": "Winx",
@@ -2341,8 +2359,8 @@
     "price": "R4 294",
     "price_n": 4294,
     "sku": "Q6H-P1",
-    "handle": "keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-nebula-switch-shell-white",
-    "url": "/products/keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-nebula-switch-shell-white",
+    "handle": "keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-q6h-p1",
+    "url": "/products/keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-q6h-p1",
     "qty": 16,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/07/Q6H-P1_Keychron-Q6-HE-QMK-Full-size-Wireless-Custom-Mechanical-Keyboard-Nebula-Switch-%E2%80%93-Shell-White_wr_01a.jpg"
    }
@@ -3071,6 +3089,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-11-30T14:01:35Z",
+ "generated": "2026-11-30T15:01:49Z",
  "v": 3
 }
