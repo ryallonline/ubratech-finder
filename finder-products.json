@@ -333,16 +333,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/06/PCB_CUBE_100U16G_OFFICE_PCBuilder-CUBE-Intel-Core-3-100U-16GB-DDR5-512GB-Windows-11-Pro-Mini-PC_wr_01a.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i5 · 8GB · 512GB SSD (D6RR1EA)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 567",
-    "price_n": 19567,
-    "sku": "D6RR1EA",
-    "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
-    "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
+    "brand": "Lenovo",
+    "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R18 887",
+    "price_n": 18887,
+    "sku": "13HR001JSA",
+    "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
+    "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/D6RR1EA_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
    }
   ],
   "high": [
@@ -358,28 +358,28 @@
     "sku": "BTO105_QCS1250_EMEA"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 8GB · 512GB SSD (BTO104_QCT1250_EMEA)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R24 023",
-    "price_n": 24023,
-    "sku": "BTO104_QCT1250_EMEA",
-    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-8gb-512gb-ssd-bto104_qct1250_emea",
-    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-8gb-512gb-ssd-bto104_qct1250_emea",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO104_QCT1250_EMEA_default.jpg"
+    "brand": "HP",
+    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i7 · 8GB · 512GB SSD (D6RQ1EA)",
+    "spec": "Core i7 · 512GB SSD",
+    "price": "R22 904",
+    "price_n": 22904,
+    "sku": "D6RQ1EA",
+    "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
+    "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
+    "brand": "HP",
+    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 283",
-    "price_n": 27283,
-    "sku": "BTO107_QCT1250_EMEA",
-    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
+    "price": "R26 821",
+    "price_n": 26821,
+    "sku": "BY6U5ET",
+    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
     "brand": "Dell",
@@ -2025,15 +2025,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Standing Air Circulation Fan",
-    "spec": "Appliances",
-    "price": "R2 044",
-    "price_n": 2044,
-    "sku": "BHR9849EU",
-    "handle": "xiaomi-smart-standing-air-circulation-fan",
-    "url": "/products/xiaomi-smart-standing-air-circulation-fan",
-    "qty": 25,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/6932554413064_BHR9849EU_Front-Right.jpeg"
+    "title": "Xiaomi Smart Camera C500 Dual (4MP, 360° PTZ, AI Detection, Night Vision)",
+    "spec": "4MP",
+    "price": "R2 045",
+    "price_n": 2045,
+    "sku": "BHR8755EU",
+    "handle": "xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
+    "url": "/products/xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
+    "qty": 21,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/Xiaomi-Smart-Camera-C500-Dual-Front.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -3095,6 +3095,6 @@
    "total": "R30 714"
   }
  ],
- "generated": "2026-12-01T17:01:28Z",
+ "generated": "2026-12-01T18:02:00Z",
  "v": 3
 }
