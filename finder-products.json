@@ -147,28 +147,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "brand": "Dell",
+    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R29 604",
+    "price_n": 29604,
+    "sku": "DB04250_LNL_202_HOM",
+    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
+    "brand": "Dell",
+    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO211_PB16250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 816",
-    "price_n": 42816,
-    "sku": "21WT001TZA",
-    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
+    "price": "R42 433",
+    "price_n": 42433,
+    "sku": "BTO211_PB16250_EMEA",
+    "handle": "dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
+    "url": "/products/dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
+    "qty": 72,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -554,7 +554,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 17,
+    "qty": 16,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -583,16 +583,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer PM161QT 15.6\" FHD Monitor (UM.ZP1EE.009)",
-    "spec": "15.6\" screen",
-    "price": "R2 832",
-    "price_n": 2832,
-    "sku": "UM.ZP1EE.009",
-    "handle": "acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
-    "url": "/products/acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.ZP1EE.009_default.png"
+    "brand": "Asus",
+    "title": "Asus ZenScreen 16\" FHD IPS 60Hz Portable Monitor",
+    "spec": "16\" screen",
+    "price": "R2 731",
+    "price_n": 2731,
+    "sku": "MB16FC",
+    "handle": "asus-zenscreen-16-fhd-ips-60hz-portable-monitor",
+    "url": "/products/asus-zenscreen-16-fhd-ips-60hz-portable-monitor",
+    "qty": 16,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/MB16FC_Asus_ZenScreen_16_FHD_IPS_60Hz_Portable__wr_01.png"
    },
    {
     "brand": "Xiaomi",
@@ -632,28 +632,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQSZ_default.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ProArt 27\" QHD 1440p IPS 144Hz Monitor with USB Type-C 96W PD",
+    "brand": "Xiaomi",
+    "title": "Xiaomi G Pro 27i 27\" 2K 1440p Mini LED IPS Gaming Monitor (180Hz, 1ms)",
     "spec": "27\" screen",
-    "price": "R8 652",
-    "price_n": 8652,
-    "sku": "PA278CGRV",
-    "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
+    "price": "R8 570",
+    "price_n": 8570,
+    "sku": "ELA5585EU",
+    "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "qty": 47,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
    },
    {
     "brand": "Dell",
-    "title": "Dell P2722HE 27\" FHD IPS Monitor",
+    "title": "Dell UltraSharp U2725QE 27\" 4K Thunderbolt Hub Monitor",
     "spec": "27\" screen",
-    "price": "R17 762",
-    "price_n": 17762,
-    "sku": "210-BMDW",
-    "handle": "dell-p2722he-27-fhd-ips-monitor",
-    "url": "/products/dell-p2722he-27-fhd-ips-monitor",
-    "qty": 20,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BMDW_1_c0eb.png"
+    "price": "R15 826",
+    "price_n": 15826,
+    "sku": "210-BQTL",
+    "handle": "dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
+    "url": "/products/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
+    "qty": 8,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQTL_default.jpg"
    },
    {
     "brand": "Asus",
@@ -704,40 +704,40 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 322pv 21.45\" FHD 100Hz 5ms LED VA Monitor",
-    "spec": "45\" screen",
-    "price": "R2 571",
-    "price_n": 2571,
-    "sku": "HP-9U5A2AA",
-    "handle": "hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "url": "/products/hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "qty": 50,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
+    "brand": "MSI",
+    "title": "MSI MAG 255F E20 25\" FHD 200Hz Rapid IPS Gaming Monitor",
+    "spec": "25\" screen",
+    "price": "R2 467",
+    "price_n": 2467,
+    "sku": "MAG 255F E20",
+    "handle": "msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "url": "/products/msi-mag-255f-e20-25-fhd-200hz-rapid-ips-gaming-monitor",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/MAG-255F-E20_MSI-MAG-255F-E20-25-inch-FHD-200Hz-IPS-Gaming-Monitor-Black_wr_01a.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Odyssey G5 Gaming 27\" QHD Monitor (LS27FG530EUXEN)",
+    "brand": "Xiaomi",
+    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
     "spec": "27\" screen",
-    "price": "R4 406",
-    "price_n": 4406,
-    "sku": "LS27FG530EUXEN",
-    "handle": "samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
-    "url": "/products/samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
-    "qty": 26,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27FG530EUXEN_default.jpg"
+    "price": "R4 240",
+    "price_n": 4240,
+    "sku": "ELA6556EU",
+    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "qty": 104,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
     "brand": "Asus",
-    "title": "Asus ROG Strix 26.5\" 4K 240Hz 0.03ms QD-OLED Gaming Monitor",
-    "spec": "26.5\" screen",
-    "price": "R24 715",
-    "price_n": 24715,
-    "sku": "XG27UCDMG",
-    "handle": "asus-rog-strix-26-5-4k-240hz-0-03ms-qd-oled-gaming-monitor",
-    "url": "/products/asus-rog-strix-26-5-4k-240hz-0-03ms-qd-oled-gaming-monitor",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/5/_/5_1e8e.png"
+    "title": "Asus ProArt 27\" QHD 1440p IPS 144Hz Monitor with USB Type-C 96W PD",
+    "spec": "27\" screen",
+    "price": "R8 652",
+    "price_n": 8652,
+    "sku": "PA278CGRV",
+    "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
+    "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
+    "qty": 21,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
    }
   ],
   "multi": [
@@ -748,7 +748,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 17,
+    "qty": 16,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -824,7 +824,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 271,
+    "qty": 259,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1869,7 +1869,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 80,
+    "qty": 79,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1966,7 +1966,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 271,
+    "qty": 259,
     "sku": "GU30WPRO"
    },
    {
@@ -1978,7 +1978,7 @@
     "sku": "ATOM V650",
     "handle": "antec-atom-v650-non-modular-power-supply",
     "url": "/products/antec-atom-v650-non-modular-power-supply",
-    "qty": 114,
+    "qty": 112,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/ATOM-V650_wr_05.jpg"
    },
    {
@@ -2200,28 +2200,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link N300 High Gain USB Wi-Fi Adapter",
+    "brand": "Ugreen",
+    "title": "UGREEN NW102 Cat6 U/UTP Flat Ethernet Cable 15m - Black",
     "spec": "Cables And Adapters",
-    "price": "R125",
-    "price_n": 125,
-    "sku": "MW300UH",
-    "handle": "tp-link-n300-high-gain-usb-wi-fi-adapter",
-    "url": "/products/tp-link-n300-high-gain-usb-wi-fi-adapter",
-    "qty": 65,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__18__825e.png"
+    "price": "R127",
+    "price_n": 127,
+    "sku": "NW102-50180",
+    "handle": "ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
+    "url": "/products/ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
+    "qty": 7,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/NW102-50172-wr-01.jpg"
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link Archer T4U AC1300 High Gain Dual Band Wi-Fi USB Adapter Router",
+    "title": "TP-Link AX1800 USB Wireless Adapter",
     "spec": "Cables And Adapters",
     "price": "R414",
     "price_n": 414,
-    "sku": "ARCHER-T4U-PLUS",
-    "handle": "tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "url": "/products/tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_T4U_PLUS_1_abee.png"
+    "sku": "ARCHER-TX20U",
+    "handle": "tp-link-ax1800-usb-wireless-adapter",
+    "url": "/products/tp-link-ax1800-usb-wireless-adapter",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_TX20U_cdc8.jpg"
    },
    {
     "brand": "HP",
@@ -2249,6 +2249,17 @@
     "sku": "920-008685"
    },
    {
+    "brand": "Logitech",
+    "title": "Logitech C920s Pro Full-HD Webcam",
+    "spec": "Sharp video for calls",
+    "price": "R1 616",
+    "handle": "logitech-c920s-pro-full-hd-usb-webcam",
+    "url": "https://ubratech.co.za/products/logitech-c920s-pro-full-hd-usb-webcam",
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/6/960_001252_9ebb.jpg",
+    "qty": 6,
+    "sku": "960-001252"
+   },
+   {
     "brand": "Redragon",
     "title": "Redragon BM-4049 1200DPI Wired Optical Mouse",
     "spec": "Mice",
@@ -2262,27 +2273,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 79,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
     "brand": "Redragon",
-    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
+    "title": "Redragon K673 UCAL 75% Magnetic Ultramag Switch Wired Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K668WBO-WL",
-    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
+    "price": "R738",
+    "price_n": 738,
+    "sku": "RD-K673WB-RGB-M",
+    "handle": "redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
+    "url": "/products/redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
+    "qty": 116,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-K673WB-RGB-M_Redragon-K673-UCAL-75-Magnetic-Ultramag-Switch-Wired-Keyboard-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2345,7 +2356,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 70,
+    "qty": 62,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -2409,7 +2420,7 @@
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 103,
+    "qty": 59,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
@@ -2433,7 +2444,7 @@
     "sku": "DS-2CD2T46G2H-4I-4MM",
     "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
     "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "qty": 159,
+    "qty": 156,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
@@ -2459,7 +2470,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23397,
+    "qty": 23387,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2509,7 +2520,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23397,
+    "qty": 23387,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2559,7 +2570,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23397,
+    "qty": 23387,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -3005,22 +3016,22 @@
      "brand": "Seagate",
      "title": "Seagate SkyHawk 2TB Surveillance Drive",
      "spec": "3.5\" screen",
-     "price": "R2 974",
-     "price_n": 2974,
+     "price": "R2 957",
+     "price_n": 2957,
      "sku": "ST2000VX017",
      "handle": "seagate-skyhawk-surveillance-2tb-3-5-sata-internal-hdd",
      "url": "/products/seagate-skyhawk-surveillance-2tb-3-5-sata-internal-hdd",
-     "qty": 4,
+     "qty": 399,
      "image": "https://www.pinnacle.co.za/media/catalog/product/S/T/ST2000VX017_9199.jpg",
      "role": "Storage",
      "note": "Built to record all day",
      "kit_qty": 1
     }
    ],
-   "total_n": 8772,
-   "total": "R8 772"
+   "total_n": 8755,
+   "total": "R8 755"
   }
  ],
- "generated": "2026-12-01T12:02:17Z",
+ "generated": "2026-12-01T13:01:49Z",
  "v": 3
 }
