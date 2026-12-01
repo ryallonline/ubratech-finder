@@ -105,20 +105,20 @@
     "sku": "PV15250_RPLU_001_P8L",
     "handle": "dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
     "url": "/products/dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
-    "qty": 556,
+    "qty": 531,
     "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_001_P8L_f32d.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G1iR 14' Core-5 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Core 5 · 16GB RAM",
-    "price": "R19 190",
-    "price_n": 19190,
-    "sku": "C38KYAT",
-    "handle": "hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KYAT_6615.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -147,28 +147,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R29 604",
-    "price_n": 29604,
-    "sku": "DB04250_LNL_202_HOM",
-    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
-    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO211_PB16250_EMEA)",
+    "brand": "Lenovo",
+    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 433",
-    "price_n": 42433,
-    "sku": "BTO211_PB16250_EMEA",
-    "handle": "dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "url": "/products/dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "qty": 72,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
+    "price": "R42 816",
+    "price_n": 42816,
+    "sku": "21WT001TZA",
+    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -2373,15 +2373,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
     "spec": "4MP",
-    "price": "R2 727",
-    "price_n": 2727,
-    "sku": "DS-2CD2046G2H-I-2.8MM",
-    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 184,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
+    "price": "R2 931",
+    "price_n": 2931,
+    "sku": "DS-2CD2146G2H-I-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "qty": 218,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
    },
    {
     "brand": "Hikvision",
@@ -2435,15 +2435,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
+    "title": "Hikvision 4MP Acusense Bullet Camera",
     "spec": "4MP",
-    "price": "R3 385",
-    "price_n": 3385,
-    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
-    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
+    "price": "R3 533",
+    "price_n": 3533,
+    "sku": "DS-2CD2T46G2H-4I-2.8MM",
+    "handle": "hikvision-4mp-acusense-bullet-camera",
+    "url": "/products/hikvision-4mp-acusense-bullet-camera",
+    "qty": 10,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
    },
    {
     "brand": "Hikvision",
@@ -2485,15 +2485,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
+    "title": "Hikvision 4MP Darkfighter Fiexed Bullet IP Camera",
     "spec": "4MP",
     "price": "R3 533",
     "price_n": 3533,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 10,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
+    "sku": "DS-2CD2T46G2H-4I-4MM",
+    "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "qty": 161,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
     "brand": "Hikvision",
@@ -3080,6 +3080,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-12-01T06:01:54Z",
+ "generated": "2026-12-01T07:01:40Z",
  "v": 3
 }
