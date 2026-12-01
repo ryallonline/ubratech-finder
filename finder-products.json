@@ -80,7 +80,7 @@
     "price": "R17 881",
     "handle": "lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
     "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0078ZA_default.jpg",
     "sku": "83GW0078ZA"
    },
@@ -98,15 +98,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R17 628",
-    "price_n": 17628,
-    "sku": "NX.ELVEA.001",
-    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "qty": 57,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 24,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -209,16 +209,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZAEA_006_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Predator HELIOS NEO 16 AI Gaming Laptop — Core Ultra 9 · 16GB · 1TB SSD · RTX 5070",
-    "spec": "Core Ultra 9 · 1TB SSD",
-    "price": "R50 255",
-    "price_n": 50255,
-    "sku": "NH.U42EA.003",
-    "handle": "acer-predator-helios-neo-16-ai-gaming-laptop-core-ultra-9-16gb-1tb-ssd-rtx-5070",
-    "url": "/products/acer-predator-helios-neo-16-ai-gaming-laptop-core-ultra-9-16gb-1tb-ssd-rtx-5070",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/NH_U42EA_003_Acer_Predator_HELIOS_NEO_16_AI_Gaming_La_wr_01.png"
+    "brand": "Asus",
+    "title": "Asus Zenbook S16 UM5606GA 16\" 3K OLED 120Hz Ryzen AI 9-465 16GB 1TB Win 11 Pro Notebook",
+    "spec": "Ryzen AI 9 · 16\" screen · 16GB RAM",
+    "price": "R40 967",
+    "price_n": 40967,
+    "sku": "UM5606GA-O91610G0X",
+    "handle": "asus-zenbook-s16-um5606ga-16-3k-oled-120hz-ryzen-ai-9-465-16gb-1tb-win-11-pro-notebook",
+    "url": "/products/asus-zenbook-s16-um5606ga-16-3k-oled-120hz-ryzen-ai-9-465-16gb-1tb-win-11-pro-notebook",
+    "qty": 10,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/Z/e/Zenbook_S16_UM5606GA_Product_photo_3G_Antrim_Gray_03__1__de3e.jpg"
    },
    {
     "brand": "Dell",
@@ -243,7 +243,7 @@
     "price": "R17 313",
     "handle": "dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
-    "qty": 14,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO001_QVS1260_EMEA_default.png",
     "sku": "BTO001_QVS1260_EMEA"
    },
@@ -339,7 +339,7 @@
     "sku": "PCB_CUBE_3500U16GB_OFFICE",
     "handle": "pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
     "url": "/products/pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
-    "qty": 6,
+    "qty": 5,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/PCB_CUBE_3500U16GB_OFFICE_PCBuilder-CUBE-Ryzen-5-3500U-16GB-DDR4-512GB-Windows-11-Pro-Mini-PC_wr_01.jpg"
    },
    {
@@ -405,15 +405,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro Micro QCM1250 Core U5-235T 16GB 512GB Win 11 Pro Desktop",
+    "spec": "16GB RAM",
+    "price": "R30 070",
+    "price_n": 30070,
+    "sku": "BTO106_QCM1250",
+    "handle": "dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
+    "url": "/products/dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
+    "qty": 4,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO106_QCM1250_2eba.jpg"
    },
    {
     "brand": "Dell",
@@ -424,7 +424,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 13,
+    "qty": 11,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ],
@@ -438,7 +438,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 13,
+    "qty": 11,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ]
@@ -508,16 +508,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__48__bbef.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Predator HELIOS NEO 16 AI Gaming Laptop — Core Ultra 9 · 16GB · 1TB SSD · RTX 5070",
-    "spec": "Core Ultra 9 · 1TB SSD",
-    "price": "R50 255",
-    "price_n": 50255,
-    "sku": "NH.U42EA.003",
-    "handle": "acer-predator-helios-neo-16-ai-gaming-laptop-core-ultra-9-16gb-1tb-ssd-rtx-5070",
-    "url": "/products/acer-predator-helios-neo-16-ai-gaming-laptop-core-ultra-9-16gb-1tb-ssd-rtx-5070",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/NH_U42EA_003_Acer_Predator_HELIOS_NEO_16_AI_Gaming_La_wr_01.png"
+    "brand": "Dell",
+    "title": "Dell Alienware 15 Aurora 15.3\" Core-7 32GB 1TB Win 11 Home Notebook",
+    "spec": "Core 7 · 15.3\" screen · 32GB RAM",
+    "price": "R49 786",
+    "price_n": 49786,
+    "sku": "DA15260_EDB5_SPL",
+    "handle": "dell-alienware-15-aurora-15-3-core-7-32gb-1tb-win-11-home-notebook",
+    "url": "/products/dell-alienware-15-aurora-15-3-core-7-32gb-1tb-win-11-home-notebook",
+    "qty": 17,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__97__74c5.png"
    },
    {
     "brand": "Dell",
@@ -567,7 +567,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 99,
+    "qty": 48,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -628,7 +628,7 @@
     "sku": "210-BQSZ",
     "handle": "dell-pro-27-plus-qhd-usb-c-hub-monitor-p2725de-68-6cm-27-0",
     "url": "/products/dell-pro-27-plus-qhd-usb-c-hub-monitor-p2725de-68-6cm-27-0",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQSZ_default.jpg"
    },
    {
@@ -785,7 +785,7 @@
     "sku": "ELA6568EU",
     "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
     "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 107,
+    "qty": 106,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
@@ -925,7 +925,7 @@
     "sku": "5E1200UI",
     "handle": "eaton-5e-1200va-gen2-ups",
     "url": "/products/eaton-5e-1200va-gen2-ups",
-    "qty": 34,
+    "qty": 33,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E1200UI_66a3.png"
    },
    {
@@ -988,7 +988,7 @@
     "sku": "SMC1000IC",
     "handle": "apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
     "url": "/products/apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/SMC1000IC_default.jpg"
    },
    {
@@ -1037,7 +1037,7 @@
     "sku": "SMC1000IC",
     "handle": "apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
     "url": "/products/apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/SMC1000IC_default.jpg"
    },
    {
@@ -1320,7 +1320,7 @@
     "brand": "HP",
     "title": "HP LaserJet Pro MFP 4103FDW Mono All-in-One",
     "spec": "Laser · sharp text · low running cost",
-    "price": "R8 948",
+    "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "qty": 77,
@@ -1341,27 +1341,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP 410A Yellow LaserJet M452/MFP M477",
-    "spec": "Printers",
-    "price": "R2 974",
-    "price_n": 2974,
-    "sku": "CF412A",
-    "handle": "hp-410a-yellow-laserjet-m452-mfp-m477",
-    "url": "/products/hp-410a-yellow-laserjet-m452-mfp-m477",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/CF412A_default.jpg"
-   },
-   {
-    "brand": "HP",
     "title": "HP 410A Magenta LaserJet M452/MFP M477",
     "spec": "Printers",
-    "price": "R3 110",
-    "price_n": 3110,
+    "price": "R2 947",
+    "price_n": 2947,
     "sku": "CF413A",
     "handle": "hp-410a-magenta-laserjet-m452-mfp-m477",
     "url": "/products/hp-410a-magenta-laserjet-m452-mfp-m477",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
+   },
+   {
+    "brand": "HP",
+    "title": "HP 410A Yellow LaserJet M452/MFP M477",
+    "spec": "Printers",
+    "price": "R3 007",
+    "price_n": 3007,
+    "sku": "CF412A",
+    "handle": "hp-410a-yellow-laserjet-m452-mfp-m477",
+    "url": "/products/hp-410a-yellow-laserjet-m452-mfp-m477",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/CF412A_default.jpg"
    }
   ],
   "photo": [],
@@ -1370,7 +1370,7 @@
     "brand": "HP",
     "title": "HP LaserJet Pro MFP 4103FDW Mono All-in-One",
     "spec": "All-in-one · built for an office",
-    "price": "R8 948",
+    "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "qty": 77,
@@ -1381,8 +1381,8 @@
     "brand": "HP",
     "title": "HP LaserJet Enterprise 700 MFP M725dn 3in1 All-in-One Printer (CF066A)",
     "spec": "Printers",
-    "price": "R58 277",
-    "price_n": 58277,
+    "price": "R55 875",
+    "price_n": 55875,
     "sku": "CF066A",
     "handle": "hp-laserjet-enterprise-700-mfp-m725dn-3in1-all-in-one-printer-cf066a",
     "url": "/products/hp-laserjet-enterprise-700-mfp-m725dn-3in1-all-in-one-printer-cf066a",
@@ -1585,7 +1585,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 29,
+    "qty": 19,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -2029,7 +2029,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 119,
+    "qty": 118,
     "sku": "BHR9664EU"
    },
    {
@@ -2077,7 +2077,7 @@
     "sku": "BHR0883EU",
     "handle": "xiaomi-smart-double-stack-air-fryer-12l",
     "url": "/products/xiaomi-smart-double-stack-air-fryer-12l",
-    "qty": 83,
+    "qty": 76,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR0883EU_Xiaomi-Smart-Double-Stack-Air-Fryer-12L_wr_01a.jpg"
    }
   ],
@@ -2136,7 +2136,7 @@
     "sku": "RD-H894",
     "handle": "redragon-h894-titan-wireless-gaming-headset-black",
     "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 150,
+    "qty": 148,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
@@ -2245,7 +2245,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 41,
+    "qty": 40,
     "sku": "920-008685"
    },
    {
@@ -2274,15 +2274,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon K673 UCAL 75% Magnetic Ultramag Switch Wired Keyboard - Black",
+    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
     "spec": "Keyboards",
-    "price": "R738",
-    "price_n": 738,
-    "sku": "RD-K673WB-RGB-M",
-    "handle": "redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
-    "url": "/products/redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
-    "qty": 116,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-K673WB-RGB-M_Redragon-K673-UCAL-75-Magnetic-Ultramag-Switch-Wired-Keyboard-Black_wr_01a.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K668WBO-WL",
+    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
     "brand": "Keychron",
@@ -2433,7 +2433,7 @@
     "sku": "DS-2CD2T46G2H-4I-4MM",
     "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
     "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "qty": 161,
+    "qty": 159,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
@@ -3021,6 +3021,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-12-01T11:19:29Z",
+ "generated": "2026-12-01T12:02:17Z",
  "v": 3
 }
