@@ -9,7 +9,7 @@
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 48,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg",
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET%238GB_default.jpg",
     "sku": "DF6L7ET"
    },
    {
@@ -28,12 +28,12 @@
     "brand": "Asus",
     "title": "Asus VivoBook Go 15\" Intel N150 8GB 256GB Win 11 Home Notebook - Mixed Black",
     "spec": "Intel N150 · 15\" screen · 8GB RAM",
-    "price": "R8 677",
-    "price_n": 8677,
+    "price": "R8 681",
+    "price_n": 8681,
     "sku": "E1504TA-N82B0W",
     "handle": "asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
     "url": "/products/asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
-    "qty": 149,
+    "qty": 840,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__42__340b.png"
    },
    {
@@ -97,16 +97,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 15.6\" Core-i5 8GB 512GB Win 11 Pro Notebook",
-    "spec": "Core i5 · 15.6\" screen · 8GB RAM",
-    "price": "R15 991",
-    "price_n": 15991,
-    "sku": "PV15250_RPLU_001_P8L",
-    "handle": "dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
-    "qty": 531,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_001_P8L_f32d.jpg"
+    "brand": "HP",
+    "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R16 597",
+    "price_n": 16597,
+    "sku": "C67GLEA",
+    "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/C/6/C67GCEA_1f78.jpg"
    },
    {
     "brand": "Dell",
@@ -424,7 +424,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 16,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ],
@@ -438,7 +438,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 16,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ]
@@ -454,7 +454,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 38,
+    "qty": 37,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -554,7 +554,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 38,
+    "qty": 37,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -603,7 +603,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 32,
+    "qty": 28,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -749,7 +749,7 @@
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 49,
+    "qty": 39,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
@@ -797,7 +797,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 32,
+    "qty": 28,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -1143,15 +1143,15 @@
    },
    {
     "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
-    "spec": "Router",
-    "price": "R1 064",
-    "price_n": 1064,
-    "sku": "M1200 2PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "qty": 200,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
+    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
+    "spec": "Wi-Fi 6",
+    "price": "R1 111",
+    "price_n": 1111,
+    "sku": "M3000W 1PACK",
+    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "qty": 205,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1683,7 +1683,7 @@
     "sku": "RD-H889",
     "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
     "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 115,
+    "qty": 114,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
@@ -3080,6 +3080,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-12-01T07:01:40Z",
+ "generated": "2026-12-01T08:02:05Z",
  "v": 3
 }
