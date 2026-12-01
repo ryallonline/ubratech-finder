@@ -25,16 +25,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.051_default.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus VivoBook Go 15\" Intel N150 8GB 256GB Win 11 Home Notebook - Mixed Black",
-    "spec": "Intel N150 · 15\" screen · 8GB RAM",
-    "price": "R8 681",
-    "price_n": 8681,
-    "sku": "E1504TA-N82B0W",
-    "handle": "asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
-    "url": "/products/asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
-    "qty": 842,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__42__340b.png"
+    "brand": "Acer",
+    "title": "Acer Lite 15 R3 5400U 8 256 15.6\" FHD IPS SLIM BEZEL Windows 11 Home",
+    "spec": "15.6\" screen",
+    "price": "R9 065",
+    "price_n": 9065,
+    "sku": "NX.DZAEA.002",
+    "handle": "acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
+    "url": "/products/acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
+    "qty": 7,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
     "brand": "Acer",
@@ -63,38 +63,16 @@
   ],
   "mid": [
    {
-    "brand": "Lenovo",
-    "title": "Lenovo V15 Laptop — Core i3 · 256GB SSD",
-    "spec": "Core i3 · 256GB SSD",
-    "price": "R12 591",
-    "handle": "lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
-    "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg",
-    "sku": "83GW006CZA"
-   },
-   {
-    "brand": "Lenovo",
-    "title": "Lenovo V15 Laptop — Core i5 · 512GB SSD",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R17 881",
-    "handle": "lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
-    "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i5-512gb-ssd-83gw0078za",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0078ZA_default.jpg",
-    "sku": "83GW0078ZA"
-   },
-   {
-    "brand": "Lenovo",
-    "title": "Lenovo V15 G4 IRU Laptop — Core i5 · 8GB · 512GB SSD",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R13 725",
-    "price_n": 13725,
-    "sku": "83GW0077ZA",
-    "handle": "lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
-    "url": "/products/lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
+    "brand": "Asus",
+    "title": "Asus VivoBook 15 X1504VAP 15.6\" Core 5-120U 8GB 512GB Win 11 Home Notebook - Quiet Blue",
+    "spec": "Core 5 · 15.6\" screen · 8GB RAM",
+    "price": "R13 347",
+    "price_n": 13347,
+    "sku": "X1504VAP-I58512BL4W",
+    "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
+    "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
+    "qty": 135,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
     "brand": "Acer",
@@ -110,15 +88,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
+    "spec": "15.6\" screen · 8GB RAM",
+    "price": "R20 243",
+    "price_n": 20243,
+    "sku": "PV15250_RPLU_004_P8L",
+    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "qty": 246,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
    },
    {
     "brand": "HP",
@@ -143,7 +121,7 @@
     "sku": "PV15250_RPLU_002_M_HOM",
     "handle": "dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
     "url": "/products/dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
-    "qty": 30,
+    "qty": 29,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
@@ -159,16 +137,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO211_PB16250_EMEA)",
+    "brand": "Lenovo",
+    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 433",
-    "price_n": 42433,
-    "sku": "BTO211_PB16250_EMEA",
-    "handle": "dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "url": "/products/dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "qty": 72,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
+    "price": "R42 816",
+    "price_n": 42816,
+    "sku": "21WT001TZA",
+    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -212,8 +190,8 @@
     "brand": "Asus",
     "title": "Asus Zenbook S16 UM5606GA 16\" 3K OLED 120Hz Ryzen AI 9-465 16GB 1TB Win 11 Pro Notebook",
     "spec": "Ryzen AI 9 · 16\" screen · 16GB RAM",
-    "price": "R40 967",
-    "price_n": 40967,
+    "price": "R39 665",
+    "price_n": 39665,
     "sku": "UM5606GA-O91610G0X",
     "handle": "asus-zenbook-s16-um5606ga-16-3k-oled-120hz-ryzen-ai-9-465-16gb-1tb-win-11-pro-notebook",
     "url": "/products/asus-zenbook-s16-um5606ga-16-3k-oled-120hz-ryzen-ai-9-465-16gb-1tb-win-11-pro-notebook",
@@ -254,7 +232,7 @@
     "price": "R20 147",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 5,
+    "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
     "sku": "13DM0038SA"
    },
@@ -315,7 +293,7 @@
     "price": "R20 147",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 5,
+    "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
     "sku": "13DM0038SA"
    },
@@ -326,7 +304,7 @@
     "price": "R25 861",
     "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
     "sku": "BTO105_QCS1250_EMEA"
    },
@@ -375,7 +353,7 @@
     "price": "R25 861",
     "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
     "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
     "sku": "BTO105_QCS1250_EMEA"
    },
@@ -449,8 +427,8 @@
     "brand": "Asus",
     "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
     "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
-    "price": "R20 896",
-    "price_n": 20896,
+    "price": "R19 391",
+    "price_n": 19391,
     "sku": "FA506NCG-78512B0W",
     "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
     "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
@@ -499,8 +477,8 @@
     "brand": "Asus",
     "title": "Asus TUF Gaming F16 16\" Core-i7 16GB 512GB Win 11 Home Notebook",
     "spec": "Core i7 · 16\" screen · 16GB RAM",
-    "price": "R37 492",
-    "price_n": 37492,
+    "price": "R35 887",
+    "price_n": 35887,
     "sku": "FX608JHI-I716512G0W",
     "handle": "asus-tuf-gaming-f16-16-core-i7-16gb-512gb-win-11-home-notebook",
     "url": "/products/asus-tuf-gaming-f16-16-core-i7-16gb-512gb-win-11-home-notebook",
@@ -508,16 +486,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__48__bbef.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 15 Aurora 15.3\" Core-7 32GB 1TB Win 11 Home Notebook",
-    "spec": "Core 7 · 15.3\" screen · 32GB RAM",
-    "price": "R49 786",
-    "price_n": 49786,
-    "sku": "DA15260_EDB5_SPL",
-    "handle": "dell-alienware-15-aurora-15-3-core-7-32gb-1tb-win-11-home-notebook",
-    "url": "/products/dell-alienware-15-aurora-15-3-core-7-32gb-1tb-win-11-home-notebook",
-    "qty": 17,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__97__74c5.png"
+    "brand": "Asus",
+    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
+    "spec": "Ryzen 9 · 1TB SSD",
+    "price": "R50 621",
+    "price_n": 50621,
+    "sku": "G614PP-91610GR0W",
+    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
    },
    {
     "brand": "Dell",
@@ -554,7 +532,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 16,
+    "qty": 15,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -571,28 +549,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 118,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 27\" FHD Monitor",
+    "spec": "27\" screen",
+    "price": "R2 379",
+    "price_n": 2379,
+    "sku": "B1GM6AS",
+    "handle": "hp-series-3-pro-27-fhd-monitor",
+    "url": "/products/hp-series-3-pro-27-fhd-monitor",
+    "qty": 47,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__63__fa1c.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ZenScreen 16\" FHD IPS 60Hz Portable Monitor",
-    "spec": "16\" screen",
-    "price": "R2 731",
-    "price_n": 2731,
-    "sku": "MB16FC",
-    "handle": "asus-zenscreen-16-fhd-ips-60hz-portable-monitor",
-    "url": "/products/asus-zenscreen-16-fhd-ips-60hz-portable-monitor",
-    "qty": 16,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/MB16FC_Asus_ZenScreen_16_FHD_IPS_60Hz_Portable__wr_01.png"
+    "brand": "Acer",
+    "title": "Acer PM161QT 15.6\" FHD Monitor (UM.ZP1EE.009)",
+    "spec": "15.6\" screen",
+    "price": "R2 832",
+    "price_n": 2832,
+    "sku": "UM.ZP1EE.009",
+    "handle": "acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
+    "url": "/products/acer-pm161qt-15-6-fhd-monitor-um-zp1ee-009",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.ZP1EE.009_default.png"
    },
    {
     "brand": "Xiaomi",
@@ -652,7 +630,7 @@
     "sku": "210-BQTL",
     "handle": "dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
     "url": "/products/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
-    "qty": 8,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQTL_default.jpg"
    },
    {
@@ -687,7 +665,7 @@
     "price": "R2 391",
     "handle": "acer-27-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-27-ips-fhd-120hz-monitor-3yr",
-    "qty": 6,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HE1EE.G08_default.jpg",
     "sku": "UM.HE1EE.G08"
    },
@@ -748,7 +726,7 @@
     "price": "R2 265",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 16,
+    "qty": 15,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -913,7 +891,7 @@
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 31,
+    "qty": 27,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -1869,7 +1847,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 79,
+    "qty": 78,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1944,7 +1922,7 @@
     "handle": "asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "url": "https://ubratech.co.za/products/asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/PRIME-750B-BLACK_Asus-PRIME-750W-80-PLUS-Bronze-ATX-Non-modular-Power-Supply_wr_01a.jpg",
-    "qty": 53,
+    "qty": 52,
     "sku": "PRIME-750B-BLACK"
    },
    {
@@ -1978,7 +1956,7 @@
     "sku": "ATOM V650",
     "handle": "antec-atom-v650-non-modular-power-supply",
     "url": "/products/antec-atom-v650-non-modular-power-supply",
-    "qty": 112,
+    "qty": 113,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/ATOM-V650_wr_05.jpg"
    },
    {
@@ -2272,16 +2250,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
-    "spec": "Mice",
-    "price": "R374",
-    "price_n": 374,
-    "sku": "BHR8849GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "qty": 79,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
+    "brand": "Redragon",
+    "title": "Redragon K617 FIZZ 60% Wired RGB Gaming Keyboard - Black",
+    "spec": "Keyboards",
+    "price": "R378",
+    "price_n": 378,
+    "sku": "RD-K617-RGB",
+    "handle": "redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
+    "url": "/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
+    "qty": 115,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
    },
    {
     "brand": "Redragon",
@@ -2325,15 +2303,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 931",
-    "price_n": 2931,
-    "sku": "DS-2CD2146G2H-I-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "qty": 218,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
+    "price": "R2 727",
+    "price_n": 2727,
+    "sku": "DS-2CD2046G2H-I-2.8MM",
+    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
+    "qty": 184,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
     "brand": "Hikvision",
@@ -2356,7 +2334,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 62,
+    "qty": 43,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -2437,15 +2415,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Darkfighter Fiexed Bullet IP Camera",
+    "title": "Hikvision 4MP Acusense Bullet Camera",
     "spec": "4MP",
     "price": "R3 533",
     "price_n": 3533,
-    "sku": "DS-2CD2T46G2H-4I-4MM",
-    "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "qty": 156,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
+    "sku": "DS-2CD2T46G2H-4I-2.8MM",
+    "handle": "hikvision-4mp-acusense-bullet-camera",
+    "url": "/products/hikvision-4mp-acusense-bullet-camera",
+    "qty": 10,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
    },
    {
     "brand": "Hikvision",
@@ -3032,6 +3010,6 @@
    "total": "R8 755"
   }
  ],
- "generated": "2026-12-01T13:01:49Z",
+ "generated": "2026-12-01T14:01:41Z",
  "v": 3
 }
