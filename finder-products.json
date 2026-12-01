@@ -97,16 +97,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R16 597",
-    "price_n": 16597,
-    "sku": "C67GLEA",
-    "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/C/6/C67GCEA_1f78.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 15 15.6\" Core-i5 8GB 512GB Win 11 Pro Notebook",
+    "spec": "Core i5 · 15.6\" screen · 8GB RAM",
+    "price": "R15 991",
+    "price_n": 15991,
+    "sku": "PV15250_RPLU_001_P8L",
+    "handle": "dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
+    "qty": 556,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_001_P8L_f32d.jpg"
    },
    {
     "brand": "HP",
@@ -147,28 +147,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "brand": "Dell",
+    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R29 604",
+    "price_n": 29604,
+    "sku": "DB04250_LNL_202_HOM",
+    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
+    "brand": "Dell",
+    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO211_PB16250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 816",
-    "price_n": 42816,
-    "sku": "21WT001TZA",
-    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
+    "price": "R42 433",
+    "price_n": 42433,
+    "sku": "BTO211_PB16250_EMEA",
+    "handle": "dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
+    "url": "/products/dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
+    "qty": 72,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -3080,6 +3080,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-12-01T04:01:30Z",
+ "generated": "2026-12-01T05:01:34Z",
  "v": 3
 }
