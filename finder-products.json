@@ -9,7 +9,7 @@
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 48,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET%238GB_default.jpg",
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg",
     "sku": "DF6L7ET"
    },
    {
@@ -749,7 +749,7 @@
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 50,
+    "qty": 49,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
@@ -2807,16 +2807,16 @@
    },
    {
     "brand": "BDCOM",
-    "title": "BDCOM 24 Port Managed Gigabit PoE Switch",
-    "spec": "Managed - 370W Power Budget, 24 x GB PoE Ports and 4 x SFP Ports, Laye",
-    "price": "R6 097",
-    "price_n": 6097,
-    "uid": "UT-E20B43F7",
-    "pn": "S2528P",
-    "handle": "bdcom-24-port-managed-gigabit-poe-switch",
-    "url": "/pages/bdcom-24-port-managed-gigabit-poe-switch",
+    "title": "BDCOM 16 Port Gigabit PoE Switch",
+    "spec": "Managed - 16 x GB PoE Ports and 4 x SFP Ports, Layer 2",
+    "price": "R5 791",
+    "price_n": 5791,
+    "uid": "UT-8144DA6B",
+    "pn": "S2520-P",
+    "handle": "bdcom-16-port-gigabit-poe-switch",
+    "url": "/pages/bdcom-16-port-gigabit-poe-switch",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/3/8/1/4/3814.jpg",
+    "image": "https://miro.co.za/img/p/8/4/6/3/8463.jpg",
     "enquiry": true
    },
    {
@@ -3080,6 +3080,6 @@
    "total": "R8 772"
   }
  ],
- "generated": "2026-12-01T05:01:34Z",
+ "generated": "2026-12-01T06:01:54Z",
  "v": 3
 }
