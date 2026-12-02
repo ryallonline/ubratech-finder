@@ -87,16 +87,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO16 51 77QK Laptop — Core Ultra 7 · 16GB · 512GB SSD (NX.EM3EA.003)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R20 462",
-    "price_n": 20462,
-    "sku": "NX.EM3EA.003",
-    "handle": "acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
-    "url": "/products/acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
-    "qty": 76,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.003_default.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
+    "spec": "15.6\" screen · 8GB RAM",
+    "price": "R20 243",
+    "price_n": 20243,
+    "sku": "PV15250_RPLU_004_P8L",
+    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "qty": 246,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
    },
    {
     "brand": "HP",
@@ -171,7 +171,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 55,
+    "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -320,7 +320,7 @@
     "sku": "BTO001_QVT1260_EMEA",
     "handle": "dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
     "url": "/products/dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
-    "qty": 96,
+    "qty": 91,
     "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO001_QVT1260_EMEA_aad7.jpg"
    }
   ],
@@ -334,7 +334,7 @@
     "sku": "D6RQ1EA",
     "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
     "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
-    "qty": 11,
+    "qty": 6,
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
@@ -392,6 +392,18 @@
  "gaming": {
   "entry": [
    {
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R9 852",
+    "price_n": 9852,
+    "sku": "PCB_BASE_01",
+    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+   },
+   {
     "brand": "Asus",
     "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
     "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
@@ -412,7 +424,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 55,
+    "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -481,6 +493,18 @@
   "desktop": [
    {
     "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R9 852",
+    "price_n": 9852,
+    "sku": "PCB_BASE_01",
+    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+   },
+   {
+    "brand": "PCBuilder",
     "title": "PCBuilder Ryzen 5 7600 MAVERICK Windows 11 Gaming PC (PCB_MAVERICK_02)",
     "spec": "Ryzen 5",
     "price": "R43 361",
@@ -513,7 +537,7 @@
     "price": "R2 474",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 12,
+    "qty": 6,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -526,7 +550,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 27,
+    "qty": 45,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -648,7 +672,7 @@
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 35,
+    "qty": 19,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
@@ -696,7 +720,7 @@
     "price": "R2 474",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 12,
+    "qty": 6,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -759,7 +783,7 @@
     "price": "R442",
     "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
     "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
-    "qty": 54,
+    "qty": 52,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
     "sku": "LAL-R1818"
    },
@@ -929,18 +953,6 @@
    },
    {
     "brand": "APC",
-    "title": "APC Smart Line Interactive 1000VA/ 1KVA 600W UPS Tower Rack Mount…",
-    "spec": "1KVA UPS",
-    "price": "R8 563",
-    "price_n": 8563,
-    "sku": "SMC1000IC",
-    "handle": "apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
-    "url": "/products/apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SMC1000IC_default.jpg"
-   },
-   {
-    "brand": "APC",
     "title": "APC Smart-UPS 1000VA LCD 230V with SmartConnect",
     "spec": "Ups And Power",
     "price": "R10 199",
@@ -978,27 +990,15 @@
    },
    {
     "brand": "APC",
-    "title": "APC Smart Line Interactive 1000VA/ 1KVA 600W UPS Tower Rack Mount…",
-    "spec": "1KVA UPS",
-    "price": "R8 563",
-    "price_n": 8563,
-    "sku": "SMC1000IC",
-    "handle": "apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
-    "url": "/products/apc-smart-line-interactive-1000va-1kva-600w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
+    "title": "APC Smart Line Interactive 3000VA/ 3KVA 2100W UPS Tower Rack Mount…",
+    "spec": "3KVA UPS",
+    "price": "R28 446",
+    "price_n": 28446,
+    "sku": "SMC3000I",
+    "handle": "apc-smart-line-interactive-3000va-3kva-2100w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
+    "url": "/products/apc-smart-line-interactive-3000va-3kva-2100w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace",
     "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SMC1000IC_default.jpg"
-   },
-   {
-    "brand": "APC",
-    "title": "APC Smart Line Interative 2000VA/ 2KVA 1300W UPS Rack Rack mount…",
-    "spec": "2KVA UPS",
-    "price": "R21 584",
-    "price_n": 21584,
-    "sku": "SMC2000I-2U",
-    "handle": "apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "url": "/products/apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SMC2000I-2U_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SMC3000I_default.jpg"
    },
    {
     "brand": "APC",
@@ -1440,12 +1440,12 @@
     "brand": "Dell",
     "title": "Dell Pro SD25 USB-C Smart Docking Station",
     "spec": "Docking Station",
-    "price": "R4 740",
-    "price_n": 4740,
+    "price": "R4 898",
+    "price_n": 4898,
     "sku": "210-BRFM",
     "handle": "dell-pro-sd25-usb-c-smart-docking-station",
     "url": "/products/dell-pro-sd25-usb-c-smart-docking-station",
-    "qty": 4,
+    "qty": 56,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BRFM_8aa0.jpg"
    }
   ],
@@ -1490,12 +1490,12 @@
     "brand": "Dell",
     "title": "Dell Pro SD25 USB-C Smart Docking Station",
     "spec": "Docking Station",
-    "price": "R4 740",
-    "price_n": 4740,
+    "price": "R4 898",
+    "price_n": 4898,
     "sku": "210-BRFM",
     "handle": "dell-pro-sd25-usb-c-smart-docking-station",
     "url": "/products/dell-pro-sd25-usb-c-smart-docking-station",
-    "qty": 4,
+    "qty": 56,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BRFM_8aa0.jpg"
    }
   ],
@@ -1509,7 +1509,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 32,
+    "qty": 29,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1596,7 +1596,7 @@
     "sku": "981-001407",
     "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
     "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "qty": 13,
+    "qty": 24,
     "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
    {
@@ -1943,15 +1943,15 @@
    },
    {
     "brand": "Antec",
-    "title": "Antec ATOM G850 850W 80 PLUS Gold Semi-Modular Power Supply",
+    "title": "Antec CSK 850W Pro PCle5.1 Gen5 80 Plus Bronze Semi-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R1 211",
-    "price_n": 1211,
-    "sku": "ATOM G850",
-    "handle": "antec-atom-g850-850w-80-plus-gold-semi-modular-power-supply",
-    "url": "/products/antec-atom-g850-850w-80-plus-gold-semi-modular-power-supply",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/ATOM-G850_Antec-ATOM-G850-850W-80-PLUS-Gold-Semi-Modular-Power-Supply_wr_01a.jpg"
+    "price": "R1 301",
+    "price_n": 1301,
+    "sku": "CSK850 PRO",
+    "handle": "antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
+    "url": "/products/antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/CSK850-PRO_wr_11.jpg"
    },
    {
     "brand": "FSP",
@@ -2205,7 +2205,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 39,
+    "qty": 35,
     "sku": "920-008685"
    },
    {
@@ -2430,7 +2430,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26271,
+    "qty": 26261,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2480,7 +2480,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26271,
+    "qty": 26261,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2530,7 +2530,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26271,
+    "qty": 26261,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -3088,6 +3088,6 @@
    "total": "R30 620"
   }
  ],
- "generated": "2026-12-02T13:01:32Z",
+ "generated": "2026-12-02T14:01:52Z",
  "v": 3
 }
