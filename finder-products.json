@@ -138,15 +138,15 @@
    },
    {
     "brand": "Lenovo",
-    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 816",
-    "price_n": 42816,
-    "sku": "21WT001TZA",
-    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
+    "title": "Lenovo T14 G7 PTL Laptop — Core Ultra 5 · 512GB SSD (21WN002RZA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R43 316",
+    "price_n": 43316,
+    "sku": "21WN002RZA",
+    "handle": "lenovo-t14-g7-ptl-laptop-core-ultra-5-512gb-ssd-21wn002rza",
+    "url": "/products/lenovo-t14-g7-ptl-laptop-core-ultra-5-512gb-ssd-21wn002rza",
+    "qty": 30,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WN002RZA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -545,7 +545,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 45,
+    "qty": 43,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -2104,7 +2104,7 @@
     "sku": "BS1T5AA",
     "handle": "hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
     "url": "/products/hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
-    "qty": 21,
+    "qty": 20,
     "image": "https://www.pinnacle.co.za/media/catalog/product/B/S/BS1T5AA_5dbd.jpg"
    },
    {
@@ -3084,6 +3084,6 @@
    "total": "R30 714"
   }
  ],
- "generated": "2026-12-02T05:01:21Z",
+ "generated": "2026-12-02T06:03:02Z",
  "v": 3
 }
