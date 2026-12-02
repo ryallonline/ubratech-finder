@@ -75,16 +75,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 15.6\" Core-i5 8GB 512GB Win 11 Pro Notebook",
-    "spec": "Core i5 · 15.6\" screen · 8GB RAM",
-    "price": "R15 991",
-    "price_n": 15991,
-    "sku": "PV15250_RPLU_001_P8L",
-    "handle": "dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-15-6-core-i5-8gb-512gb-win-11-pro-notebook",
-    "qty": 529,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_001_P8L_f32d.jpg"
+    "brand": "Acer",
+    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R17 628",
+    "price_n": 17628,
+    "sku": "NX.ELVEA.001",
+    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "qty": 57,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
    },
    {
     "brand": "Dell",
@@ -125,28 +125,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R29 604",
-    "price_n": 29604,
-    "sku": "DB04250_LNL_202_HOM",
-    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
-    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "Lenovo",
-    "title": "Lenovo T14 G7 PTL Laptop — Core Ultra 5 · 512GB SSD (21WN002RZA)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R43 316",
-    "price_n": 43316,
-    "sku": "21WN002RZA",
-    "handle": "lenovo-t14-g7-ptl-laptop-core-ultra-5-512gb-ssd-21wn002rza",
-    "url": "/products/lenovo-t14-g7-ptl-laptop-core-ultra-5-512gb-ssd-21wn002rza",
-    "qty": 30,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21WN002RZA_default.jpg"
+    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R42 816",
+    "price_n": 42816,
+    "sku": "21WT001TZA",
+    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -157,7 +157,7 @@
     "sku": "21RQ0003ZA",
     "handle": "lenovo-p16-laptop-core-ultra-7-512gb-ssd-21rq0003za",
     "url": "/products/lenovo-p16-laptop-core-ultra-7-512gb-ssd-21rq0003za",
-    "qty": 4,
+    "qty": 5,
     "image": "https://s3.amazonaws.com/tarsus.co.za/21RQ0003ZA_default.jpg"
    }
   ],
@@ -366,7 +366,7 @@
     "sku": "D6RQ1EA",
     "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
     "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
-    "qty": 12,
+    "qty": 11,
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
@@ -524,17 +524,6 @@
     "qty": 99,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BQMZ_4276.jpg",
     "sku": "210-BQMZ"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell SE2726HM 27\" FHD Monitor",
-    "spec": "Crisp everyday screen",
-    "price": "R2 474",
-    "handle": "dell-se2726hm-27-fhd-monitor",
-    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
-    "sku": "210-BVCC"
    },
    {
     "brand": "Acer",
@@ -709,17 +698,6 @@
   ],
   "multi": [
    {
-    "brand": "Dell",
-    "title": "Dell SE2726HM 27\" FHD Monitor",
-    "spec": "Slim bezel · great for lots of windows",
-    "price": "R2 474",
-    "handle": "dell-se2726hm-27-fhd-monitor",
-    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
-    "sku": "210-BVCC"
-   },
-   {
     "brand": "Hikvision",
     "title": "Hikvision 18.5\" Borderless FHD Monitor",
     "spec": "18.5\" screen",
@@ -778,7 +756,7 @@
     "price": "R442",
     "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
     "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
-    "qty": 55,
+    "qty": 54,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
     "sku": "LAL-R1818"
    },
@@ -1061,27 +1039,27 @@
    },
    {
     "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
-    "spec": "Router",
-    "price": "R1 064",
-    "price_n": 1064,
-    "sku": "M1200 2PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "qty": 200,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
+    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
+    "spec": "Wi-Fi 6",
+    "price": "R1 111",
+    "price_n": 1111,
+    "sku": "M3000W 1PACK",
+    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "qty": 205,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
+    "brand": "Xiaomi",
+    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
     "spec": "Router",
-    "price": "R1 638",
-    "price_n": 1638,
-    "sku": "M1200 3PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
+    "price": "R1 522",
+    "price_n": 1522,
+    "sku": "DVB4451GL",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "qty": 105,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
     "brand": "Cudy",
@@ -1290,7 +1268,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 77,
+    "qty": 76,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1340,7 +1318,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 77,
+    "qty": 76,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1490,7 +1468,7 @@
     "sku": "9X472UT",
     "handle": "hp-thunderbolt-4-100w-g6-docking-station",
     "url": "/products/hp-thunderbolt-4-100w-g6-docking-station",
-    "qty": 52,
+    "qty": 51,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/X/9X472UT_1_bf9e.jpg"
    },
    {
@@ -2229,27 +2207,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 79,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
     "brand": "Redragon",
-    "title": "Redragon K673 UCAL 75% Magnetic Ultramag Switch Wired Keyboard - Black",
+    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
     "spec": "Keyboards",
-    "price": "R738",
-    "price_n": 738,
-    "sku": "RD-K673WB-RGB-M",
-    "handle": "redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
-    "url": "/products/redragon-k673-ucal-75-magnetic-ultramag-switch-wired-keyboard-black",
-    "qty": 116,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-K673WB-RGB-M_Redragon-K673-UCAL-75-Magnetic-Ultramag-Switch-Wired-Keyboard-Black_wr_01a.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K668WBO-WL",
+    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
     "brand": "Keychron",
@@ -2421,12 +2399,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
     "spec": "2MP",
-    "price": "R235",
-    "price_n": 235,
+    "price": "R234",
+    "price_n": 234,
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23387,
+    "qty": 26271,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2471,12 +2449,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
     "spec": "2MP",
-    "price": "R235",
-    "price_n": 235,
+    "price": "R234",
+    "price_n": 234,
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23387,
+    "qty": 26271,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2521,12 +2499,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
     "spec": "2MP",
-    "price": "R235",
-    "price_n": 235,
+    "price": "R234",
+    "price_n": 234,
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 23387,
+    "qty": 26271,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2597,17 +2575,17 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada BE3600 Ceiling Mount Wi-Fi 7 Access Point",
-   "spec": "1×2.5G RJ45 Port, 688Mbps at 2.4 GHz + 4324 Mbps at 5 GHz, 802.3at PoE",
-   "price": "R2 056",
-   "price_n": 2056,
-   "uid": "UT-854B5586",
-   "pn": "EAP723",
-   "handle": "tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
-   "url": "/pages/tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise WiFi 7 Indoor Access Point",
+   "spec": "3.6Gbps, Dual-band 2x2:2 MU-MIMO, 256 client devices, 2x 2.5GbE, BLE, ",
+   "price": "R1 914",
+   "price_n": 1914,
+   "uid": "UT-80DA7A3B",
+   "pn": "GWN7670",
+   "handle": "grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
+   "url": "/pages/grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/6/9/5/7/16957.jpg",
+   "image": "https://miro.co.za/img/p/1/6/8/1/2/16812.jpg",
    "enquiry": true
   },
   {
@@ -2759,16 +2737,16 @@
    },
    {
     "brand": "TP-Link Omada",
-    "title": "TP-Link AX5400 Ceiling Mount Dual-Band Access Point",
-    "spec": "1×2.5 Gigabit RJ45 Port, 574Mbps at  2.4 GHz + 4804 Mbps at 5 GHz, 802",
-    "price": "R2 385",
-    "price_n": 2385,
-    "uid": "UT-9107FCF8",
-    "pn": "EAP670",
-    "handle": "tp-link-ax5400-ceiling-mount-dual-band-access-point",
-    "url": "/pages/tp-link-ax5400-ceiling-mount-dual-band-access-point",
+    "title": "TP-Link AX5400 Indoor WiFi 6 Ceiling Mount Access Point",
+    "spec": "574 Mbps at 2.4GHz + 4804 Mbps at 5 GHz, 802.3at PoE+ and DC Power(Pow",
+    "price": "R2 303",
+    "price_n": 2303,
+    "uid": "UT-00937137",
+    "pn": "EAP673",
+    "handle": "tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
+    "url": "/pages/tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/8/7/3/5/8735.jpg",
+    "image": "https://miro.co.za/img/p/1/6/9/8/1/16981.jpg",
     "enquiry": true
    },
    {
@@ -3084,6 +3062,6 @@
    "total": "R30 714"
   }
  ],
- "generated": "2026-12-02T07:01:16Z",
+ "generated": "2026-12-02T08:01:40Z",
  "v": 3
 }
