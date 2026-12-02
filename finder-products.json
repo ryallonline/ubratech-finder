@@ -815,7 +815,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 331,
+    "qty": 316,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -867,7 +867,7 @@
     "price": "R1 023",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 331,
+    "qty": 316,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -2229,15 +2229,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8849GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "qty": 79,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
     "brand": "Redragon",
@@ -3084,6 +3084,6 @@
    "total": "R30 714"
   }
  ],
- "generated": "2026-12-02T06:03:02Z",
+ "generated": "2026-12-02T07:01:16Z",
  "v": 3
 }
