@@ -8,8 +8,8 @@
     "price": "R13 939",
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
-    "qty": 48,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET%238GB_default.jpg",
+    "qty": 47,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg",
     "sku": "DF6L7ET"
    },
    {
@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R17 628",
+    "price_n": 17628,
+    "sku": "NX.ELVEA.001",
+    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "qty": 57,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
    },
    {
     "brand": "Dell",
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "brand": "Dell",
+    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R29 604",
+    "price_n": 29604,
+    "sku": "DB04250_LNL_202_HOM",
+    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
+    "qty": 15,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
    },
    {
     "brand": "Lenovo",
@@ -298,17 +298,6 @@
     "sku": "13DM0038SA"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R25 861",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
-    "sku": "BTO105_QCS1250_EMEA"
-   },
-   {
     "brand": "PCBuilder",
     "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
     "spec": "Ryzen 5 · 16GB RAM",
@@ -347,17 +336,6 @@
   ],
   "high": [
    {
-    "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
-    "spec": "Premium desktop",
-    "price": "R25 861",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
-    "sku": "BTO105_QCS1250_EMEA"
-   },
-   {
     "brand": "HP",
     "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i7 · 8GB · 512GB SSD (D6RQ1EA)",
     "spec": "Core i7 · 512GB SSD",
@@ -371,27 +349,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
+    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 16,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "price": "R26 821",
+    "price_n": 26821,
+    "sku": "BY6U5ET",
+    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Micro QCM1250 Core U5-235T 16GB 512GB Win 11 Pro Desktop",
-    "spec": "16GB RAM",
-    "price": "R30 070",
-    "price_n": 30070,
-    "sku": "BTO106_QCM1250",
-    "handle": "dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
-    "url": "/products/dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO106_QCM1250_2eba.jpg"
+    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R31 635",
+    "price_n": 31635,
+    "sku": "BTO108_QCS1250_EMEA",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "qty": 15,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -539,6 +517,17 @@
     "sku": "210-BQMZ"
    },
    {
+    "brand": "Dell",
+    "title": "Dell SE2726HM 27\" FHD Monitor",
+    "spec": "Crisp everyday screen",
+    "price": "R2 474",
+    "handle": "dell-se2726hm-27-fhd-monitor",
+    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
+    "qty": 13,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
+    "sku": "210-BVCC"
+   },
+   {
     "brand": "Acer",
     "title": "Acer V206H 19.5\" HD Monitor (UM.IV6EE.024)",
     "spec": "19.5\" screen",
@@ -547,7 +536,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 43,
+    "qty": 32,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -711,6 +700,17 @@
   ],
   "multi": [
    {
+    "brand": "Dell",
+    "title": "Dell SE2726HM 27\" FHD Monitor",
+    "spec": "Slim bezel · great for lots of windows",
+    "price": "R2 474",
+    "handle": "dell-se2726hm-27-fhd-monitor",
+    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
+    "qty": 13,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
+    "sku": "210-BVCC"
+   },
+   {
     "brand": "Hikvision",
     "title": "Hikvision 18.5\" Borderless FHD Monitor",
     "spec": "18.5\" screen",
@@ -743,7 +743,7 @@
     "sku": "ELA6568EU",
     "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
     "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 106,
+    "qty": 105,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
@@ -801,8 +801,8 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA 1KVA UPS",
     "spec": "1KVA UPS",
-    "price": "R1 023",
-    "price_n": 1023,
+    "price": "R863",
+    "price_n": 863,
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
@@ -855,7 +855,7 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA UPS",
     "spec": "Backs up a PC + screen",
-    "price": "R1 023",
+    "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
     "qty": 178,
@@ -866,12 +866,12 @@
     "brand": "Eaton",
     "title": "Eaton 5E 900VA GEN2 USB IEC UPS",
     "spec": "Ups And Power",
-    "price": "R1 648",
-    "price_n": 1648,
+    "price": "R1 554",
+    "price_n": 1554,
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 27,
+    "qty": 71,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -1083,7 +1083,7 @@
     "sku": "WR11000",
     "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
     "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
-    "qty": 53,
+    "qty": 51,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
    },
    {
@@ -1281,7 +1281,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 76,
+    "qty": 77,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1331,7 +1331,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 76,
+    "qty": 77,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1555,7 +1555,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 14,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1850,7 +1850,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 61,
+    "qty": 51,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1959,7 +1959,7 @@
     "sku": "ATOM V650",
     "handle": "antec-atom-v650-non-modular-power-supply",
     "url": "/products/antec-atom-v650-non-modular-power-supply",
-    "qty": 209,
+    "qty": 208,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/ATOM-V650_wr_05.jpg"
    },
    {
@@ -2117,7 +2117,7 @@
     "sku": "RD-H894",
     "handle": "redragon-h894-titan-wireless-gaming-headset-black",
     "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 148,
+    "qty": 146,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
@@ -2189,7 +2189,7 @@
     "sku": "NW153-80433",
     "handle": "ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
     "url": "/products/ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
-    "qty": 7,
+    "qty": 3,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/nw153-wr-02.jpg"
    },
    {
@@ -2201,7 +2201,7 @@
     "sku": "EC705-55511",
     "handle": "ugreen-130w-usb-c-3-port-car-charger",
     "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
    },
    {
@@ -2249,7 +2249,7 @@
     "sku": "RD-BM-4049",
     "handle": "redragon-bm-4049-1200dpi-wired-optical-mouse",
     "url": "/products/redragon-bm-4049-1200dpi-wired-optical-mouse",
-    "qty": 236,
+    "qty": 226,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
@@ -2294,39 +2294,39 @@
   "ip_small": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Fixed Dome Network Camera",
+    "title": "Hikvision 2MP Fixed Mini Bullet Network Camera",
     "spec": "2MP",
-    "price": "R1 358",
-    "price_n": 1358,
-    "sku": "DS-2CD2121G0-LIU-4MM",
-    "handle": "hikvision-2mp-fixed-dome-network-camera",
-    "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 573,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
+    "price": "R1 256",
+    "price_n": 1256,
+    "sku": "DS-2CD2021G0-LIU-2.8MM",
+    "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
+    "qty": 199,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "title": "Hikvision 4MP Smart Hybrid ColorVu Bullet IP Camera",
     "spec": "4MP",
-    "price": "R2 931",
-    "price_n": 2931,
-    "sku": "DS-2CD2146G2H-I-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "qty": 218,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
+    "price": "R2 792",
+    "price_n": 2792,
+    "sku": "DS-2CD2T47G3-LIY-2.8MM",
+    "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "qty": 16,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
+    "title": "Hikvision 4MP Smart Hybrid ColorVu Fixed Mini Bullet IP Camera (DS-2CD2047G2H-LIU-SL-2.8MM)",
     "spec": "4MP",
-    "price": "R3 385",
-    "price_n": 3385,
-    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
-    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
+    "price": "R3 145",
+    "price_n": 3145,
+    "sku": "DS-2CD2047G2H-LIU-SL-2.8MM",
+    "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
+    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
+    "qty": 13,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LIU_SL_2.8MM_1_abe9.png"
    },
    {
     "brand": "Hikvision",
@@ -2344,27 +2344,27 @@
   "ip_medium": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Fixed Dome Network Camera",
+    "title": "Hikvision 2MP Fixed Mini Bullet Network Camera",
     "spec": "2MP",
-    "price": "R1 358",
-    "price_n": 1358,
-    "sku": "DS-2CD2121G0-LIU-4MM",
-    "handle": "hikvision-2mp-fixed-dome-network-camera",
-    "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 573,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
+    "price": "R1 256",
+    "price_n": 1256,
+    "sku": "DS-2CD2021G0-LIU-2.8MM",
+    "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
+    "qty": 199,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "title": "Hikvision 4MP Smart Hybrid ColorVu Bullet IP Camera",
     "spec": "4MP",
-    "price": "R2 931",
-    "price_n": 2931,
-    "sku": "DS-2CD2146G2H-I-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "qty": 218,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
+    "price": "R2 792",
+    "price_n": 2792,
+    "sku": "DS-2CD2T47G3-LIY-2.8MM",
+    "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "qty": 16,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
     "brand": "Hikvision",
@@ -2380,53 +2380,53 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP AcuSense PTRZ Varifocal Dome IP Camera",
+    "title": "Hikvision 4MP Smart-Hybrid Light with ColorVu Motorized Varifocal Bullet IP Camera",
     "spec": "4MP",
-    "price": "R4 778",
-    "price_n": 4778,
-    "sku": "DS-2CD2746G2H-IPTRZS-2.8-12MM",
-    "handle": "hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
-    "qty": 105,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2746G2H_IPTRZS_2.8_12MM_c431.jpg"
+    "price": "R4 721",
+    "price_n": 4721,
+    "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
+    "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
+    "qty": 61,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
    }
   ],
   "ip_large": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP IR and White Light Mini PT Network IP Camera",
+    "title": "Hikvision 2MP Fixed Mini Bullet Network Camera",
     "spec": "2MP",
-    "price": "R1 000",
-    "price_n": 1000,
-    "sku": "DS-2DE2C200MWG-E",
-    "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 59,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
+    "price": "R1 256",
+    "price_n": 1256,
+    "sku": "DS-2CD2021G0-LIU-2.8MM",
+    "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
+    "qty": 199,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "title": "Hikvision 4MP Smart Hybrid ColorVu Fixed Bullet IP Camera",
     "spec": "4MP",
-    "price": "R2 931",
-    "price_n": 2931,
-    "sku": "DS-2CD2146G2H-I-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "qty": 218,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
+    "price": "R2 872",
+    "price_n": 2872,
+    "sku": "DS-2CD2T47G2H-LI-2.8MM",
+    "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T47G2H_LI_image_4_17d1.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
+    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
     "spec": "4MP",
-    "price": "R3 533",
-    "price_n": 3533,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 10,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
+    "price": "R3 385",
+    "price_n": 3385,
+    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
+    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
+    "qty": 18,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
    },
    {
     "brand": "Hikvision",
@@ -3093,22 +3093,22 @@
      "brand": "Eaton",
      "title": "Eaton 5E 900VA UPS",
      "spec": "Ups And Power",
-     "price": "R1 648",
-     "price_n": 1648,
+     "price": "R1 554",
+     "price_n": 1554,
      "sku": "5E900UI",
      "handle": "eaton-5e-900va-gen2-usb-iec-ups",
      "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-     "qty": 27,
+     "qty": 71,
      "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png",
      "role": "Backup power",
      "note": "Covers short power cuts. Not sized for load shedding",
      "kit_qty": 1
     }
    ],
-   "total_n": 30714,
-   "total": "R30 714"
+   "total_n": 30620,
+   "total": "R30 620"
   }
  ],
- "generated": "2026-12-02T09:02:42Z",
+ "generated": "2026-12-02T10:01:51Z",
  "v": 3
 }
