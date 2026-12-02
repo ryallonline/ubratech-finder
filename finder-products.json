@@ -88,15 +88,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
+    "spec": "15.6\" screen · 8GB RAM",
+    "price": "R20 243",
+    "price_n": 20243,
+    "sku": "PV15250_RPLU_004_P8L",
+    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "qty": 246,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
    },
    {
     "brand": "HP",
@@ -238,28 +238,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/10/F108D-FV-N10040N0G-GIA_wr_01b.jpg"
    },
    {
-    "brand": "Giada",
-    "title": "Giada VM27 with N6210 4G DDR4 on board, 64G EMMC on board",
-    "spec": "Desktops",
-    "price": "R7 664",
-    "price_n": 7664,
-    "sku": "VM27-N621042E6G-GIA",
-    "handle": "giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
-    "url": "/products/giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/VM27-N621042E6G-GIA_wr_01a.jpg"
+    "brand": "PCBuilder",
+    "title": "PCBuilder AMD Ryzen 5 3400G HOME MASTER Windows 11 Desktop PC",
+    "spec": "Ryzen 5",
+    "price": "R7 880",
+    "price_n": 7880,
+    "sku": "PCB_HOME_R58G-V1",
+    "handle": "pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
+    "url": "/products/pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
+    "qty": 6,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_HOME_R58G-V1_PCBuilder-AMD-Ryzen-5-3400G-HOME-MASTER-Windows-11-Desktop-PC_wr_01.jpg"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder CUBE Intel i5-1235U 8GB DDR4 512GB Windows 11 Home Mini PC",
-    "spec": "8GB RAM",
-    "price": "R9 859",
-    "price_n": 9859,
-    "sku": "PCB_CUBE_I58G_HOME_V2",
-    "handle": "pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
-    "url": "/products/pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
-    "qty": 31,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_CUBE_I58G_HOME_V2_PCBuilder-CUBE-Intel-i5-1235U-8GB-DDR4-512GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
+    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R9 852",
+    "price_n": 9852,
+    "sku": "PCB_BASE_01",
+    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -275,6 +275,17 @@
    }
   ],
   "mid": [
+   {
+    "brand": "Dell",
+    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
+    "spec": "Performance desktop",
+    "price": "R25 861",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
+   },
    {
     "brand": "PCBuilder",
     "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
@@ -301,15 +312,15 @@
    },
    {
     "brand": "Lenovo",
-    "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R18 510",
-    "price_n": 18510,
-    "sku": "13HR001JSA",
-    "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
-    "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
+    "title": "Lenovo TC Neo 30s G5 Desktop PC — Core i5 · 16GB · 512GB SSD (13DK0011SA)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R18 259",
+    "price_n": 18259,
+    "sku": "13DK0011SA",
+    "handle": "lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
+    "url": "/products/lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13DK0011SA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -325,6 +336,17 @@
    }
   ],
   "high": [
+   {
+    "brand": "Dell",
+    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
+    "spec": "Premium desktop",
+    "price": "R25 861",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
+   },
    {
     "brand": "HP",
     "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i7 · 8GB · 512GB SSD (D6RQ1EA)",
@@ -351,15 +373,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro Tower Essential QVT1260: Desktop PC — Core i5 · 16GB · 1TB SSD (BTO006_QVT1260_EMEA)",
+    "spec": "Core i5 · 1TB SSD",
+    "price": "R28 862",
+    "price_n": 28862,
+    "sku": "BTO006_QVT1260_EMEA",
+    "handle": "dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
+    "url": "/products/dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO006_QVT1260_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -853,8 +875,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 666",
-    "price_n": 1666,
+    "price": "R1 656",
+    "price_n": 1656,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -916,8 +938,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 666",
-    "price_n": 1666,
+    "price": "R1 656",
+    "price_n": 1656,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -2434,65 +2456,15 @@
   "small": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
+    "title": "Hikvision 2MP 3.6mm 20m-IR Turret Analogue Camera",
     "spec": "2MP",
-    "price": "R234",
-    "price_n": 234,
-    "sku": "DS-2CE16D0T-EXIPF2.8MM",
-    "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26261,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 2MP ColorVu Fixed Turret Analogue Camera",
-    "spec": "2MP",
-    "price": "R468",
-    "price_n": 468,
-    "sku": "DS-2CE70DF0T-LPFS-2.8MM",
-    "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 2MP Manual Varifocal Bullet Analogue Camera",
-    "spec": "2MP",
-    "price": "R733",
-    "price_n": 733,
-    "sku": "DS-2CE19D0T-VFIT3F",
-    "handle": "hikvision-2mp-manual-varifocal-bullet-analogue-camera",
-    "url": "/products/hikvision-2mp-manual-varifocal-bullet-analogue-camera",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE19D0T_VFIT3F_356a.jpg"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 3K ColorVu Fixed Turret Camera",
-    "spec": "Cctv Ip Cameras",
-    "price": "R1 006",
-    "price_n": 1006,
-    "sku": "DS-2CE72KF3T-LS-2.8MM",
-    "handle": "hikvision-3k-colorvu-fixed-turret-camera",
-    "url": "/products/hikvision-3k-colorvu-fixed-turret-camera",
-    "qty": 149,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__38__d25a.png"
-   }
-  ],
-  "medium": [
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
-    "spec": "2MP",
-    "price": "R234",
-    "price_n": 234,
-    "sku": "DS-2CE16D0T-EXIPF2.8MM",
-    "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26261,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
+    "price": "R224",
+    "price_n": 224,
+    "sku": "DS-2CE76D0T-EXIPF3.6MM",
+    "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2531,18 +2503,68 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__38__d25a.png"
    }
   ],
+  "medium": [
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 2MP 3.6mm 20m-IR Turret Analogue Camera",
+    "spec": "2MP",
+    "price": "R224",
+    "price_n": 224,
+    "sku": "DS-2CE76D0T-EXIPF3.6MM",
+    "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 2MP Smart Hybrid Light Audio Fixed Mini Bullet Analogue Camera",
+    "spec": "2MP",
+    "price": "R411",
+    "price_n": 411,
+    "sku": "DS-2CE16D0T-LFS2.8MM",
+    "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
+    "spec": "5MP",
+    "price": "R699",
+    "price_n": 699,
+    "sku": "DS-2CE70KF0T-LPFS-2.8MM",
+    "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "qty": 288,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 3K ColorVu Fixed Turret Camera",
+    "spec": "Cctv Ip Cameras",
+    "price": "R1 006",
+    "price_n": 1006,
+    "sku": "DS-2CE72KF3T-LS-2.8MM",
+    "handle": "hikvision-3k-colorvu-fixed-turret-camera",
+    "url": "/products/hikvision-3k-colorvu-fixed-turret-camera",
+    "qty": 149,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__38__d25a.png"
+   }
+  ],
   "large": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm 20m-IR Bullet Analog Camera",
+    "title": "Hikvision 2MP 3.6mm 20m-IR Turret Analogue Camera",
     "spec": "2MP",
-    "price": "R234",
-    "price_n": 234,
-    "sku": "DS-2CE16D0T-EXIPF2.8MM",
-    "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 26261,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
+    "price": "R224",
+    "price_n": 224,
+    "sku": "DS-2CE76D0T-EXIPF3.6MM",
+    "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2558,15 +2580,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Manual Varifocal Bullet Analogue Camera",
-    "spec": "2MP",
-    "price": "R733",
-    "price_n": 733,
-    "sku": "DS-2CE19D0T-VFIT3F",
-    "handle": "hikvision-2mp-manual-varifocal-bullet-analogue-camera",
-    "url": "/products/hikvision-2mp-manual-varifocal-bullet-analogue-camera",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE19D0T_VFIT3F_356a.jpg"
+    "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
+    "spec": "5MP",
+    "price": "R699",
+    "price_n": 699,
+    "sku": "DS-2CE70KF0T-LPFS-2.8MM",
+    "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "qty": 288,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2584,17 +2606,17 @@
  },
  "wifi_ap": [
   {
-   "brand": "Ubiquiti",
-   "title": "Ubiquiti UniFi U7 Pro Wall Paintable Flush Mount",
-   "spec": "WIRELESS ACCESS POINTS",
-   "price": "R888",
-   "price_n": 888,
-   "uid": "UT-44881DCA",
-   "pn": "UACC-U7-Pro-Wall-FM",
-   "handle": "ubiquiti-unifi-u7-pro-wall-paintable-flush-mount-uacc-u7-pro-wall-fm",
-   "url": "/pages/ubiquiti-unifi-u7-pro-wall-paintable-flush-mount-uacc-u7-pro-wall-fm",
+   "brand": "MikroTik",
+   "title": "MikroTik mAP 2nD - 2.4GHz mini Indoor AP/CPE",
+   "spec": "650MHz CPU, 64MB RAM, 802.11b/g/n dual chain, 2 x 10/100 LAN, RouterOS",
+   "price": "R884",
+   "price_n": 884,
+   "uid": "UT-4E6A680B",
+   "pn": "RBmAP2nD",
+   "handle": "mikrotik-map-2nd-2-4ghz-mini-indoor-ap-cpe",
+   "url": "/pages/mikrotik-map-2nd-2-4ghz-mini-indoor-ap-cpe",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/4/0/9/6/14096.jpg",
+   "image": "https://miro.co.za/img/p/4/8/3/1/4831.jpg",
    "enquiry": true
   },
   {
@@ -2688,8 +2710,8 @@
     "brand": "MikroTik",
     "title": "MikroTik Heavy Duty 7 Gigabit 1x2.5Gbps 1 SFP+ Router · MT-RB5009UG+S+IN",
     "spec": "4x 1.4GHz CPU, 1GB RAM, RouterOS L5, 802.3af/at",
-    "price": "R4 443",
-    "price_n": 4443,
+    "price": "R4 433",
+    "price_n": 4433,
     "uid": "UT-7966E2A8",
     "pn": "RB5009UG+S+IN",
     "handle": "mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
@@ -2702,8 +2724,8 @@
     "brand": "MikroTik",
     "title": "MikroTik Cloud Core 16 Port Gigabit 2SFP+ Passive Cooling Router · MT-RBCCR2004-16G-2S+PC",
     "spec": "4 x 1.2GHz CPU, 4GB RAM, 128MB NAND storage, RouterOS v7 L6",
-    "price": "R8 726",
-    "price_n": 8726,
+    "price": "R8 716",
+    "price_n": 8716,
     "uid": "UT-362B4A65",
     "pn": "CCR2004-16G-2S+PC",
     "handle": "mikrotik-cloud-core-16-port-gigabit-2sfp-passive-cooling-router-mt-rbccr2004-16g-2s-pc",
@@ -2746,8 +2768,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi 24 Port Gigabit 16 PoE 95W Switch 2SFP",
     "spec": "16 x 802.3at PoE+ ports. 2 x SFP ports. 95W total PoE availability",
-    "price": "R9 166",
-    "price_n": 9166,
+    "price": "R9 155",
+    "price_n": 9155,
     "uid": "UT-9C89402D",
     "pn": "USW-24-POE",
     "handle": "ubiquiti-unifi-24-port-gigabit-16-poe-95w-switch-2sfp-usw-24-poe",
@@ -2790,8 +2812,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi Wi-Fi 7 Pro XGS Indoor Access Point",
     "spec": "POE++, No PoE Injector included, 8 Spatial Streams, 500+ connected dev",
-    "price": "R7 362",
-    "price_n": 7362,
+    "price": "R7 346",
+    "price_n": 7346,
     "uid": "UT-EA187C13",
     "pn": "U7-Pro-XGS",
     "handle": "ubiquiti-unifi-wi-fi-7-pro-xgs-indoor-access-point-u7-pro-xgs",
@@ -3032,8 +3054,8 @@
      "brand": "Ubiquiti",
      "title": "Ubiquiti UniFi 24 Port Gigabit Switch, 16 PoE",
      "spec": "16 x 802.3at PoE+ ports. 2 x SFP ports. 95W total PoE availability",
-     "price": "R9 166",
-     "price_n": 9166,
+     "price": "R9 155",
+     "price_n": 9155,
      "uid": "UT-9C89402D",
      "pn": "USW-24-POE",
      "handle": "ubiquiti-unifi-24-port-gigabit-16-poe-95w-switch-2sfp-usw-24-poe",
@@ -3095,10 +3117,10 @@
      "kit_qty": 1
     }
    ],
-   "total_n": 30620,
-   "total": "R30 620"
+   "total_n": 30609,
+   "total": "R30 609"
   }
  ],
- "generated": "2026-12-02T16:01:51Z",
+ "generated": "2026-12-02T17:01:33Z",
  "v": 3
 }
