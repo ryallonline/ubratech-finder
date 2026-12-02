@@ -26,15 +26,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer Lite 15 R3 5400U 8 256 15.6\" FHD IPS SLIM BEZEL Windows 11 Home",
-    "spec": "15.6\" screen",
-    "price": "R9 065",
-    "price_n": 9065,
-    "sku": "NX.DZAEA.002",
-    "handle": "acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
-    "url": "/products/acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
+    "title": "Acer Gadget E10 ETBook 15.6″ Laptop · Laptop — Ryzen 5 · 8GB · 256GB SSD",
+    "spec": "Ryzen 5 · 15.6\" screen · 256GB SSD",
+    "price": "R8 575",
+    "price_n": 8575,
+    "sku": "HP.NBETB.004",
+    "handle": "acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
+    "url": "/products/acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/HP_NBETB_004_Acer_Gadget_E10_ETBook_R3_156_Laptop_Ryz_wr_01.png"
    },
    {
     "brand": "Acer",
@@ -806,7 +806,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 178,
+    "qty": 177,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -858,7 +858,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 178,
+    "qty": 177,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1052,27 +1052,27 @@
    },
    {
     "brand": "Cudy",
-    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
-    "spec": "Wi-Fi 6",
-    "price": "R1 111",
-    "price_n": 1111,
-    "sku": "M3000W 1PACK",
-    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "qty": 205,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
+    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
+    "spec": "Router",
+    "price": "R1 064",
+    "price_n": 1064,
+    "sku": "M1200 2PACK -2",
+    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
+    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
+    "qty": 200,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
+    "brand": "Cudy",
+    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
     "spec": "Router",
-    "price": "R1 522",
-    "price_n": 1522,
-    "sku": "DVB4451GL",
-    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "qty": 105,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
+    "price": "R1 638",
+    "price_n": 1638,
+    "sku": "M1200 3PACK -2",
+    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
    },
    {
     "brand": "Cudy",
@@ -1406,7 +1406,7 @@
     "price": "R230",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1469,7 +1469,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1543,7 +1543,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1866,16 +1866,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/PVSR416G360C0_wr_-3.jpg"
    },
    {
-    "brand": "GeIL",
-    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
+    "brand": "Kingston",
+    "title": "Kingston 16GB DDR4 3200MHz SODIMM",
     "spec": "Memory",
-    "price": "R4 784",
-    "price_n": 4784,
-    "sku": "GP432GB3200C22SC",
-    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 65,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
+    "price": "R4 717",
+    "price_n": 4717,
+    "sku": "KCP432SD8/16",
+    "handle": "kingston-16gb-ddr4-3200mhz-sodimm",
+    "url": "/products/kingston-16gb-ddr4-3200mhz-sodimm",
+    "qty": 84,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/KCP432SD8/16_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1952,39 +1952,39 @@
    },
    {
     "brand": "Antec",
-    "title": "Antec Atom V650 Non-Modular Power Supply",
+    "title": "Antec Atom V350 Non-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R719",
-    "price_n": 719,
-    "sku": "ATOM V650",
-    "handle": "antec-atom-v650-non-modular-power-supply",
-    "url": "/products/antec-atom-v650-non-modular-power-supply",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/ATOM-V650_wr_05.jpg"
+    "price": "R427",
+    "price_n": 427,
+    "sku": "ATOM V350",
+    "handle": "antec-atom-v350-non-modular-power-supply",
+    "url": "/products/antec-atom-v350-non-modular-power-supply",
+    "qty": 99,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
+   },
+   {
+    "brand": "Antec",
+    "title": "Antec ATOM G850 850W 80 PLUS Gold Semi-Modular Power Supply",
+    "spec": "Power Supplies",
+    "price": "R1 211",
+    "price_n": 1211,
+    "sku": "ATOM G850",
+    "handle": "antec-atom-g850-850w-80-plus-gold-semi-modular-power-supply",
+    "url": "/products/antec-atom-g850-850w-80-plus-gold-semi-modular-power-supply",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/ATOM-G850_Antec-ATOM-G850-850W-80-PLUS-Gold-Semi-Modular-Power-Supply_wr_01a.jpg"
    },
    {
     "brand": "FSP",
-    "title": "FSP 350W 80 PLUS Gold ATX Non-modular Power Supply",
+    "title": "FSP Dagger Pro ATX3.0 (PCIe 5.0) 850w Fully Modular PSU",
     "spec": "Power Supplies",
-    "price": "R1 394",
-    "price_n": 1394,
-    "sku": "FSP350-50EGN",
-    "handle": "fsp-350w-80-plus-gold-atx-non-modular-power-supply",
-    "url": "/products/fsp-350w-80-plus-gold-atx-non-modular-power-supply",
-    "qty": 197,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/FSP350-50EGN_FSP_350W_80_PLUS_Gold_ATX_Non-modular_Po_wr_01.png"
-   },
-   {
-    "brand": "Asus",
-    "title": "ASUS TUF Gaming 1000W 80 PLUS Platinum ATX 3.1 Modular Power Supply",
-    "spec": "Power Supplies",
-    "price": "R3 910",
-    "price_n": 3910,
-    "sku": "TUF-GAMING-1000P",
-    "handle": "asus-tuf-gaming-1000w-80-plus-platinum-atx-3-1-modular-power-supply",
-    "url": "/products/asus-tuf-gaming-1000w-80-plus-platinum-atx-3-1-modular-power-supply",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/TUF-GAMING-1000P_ASUS_TUF_Gaming_1000W_80_PLUS_Platinum_A_wr_01.png"
+    "price": "R3 532",
+    "price_n": 3532,
+    "sku": "SDA2-850GEN5",
+    "handle": "fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
+    "url": "/products/fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
+    "qty": 8,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/03/SDA2-750GEN5_wr_01.jpg"
    },
    {
     "brand": "Asus",
@@ -2010,7 +2010,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 118,
+    "qty": 120,
     "sku": "BHR9664EU"
    },
    {
@@ -2182,27 +2182,27 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN Cat8 Nylon Braided Ethernet Cable - 40Gbps with Modular Plugs - 5m",
+    "title": "UGREEN Bluetooth 6.0 USB Adapter",
     "spec": "Cables And Adapters",
-    "price": "R128",
-    "price_n": 128,
-    "sku": "NW153-80433",
-    "handle": "ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
-    "url": "/products/ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/nw153-wr-02.jpg"
+    "price": "R126",
+    "price_n": 126,
+    "sku": "CM748-75073",
+    "handle": "ugreen-bluetooth-6-0-usb-adapter",
+    "url": "/products/ugreen-bluetooth-6-0-usb-adapter",
+    "qty": 197,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM748-75073_UGREEN-Bluetooth-6.0-USB-Adapter_hr01.jpeg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN 130W USB-C 3-port Car Charger",
-    "spec": "3 ports",
-    "price": "R419",
-    "price_n": 419,
-    "sku": "EC705-55511",
-    "handle": "ugreen-130w-usb-c-3-port-car-charger",
-    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
-    "qty": 30,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
+    "brand": "TP-Link",
+    "title": "TP-Link AX1800 USB Wireless Adapter",
+    "spec": "Cables And Adapters",
+    "price": "R414",
+    "price_n": 414,
+    "sku": "ARCHER-TX20U",
+    "handle": "tp-link-ax1800-usb-wireless-adapter",
+    "url": "/products/tp-link-ax1800-usb-wireless-adapter",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_TX20U_cdc8.jpg"
    },
    {
     "brand": "HP",
@@ -2253,28 +2253,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
-    "spec": "Mice",
-    "price": "R374",
-    "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "brand": "HP",
+    "title": "HP 400 Quiet Wireless Blue Mouse",
+    "spec": "Wired Mouse",
+    "price": "R371",
+    "price_n": 371,
+    "sku": "AZ7B4AA",
+    "handle": "hp-400-quiet-wireless-blue-mouse",
+    "url": "/products/hp-400-quiet-wireless-blue-mouse",
+    "qty": 96,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B4AA_ed00.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K668WBO-WL",
-    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
+    "price": "R734",
+    "price_n": 734,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2325,7 +2325,7 @@
     "sku": "DS-2CD2047G2H-LIU-SL-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
-    "qty": 13,
+    "qty": 9,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LIU_SL_2.8MM_1_abe9.png"
    },
    {
@@ -3109,6 +3109,6 @@
    "total": "R30 620"
   }
  ],
- "generated": "2026-12-02T10:01:51Z",
+ "generated": "2026-12-02T11:01:36Z",
  "v": 3
 }
