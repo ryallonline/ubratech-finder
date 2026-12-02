@@ -9,7 +9,7 @@
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 47,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET_default.jpg",
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET%238GB_default.jpg",
     "sku": "DF6L7ET"
    },
    {
@@ -125,28 +125,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R29 294",
-    "price_n": 29294,
-    "sku": "E40X9ET",
-    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
-    "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
+    "brand": "Lenovo",
+    "title": "Lenovo E16 G4 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21YC0035ZA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R29 466",
+    "price_n": 29466,
+    "sku": "21YC0035ZA",
+    "handle": "lenovo-e16-g4-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21yc0035za",
+    "url": "/products/lenovo-e16-g4-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21yc0035za",
+    "qty": 23,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21YC0035ZA_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 16 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO211_PB16250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 433",
-    "price_n": 42433,
-    "sku": "BTO211_PB16250_EMEA",
-    "handle": "dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "url": "/products/dell-pro-16-plus-laptop-core-ultra-7-16gb-512gb-ssd-bto211_pb16250_emea",
-    "qty": 67,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO211_PB16250_EMEA_default.png"
+    "brand": "HP",
+    "title": "HP Elitebook 8 G2i 14\" Core-i5 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Core i5 · 14\" screen · 16GB RAM",
+    "price": "R42 371",
+    "price_n": 42371,
+    "sku": "DS9B9ET",
+    "handle": "hp-elitebook-8-g2i-14-core-i5-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-elitebook-8-g2i-14-core-i5-16gb-512gb-win-11-pro-notebook",
+    "qty": 4,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__79__7ec4.png"
    },
    {
     "brand": "Lenovo",
@@ -303,8 +303,8 @@
     "brand": "Lenovo",
     "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R18 887",
-    "price_n": 18887,
+    "price": "R18 510",
+    "price_n": 18510,
     "sku": "13HR001JSA",
     "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
     "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
@@ -672,7 +672,7 @@
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 19,
+    "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
@@ -1396,7 +1396,7 @@
     "price": "R230",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 74,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1459,7 +1459,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 74,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1533,7 +1533,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 74,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1634,7 +1634,7 @@
     "price": "R137",
     "handle": "tp-link-8-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-8-port-desktop-switch",
-    "qty": 33,
+    "qty": 28,
     "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1008D_2687.jpg",
     "sku": "TL-SF1008D"
    },
@@ -2016,16 +2016,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/06/YTC4040GL_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Smart Home hub 2",
-    "spec": "Smart Home",
-    "price": "R1 166",
-    "price_n": 1166,
-    "sku": "BHR6765GL",
-    "handle": "xiaomi-smart-home-hub-2",
-    "url": "/products/xiaomi-smart-home-hub-2",
-    "qty": 103,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6765GL_wr_01.jpg"
+    "brand": "Hikvision",
+    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
+    "spec": "4MP",
+    "price": "R1 174",
+    "price_n": 1174,
+    "sku": "DS-2CV2041G2-IDW-2.8",
+    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2303,7 +2303,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 16,
+    "qty": 14,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -2353,7 +2353,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 16,
+    "qty": 14,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -3099,6 +3099,6 @@
    "total": "R30 620"
   }
  ],
- "generated": "2026-12-02T15:01:37Z",
+ "generated": "2026-12-02T16:01:51Z",
  "v": 3
 }
