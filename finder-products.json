@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R17 628",
-    "price_n": 17628,
-    "sku": "NX.ELVEA.001",
-    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "qty": 57,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
     "brand": "Dell",
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (DB04250_LNL_202_HOM)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R29 604",
-    "price_n": 29604,
-    "sku": "DB04250_LNL_202_HOM",
-    "handle": "dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
-    "url": "/products/dell-14-plus-2-in-1-db04250-windows-11-home-with-copilot-enabled",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DB04250_LNL_202_HOM_default.png"
+    "brand": "HP",
+    "title": "HP Probook 4 G2a 16\" Ryzen-5-220 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 16\" screen · 16GB RAM",
+    "price": "R29 376",
+    "price_n": 29376,
+    "sku": "E40X2ET",
+    "handle": "hp-probook-4-g2a-16-ryzen-5-220-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g2a-16-ryzen-5-220-16gb-512gb-win-11-pro-notebook",
+    "qty": 35,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__72__4dde.png"
    },
    {
     "brand": "Lenovo",
@@ -226,17 +226,6 @@
     "sku": "BTO001_QVS1260_EMEA"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R20 147",
-    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
-    "sku": "13DM0038SA"
-   },
-   {
     "brand": "Giada",
     "title": "Giada F108D Intel N100 1xDDR4 3200 Mhz 2xHDMI",
     "spec": "Intel N100",
@@ -287,17 +276,6 @@
   ],
   "mid": [
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R20 147",
-    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
-    "sku": "13DM0038SA"
-   },
-   {
     "brand": "PCBuilder",
     "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
     "spec": "Ryzen 5 · 16GB RAM",
@@ -311,15 +289,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder CUBE Intel Core 3-100U 16GB DDR5 512GB Windows 11 Pro Mini PC",
-    "spec": "Core 3 · 16GB RAM",
-    "price": "R16 758",
-    "price_n": 16758,
-    "sku": "PCB_CUBE_100U16G_OFFICE",
-    "handle": "pcbuilder-cube-intel-core-3-100u-16gb-ddr5-512gb-windows-11-pro-mini-pc",
-    "url": "/products/pcbuilder-cube-intel-core-3-100u-16gb-ddr5-512gb-windows-11-pro-mini-pc",
-    "qty": 12,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/06/PCB_CUBE_100U16G_OFFICE_PCBuilder-CUBE-Intel-Core-3-100U-16GB-DDR5-512GB-Windows-11-Pro-Mini-PC_wr_01a.jpg"
+    "title": "PCBuilder FUSION 24\" Intel Core i5-12400 16GB DDR5 1TB Windows 11 AiO Desktop PC",
+    "spec": "Core i5 · 24\" screen · 16GB RAM",
+    "price": "R16 756",
+    "price_n": 16756,
+    "sku": "PCB-AIO-FIB24-I5161000-D5",
+    "handle": "pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
+    "url": "/products/pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
+    "qty": 35,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PCB-AIO-FIB24-I5161000-D5_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-AiO-Desktop-PC_wr_01a.jpg"
    },
    {
     "brand": "Lenovo",
@@ -332,6 +310,18 @@
     "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
+   },
+   {
+    "brand": "Dell",
+    "title": "Dell Pro Tower Essential QVT1260 Core-i3 8GB 512GB Windows 11 Pro Desktop",
+    "spec": "Core i3 · 8GB RAM",
+    "price": "R20 038",
+    "price_n": 20038,
+    "sku": "BTO001_QVT1260_EMEA",
+    "handle": "dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
+    "url": "/products/dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
+    "qty": 96,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO001_QVT1260_EMEA_aad7.jpg"
    }
   ],
   "high": [
@@ -523,7 +513,7 @@
     "price": "R2 474",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 13,
+    "qty": 12,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -536,7 +526,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 32,
+    "qty": 27,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -653,8 +643,8 @@
     "brand": "Samsung",
     "title": "Samsung Value G3 Flat 24in Monitor 144Hz 3Y warranty",
     "spec": "Monitors And Displays",
-    "price": "R1 812",
-    "price_n": 1812,
+    "price": "R2 014",
+    "price_n": 2014,
     "sku": "LS24HG314EAXXA",
     "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
     "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
@@ -682,7 +672,7 @@
     "sku": "ELA6556EU",
     "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
     "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 101,
+    "qty": 66,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
@@ -706,7 +696,7 @@
     "price": "R2 474",
     "handle": "dell-se2726hm-27-fhd-monitor",
     "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 13,
+    "qty": 12,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
     "sku": "210-BVCC"
    },
@@ -731,7 +721,7 @@
     "sku": "ELA6364EU",
     "handle": "xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
     "url": "/products/xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
-    "qty": 147,
+    "qty": 107,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6364EU_Xiaomi-G24i-2026-24%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
    },
    {
@@ -1281,7 +1271,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 77,
+    "qty": 76,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1331,7 +1321,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 77,
+    "qty": 76,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1419,7 +1409,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 40,
+    "qty": 39,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1804,16 +1794,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Transporter Lite 1TB USB3.2 Type-C External Portable SSD - Red",
+    "brand": "SanDisk",
+    "title": "SanDisk Portable SSD (V3) - 500GB",
     "spec": "Storage",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PTPL1TBPEC",
-    "handle": "patriot-transporter-lite-1tb-usb3-2-type-c-external-portable-ssd-red",
-    "url": "/products/patriot-transporter-lite-1tb-usb3-2-type-c-external-portable-ssd-red",
-    "qty": 6,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL1TBPEC_Patriot-Transporter-Lite-1TB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
+    "price": "R2 301",
+    "price_n": 2301,
+    "sku": "SDSSDE31-500G-G25",
+    "handle": "sandisk-portable-ssd-v3-500gb",
+    "url": "/products/sandisk-portable-ssd-v3-500gb",
+    "qty": 23,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
    },
    {
     "brand": "Kingston",
@@ -2253,16 +2243,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 400 Quiet Wireless Blue Mouse",
-    "spec": "Wired Mouse",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "AZ7B4AA",
-    "handle": "hp-400-quiet-wireless-blue-mouse",
-    "url": "/products/hp-400-quiet-wireless-blue-mouse",
-    "qty": 96,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B4AA_ed00.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "spec": "Mice",
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
     "brand": "Winx",
@@ -2318,15 +2308,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Smart Hybrid ColorVu Fixed Mini Bullet IP Camera (DS-2CD2047G2H-LIU-SL-2.8MM)",
+    "title": "Hikvision 4MP Acusense Fixed Mini Dome IP Camera",
     "spec": "4MP",
-    "price": "R3 145",
-    "price_n": 3145,
-    "sku": "DS-2CD2047G2H-LIU-SL-2.8MM",
-    "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
-    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-mini-bullet-ip-camera-ds-2cd2047g2h-liu-sl-2-8mm",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LIU_SL_2.8MM_1_abe9.png"
+    "price": "R3 126",
+    "price_n": 3126,
+    "sku": "DS-2CD2546G2-IS2.8MM",
+    "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "qty": 6,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
     "brand": "Hikvision",
@@ -2622,17 +2612,17 @@
    "enquiry": true
   },
   {
-   "brand": "Grandstream",
-   "title": "Grandstream Enterprise WiFi 7 Indoor Access Point",
-   "spec": "3.6Gbps, Dual-band 2x2:2 MU-MIMO, 256 client devices, 2x 2.5GbE, BLE, ",
-   "price": "R1 914",
-   "price_n": 1914,
-   "uid": "UT-80DA7A3B",
-   "pn": "GWN7670",
-   "handle": "grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
-   "url": "/pages/grandstream-enterprise-wifi-7-indoor-access-point-gwn7670",
+   "brand": "TP-Link Omada",
+   "title": "TP-Link Omada BE3600 Ceiling Mount Wi-Fi 7 Access Point",
+   "spec": "1×2.5G RJ45 Port, 688Mbps at 2.4 GHz + 4324 Mbps at 5 GHz, 802.3at PoE",
+   "price": "R2 056",
+   "price_n": 2056,
+   "uid": "UT-854B5586",
+   "pn": "EAP723",
+   "handle": "tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
+   "url": "/pages/tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/6/8/1/2/16812.jpg",
+   "image": "https://miro.co.za/img/p/1/6/9/5/7/16957.jpg",
    "enquiry": true
   },
   {
@@ -2695,17 +2685,17 @@
     "enquiry": true
    },
    {
-    "brand": "Ubiquiti",
-    "title": "Ubiquiti UniFi 4-Port Security Gateway Pro-version",
-    "spec": "4 Gbps full line rate Layer 3 forwarding, 1+ million packets per secon",
-    "price": "R3 794",
-    "price_n": 3794,
-    "uid": "UT-47FF06C6",
-    "pn": "USG-PRO-4-U",
-    "handle": "ubiquiti-unifi-4-port-security-gateway-pro-version-usg-pro-4",
-    "url": "/pages/ubiquiti-unifi-4-port-security-gateway-pro-version-usg-pro-4",
+    "brand": "MikroTik",
+    "title": "MikroTik Heavy Duty 7 Gigabit 1x2.5Gbps 1 SFP+ Router · MT-RB5009UG+S+IN",
+    "spec": "4x 1.4GHz CPU, 1GB RAM, RouterOS L5, 802.3af/at",
+    "price": "R4 443",
+    "price_n": 4443,
+    "uid": "UT-7966E2A8",
+    "pn": "RB5009UG+S+IN",
+    "handle": "mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
+    "url": "/pages/mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/5/3/6/1/15361.jpg",
+    "image": "https://miro.co.za/img/p/5/5/2/7/5527.jpg",
     "enquiry": true
    },
    {
@@ -2784,16 +2774,16 @@
    },
    {
     "brand": "TP-Link Omada",
-    "title": "TP-Link AX5400 Indoor WiFi 6 Ceiling Mount Access Point",
-    "spec": "574 Mbps at 2.4GHz + 4804 Mbps at 5 GHz, 802.3at PoE+ and DC Power(Pow",
-    "price": "R2 303",
-    "price_n": 2303,
-    "uid": "UT-00937137",
-    "pn": "EAP673",
-    "handle": "tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
-    "url": "/pages/tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
+    "title": "TP-Link AX5400 Ceiling Mount Dual-Band Access Point",
+    "spec": "1×2.5 Gigabit RJ45 Port, 574Mbps at  2.4 GHz + 4804 Mbps at 5 GHz, 802",
+    "price": "R2 385",
+    "price_n": 2385,
+    "uid": "UT-9107FCF8",
+    "pn": "EAP670",
+    "handle": "tp-link-ax5400-ceiling-mount-dual-band-access-point",
+    "url": "/pages/tp-link-ax5400-ceiling-mount-dual-band-access-point",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/6/9/8/1/16981.jpg",
+    "image": "https://miro.co.za/img/p/8/7/3/5/8735.jpg",
     "enquiry": true
    },
    {
@@ -3109,6 +3099,6 @@
    "total": "R30 620"
   }
  ],
- "generated": "2026-12-02T11:01:36Z",
+ "generated": "2026-12-02T12:01:25Z",
  "v": 3
 }
