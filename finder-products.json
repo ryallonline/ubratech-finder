@@ -288,27 +288,27 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
-    "spec": "Ryzen 5 · 16GB RAM",
-    "price": "R12 314",
-    "price_n": 12314,
-    "sku": "PCB_CUBE_3500U16GB_OFFICE",
-    "handle": "pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
-    "url": "/products/pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/PCB_CUBE_3500U16GB_OFFICE_PCBuilder-CUBE-Ryzen-5-3500U-16GB-DDR4-512GB-Windows-11-Pro-Mini-PC_wr_01.jpg"
+    "title": "PCBuilder Intel i5-12400 HOME MASTER Windows 11 Desktop PC",
+    "spec": "Desktops",
+    "price": "R12 809",
+    "price_n": 12809,
+    "sku": "PCB_HOME_I516G",
+    "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
+    "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
+    "qty": 13,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Intel i5-12400 OFFICE MASTER Core Windows 11 Pro Desktop PC",
-    "spec": "Desktops",
-    "price": "R15 078",
-    "price_n": 15078,
-    "sku": "PCB_OFFICE_I516G-V3",
-    "handle": "pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
-    "url": "/products/pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
+    "title": "PCBuilder FUSION 24\" Intel Core i5-12400 16GB DDR5 1TB Windows 11 AiO Desktop PC",
+    "spec": "Core i5 · 24\" screen · 16GB RAM",
+    "price": "R16 756",
+    "price_n": 16756,
+    "sku": "PCB-AIO-FIB24-I5161000-D5",
+    "handle": "pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
+    "url": "/products/pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
+    "qty": 32,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PCB-AIO-FIB24-I5161000-D5_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-AiO-Desktop-PC_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -511,7 +511,7 @@
     "sku": "PCB_MAVERICK_02",
     "handle": "pcbuilder-ryzen-5-7600-maverick-windows-11-gaming-pc-pcb_maverick_02",
     "url": "/products/pcbuilder-ryzen-5-7600-maverick-windows-11-gaming-pc-pcb_maverick_02",
-    "qty": 7,
+    "qty": 8,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_MAVERICK_02_PCBuilder-Ryzen-5-7600-MAVERICK-Windows-11-Gaming-PC_wr_01.jpg"
    }
   ]
@@ -1549,7 +1549,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 200,
+    "qty": 199,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1771,16 +1771,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Portable SSD (V3) - 500GB",
+    "brand": "Hiksemi",
+    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
     "spec": "Storage",
-    "price": "R2 301",
-    "price_n": 2301,
-    "sku": "SDSSDE31-500G-G25",
-    "handle": "sandisk-portable-ssd-v3-500gb",
-    "url": "/products/sandisk-portable-ssd-v3-500gb",
-    "qty": 22,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
+    "price": "R2 308",
+    "price_n": 2308,
+    "sku": "HS-SSD-FUTURE-L-512G",
+    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "qty": 31,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
    },
    {
     "brand": "Kingston",
@@ -2221,27 +2221,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 78,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Redragon",
+    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
     "spec": "Keyboards",
-    "price": "R734",
-    "price_n": 734,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K668WBO-WL",
+    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
     "brand": "Keychron",
@@ -2304,7 +2304,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 45,
+    "qty": 42,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -3076,6 +3076,6 @@
    "total": "R30 609"
   }
  ],
- "generated": "2026-12-03T13:01:37Z",
+ "generated": "2026-12-03T14:01:15Z",
  "v": 3
 }
