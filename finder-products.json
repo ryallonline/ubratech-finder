@@ -75,16 +75,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R16 213",
-    "price_n": 16213,
-    "sku": "C67GLEA",
-    "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/C/6/C67GCEA_1f78.jpg"
+    "brand": "Acer",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
     "brand": "Dell",
@@ -238,16 +238,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/10/F108D-FV-N10040N0G-GIA_wr_01b.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder AMD Ryzen 5 3400G HOME MASTER Windows 11 Desktop PC",
-    "spec": "Ryzen 5",
-    "price": "R7 880",
-    "price_n": 7880,
-    "sku": "PCB_HOME_R58G-V1",
-    "handle": "pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
-    "url": "/products/pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
-    "qty": 5,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_HOME_R58G-V1_PCBuilder-AMD-Ryzen-5-3400G-HOME-MASTER-Windows-11-Desktop-PC_wr_01.jpg"
+    "brand": "Giada",
+    "title": "Giada D612 i5-1235U 2x DDR4 3200Mhz",
+    "spec": "Desktops",
+    "price": "R8 203",
+    "price_n": 8203,
+    "sku": "D612-1235U40N0G-GIA",
+    "handle": "giada-d612-i5-1235u-2x-ddr4-3200mhz",
+    "url": "/products/giada-d612-i5-1235u-2x-ddr4-3200mhz",
+    "qty": 63,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/02/D612-1235U40N0G-GIA_wr_01.jpeg"
    },
    {
     "brand": "PCBuilder",
@@ -307,7 +307,7 @@
     "sku": "PCB_OFFICE_I516G-V3",
     "handle": "pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
-    "qty": 9,
+    "qty": 8,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
@@ -538,7 +538,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 87,
+    "qty": 84,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -710,7 +710,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 87,
+    "qty": 84,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -1398,7 +1398,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 280,
+    "qty": 278,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1549,7 +1549,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 230,
+    "qty": 200,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1931,15 +1931,15 @@
    },
    {
     "brand": "Antec",
-    "title": "Antec CSK 850W Pro PCle5.1 Gen5 80 Plus Bronze Semi-Modular Power Supply",
+    "title": "Antec Atom G750 Semi-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R1 301",
-    "price_n": 1301,
-    "sku": "CSK850 PRO",
-    "handle": "antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
-    "url": "/products/antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/CSK850-PRO_wr_11.jpg"
+    "price": "R1 114",
+    "price_n": 1114,
+    "sku": "ATOM G750",
+    "handle": "antec-atom-g750-semi-modular-power-supply",
+    "url": "/products/antec-atom-g750-semi-modular-power-supply",
+    "qty": 128,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
    },
    {
     "brand": "FSP",
@@ -2156,20 +2156,20 @@
     "sku": "NW102-50180",
     "handle": "ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
     "url": "/products/ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
-    "qty": 85,
+    "qty": 80,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/NW102-50172-wr-01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Slim Keyed Cable Security Lock",
-    "spec": "Accessories",
-    "price": "R424",
-    "price_n": 424,
-    "sku": "901200",
-    "handle": "port-slim-keyed-cable-security-lock",
-    "url": "/products/port-slim-keyed-cable-security-lock",
-    "qty": 8,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/901200_67c8.jpg"
+    "brand": "Gizzu",
+    "title": "Gizzu USB3.0 Active Extension Cable 10m",
+    "spec": "Cables And Adapters",
+    "price": "R422",
+    "price_n": 422,
+    "sku": "GCPU3UE10A",
+    "handle": "gizzu-usb3-0-active-extension-cable-10m",
+    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
+    "qty": 52,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
    },
    {
     "brand": "HP",
@@ -3076,6 +3076,6 @@
    "total": "R30 609"
   }
  ],
- "generated": "2026-12-03T09:02:06Z",
+ "generated": "2026-12-03T10:01:23Z",
  "v": 3
 }
