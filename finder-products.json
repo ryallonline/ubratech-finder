@@ -9,7 +9,7 @@
     "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "url": "https://ubratech.co.za/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 47,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DF6L7ET%238GB_default.jpg",
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/F/DF6L7ET_4f9d.jpg",
     "sku": "DF6L7ET"
    },
    {
@@ -71,7 +71,7 @@
     "sku": "X1504VAP-I58512BL4W",
     "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "qty": 137,
+    "qty": 117,
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
@@ -215,6 +215,17 @@
  "desktop": {
   "entry": [
    {
+    "brand": "Lenovo",
+    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
+    "spec": "Performance desktop",
+    "price": "R20 274",
+    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
+    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
+    "sku": "13DM0038SA"
+   },
+   {
     "brand": "Giada",
     "title": "Giada F108D Intel N100 1xDDR4 3200 Mhz 2xHDMI",
     "spec": "Intel N100",
@@ -235,20 +246,20 @@
     "sku": "PCB_HOME_R58G-V1",
     "handle": "pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-amd-ryzen-5-3400g-home-master-windows-11-desktop-pc",
-    "qty": 6,
+    "qty": 5,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_HOME_R58G-V1_PCBuilder-AMD-Ryzen-5-3400G-HOME-MASTER-Windows-11-Desktop-PC_wr_01.jpg"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R9 852",
-    "price_n": 9852,
-    "sku": "PCB_BASE_01",
-    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+    "title": "PCBuilder CUBE Intel i5-1235U 8GB DDR4 512GB Windows 11 Home Mini PC",
+    "spec": "8GB RAM",
+    "price": "R9 859",
+    "price_n": 9859,
+    "sku": "PCB_CUBE_I58G_HOME_V2",
+    "handle": "pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "url": "/products/pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "qty": 31,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_CUBE_I58G_HOME_V2_PCBuilder-CUBE-Intel-i5-1235U-8GB-DDR4-512GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -264,6 +275,17 @@
    }
   ],
   "mid": [
+   {
+    "brand": "Lenovo",
+    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
+    "spec": "Performance desktop",
+    "price": "R20 274",
+    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
+    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA-BUN7Q3_default.jpg",
+    "sku": "13DM0038SA"
+   },
    {
     "brand": "PCBuilder",
     "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
@@ -299,18 +321,6 @@
     "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell Pro Tower Essential QVT1260 Core-i3 8GB 512GB Windows 11 Pro Desktop",
-    "spec": "Core i3 · 8GB RAM",
-    "price": "R20 038",
-    "price_n": 20038,
-    "sku": "BTO001_QVT1260_EMEA",
-    "handle": "dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
-    "url": "/products/dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
-    "qty": 90,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO001_QVT1260_EMEA_aad7.jpg"
    }
   ],
   "high": [
@@ -359,7 +369,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 11,
+    "qty": 10,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ],
@@ -373,7 +383,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 11,
+    "qty": 10,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ]
@@ -712,7 +722,7 @@
     "sku": "210-BTTF",
     "handle": "dell-24-fhd-se2426hg-monitor-210-bttf",
     "url": "/products/dell-24-fhd-se2426hg-monitor-210-bttf",
-    "qty": 19,
+    "qty": 17,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BTTF_default.jpg"
    },
    {
@@ -1020,16 +1030,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
    },
    {
-    "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
+    "brand": "Xiaomi",
+    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
     "spec": "Router",
-    "price": "R1 638",
-    "price_n": 1638,
-    "sku": "M1200 3PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
+    "price": "R1 522",
+    "price_n": 1522,
+    "sku": "DVB4451GL",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "qty": 101,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
     "brand": "Cudy",
@@ -1086,16 +1096,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
-    "spec": "Router",
-    "price": "R2 427",
-    "price_n": 2427,
-    "sku": "DVB4484GL",
-    "handle": "xiaomi-mesh-system-ac1200-3-pack",
-    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 68,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
+    "brand": "Cudy",
+    "title": "Cudy BE11000 Wi-Fi7 Gigabit Mesh Router",
+    "spec": "Wi-Fi 7",
+    "price": "R2 461",
+    "price_n": 2461,
+    "sku": "WR11000",
+    "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
+    "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
+    "qty": 51,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
    },
    {
     "brand": "Cudy",
@@ -1122,17 +1132,17 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
-    "brand": "TP-Link Deco",
-    "title": "TP-Link Deco E4 AC1200 router Whole-Home Mesh System (2 Pack)",
-    "spec": "Wi-Fi router, MU-MIMO, Qualcomm CPU, 2 x FE Ports, Beamforming, Alexa ",
-    "price": "R1 243",
-    "price_n": 1243,
-    "uid": "UT-A81CCEFB",
-    "pn": "Deco E4(2-pack)",
-    "handle": "tp-link-deco-e4-ac1200-router-whole-home-mesh-system-2-pack",
-    "url": "/pages/tp-link-deco-e4-ac1200-router-whole-home-mesh-system-2-pack",
+    "brand": "Mercusys",
+    "title": "Mercusys Halo Wi-Fi 5 Mesh System (3-Pack)",
+    "spec": "600 Mbps at 2.4 GHz + 1300 Mbps at 5 GHz, 3× Gigabit Ports per Unit (W",
+    "price": "R1 398",
+    "price_n": 1398,
+    "uid": "UT-E3854A03",
+    "pn": "Halo H50G(3-pack)",
+    "handle": "mercusys-halo-wi-fi-5-mesh-system-3-pack-mrc-halo-h50g-3p",
+    "url": "/pages/mercusys-halo-wi-fi-5-mesh-system-3-pack-mrc-halo-h50g-3p",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/3/0/2/2/3022.jpg",
+    "image": "https://miro.co.za/img/p/1/8/1/5/5/18155.jpg",
     "enquiry": true
    },
    {
@@ -1275,7 +1285,7 @@
     "sku": "J8H61A",
     "handle": "hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
     "url": "/products/hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
-    "qty": 48,
+    "qty": 46,
     "image": "https://s3.amazonaws.com/tarsus.co.za/J8H61A_default.jpg"
    }
   ],
@@ -1301,7 +1311,7 @@
     "sku": "J8H61A",
     "handle": "hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
     "url": "/products/hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
-    "qty": 48,
+    "qty": 46,
     "image": "https://s3.amazonaws.com/tarsus.co.za/J8H61A_default.jpg"
    },
    {
@@ -1539,7 +1549,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 231,
+    "qty": 230,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1880,7 +1890,7 @@
     "sku": "TURBO-AI-PRO-R9700-32G",
     "handle": "asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
     "url": "/products/asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
-    "qty": 4,
+    "qty": 3,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/TURBO-AI-PRO-R9700-32G_ASUS-TURBO-Radeon-AI-PRO-R9700-32GB-GDDR6-Graphics-Card_wr_01.jpg"
    }
   ],
@@ -2067,15 +2077,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
+    "title": "REDRAGON Over-Ear AURORA Gaming Headset - White",
     "spec": "Headsets",
-    "price": "R573",
-    "price_n": 573,
-    "sku": "RD-H894",
-    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
-    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 146,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
+    "price": "R578",
+    "price_n": 578,
+    "sku": "RD-H376WG",
+    "handle": "redragon-over-ear-aurora-gaming-headset-white",
+    "url": "/products/redragon-over-ear-aurora-gaming-headset-white",
+    "qty": 101,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-H376WG_REDRAGON-OVER-EAR-AURORA-WH_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2222,16 +2232,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
-    "brand": "Keychron",
-    "title": "Keychron CHERRY MX2A Speed Silver RGB Switch Set",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "G203",
-    "handle": "keychron-cherry-mx2a-speed-silver-rgb-switch-set",
-    "url": "/products/keychron-cherry-mx2a-speed-silver-rgb-switch-set",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/SILVER-7.jpg"
+    "price": "R734",
+    "price_n": 734,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2344,7 +2354,7 @@
     "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
     "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "qty": 61,
+    "qty": 59,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
    }
   ],
@@ -2394,7 +2404,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 353,
+    "qty": 343,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -2639,16 +2649,16 @@
   "router": [
    {
     "brand": "MikroTik",
-    "title": "MikroTik hEX PoE - Desktop PoE Router with 5 Gb, 1 SFP and 1 USB port",
-    "spec": "800MHz CPU, 128MB RAM, RouterOS L4, PoE in/port 2-5 PoE out, 12 V - 57",
-    "price": "R1 791",
-    "price_n": 1791,
-    "uid": "UT-FD99CA6D",
-    "pn": "RB960PGS",
-    "handle": "mikrotik-hex-poe-desktop-poe-router-with-5-gb-1-sfp-and-1-usb-port",
-    "url": "/pages/mikrotik-hex-poe-desktop-poe-router-with-5-gb-1-sfp-and-1-usb-port",
+    "title": "MikroTik 8 Gigabit 1x2.5Gbps SFP Dual Core Router",
+    "spec": "USB 3.0, 512MB RAM, Dual-Core ARM CPU, Console Port",
+    "price": "R2 343",
+    "price_n": 2343,
+    "uid": "UT-AFDA8080",
+    "pn": "L009UiGS-RM",
+    "handle": "mikrotik-8-gigabit-1x2-5gbps-sfp-dual-core-router-mt-rbl009uigs-rm",
+    "url": "/pages/mikrotik-8-gigabit-1x2-5gbps-sfp-dual-core-router-mt-rbl009uigs-rm",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/9/5/2/952.jpg",
+    "image": "https://miro.co.za/img/p/1/1/8/0/6/11806.jpg",
     "enquiry": true
    },
    {
@@ -3066,6 +3076,6 @@
    "total": "R30 609"
   }
  ],
- "generated": "2026-12-03T07:02:11Z",
+ "generated": "2026-12-03T09:02:06Z",
  "v": 3
 }
