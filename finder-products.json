@@ -71,7 +71,7 @@
     "sku": "X1504VAP-I58512BL4W",
     "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "qty": 135,
+    "qty": 137,
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo E16 G4 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21YC0035ZA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R29 466",
-    "price_n": 29466,
-    "sku": "21YC0035ZA",
-    "handle": "lenovo-e16-g4-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21yc0035za",
-    "url": "/products/lenovo-e16-g4-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21yc0035za",
-    "qty": 23,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21YC0035ZA_default.png"
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "HP",
@@ -215,17 +215,6 @@
  "desktop": {
   "entry": [
    {
-    "brand": "Dell",
-    "title": "Dell Pro Slim Essential QVS1260 Desktop — Core i3 8GB 512GB",
-    "spec": "Everyday desktop PC",
-    "price": "R17 313",
-    "handle": "dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
-    "url": "https://ubratech.co.za/products/dell-pro-slim-essential-qvs1260-desktop-pc-core-i3-bto001_qvs1260_emea",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO001_QVS1260_EMEA_default.png",
-    "sku": "BTO001_QVS1260_EMEA"
-   },
-   {
     "brand": "Giada",
     "title": "Giada F108D Intel N100 1xDDR4 3200 Mhz 2xHDMI",
     "spec": "Intel N100",
@@ -276,17 +265,6 @@
   ],
   "mid": [
    {
-    "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R25 861",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
-    "sku": "BTO105_QCS1250_EMEA"
-   },
-   {
     "brand": "PCBuilder",
     "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
     "spec": "Ryzen 5 · 16GB RAM",
@@ -300,27 +278,27 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder FUSION 24\" Intel Core i5-12400 16GB DDR5 1TB Windows 11 AiO Desktop PC",
-    "spec": "Core i5 · 24\" screen · 16GB RAM",
-    "price": "R16 756",
-    "price_n": 16756,
-    "sku": "PCB-AIO-FIB24-I5161000-D5",
-    "handle": "pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
-    "url": "/products/pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-aio-desktop-pc",
-    "qty": 35,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PCB-AIO-FIB24-I5161000-D5_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-AiO-Desktop-PC_wr_01a.jpg"
+    "title": "PCBuilder Intel i5-12400 OFFICE MASTER Core Windows 11 Pro Desktop PC",
+    "spec": "Desktops",
+    "price": "R15 078",
+    "price_n": 15078,
+    "sku": "PCB_OFFICE_I516G-V3",
+    "handle": "pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "url": "/products/pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
     "brand": "Lenovo",
-    "title": "Lenovo TC Neo 30s G5 Desktop PC — Core i5 · 16GB · 512GB SSD (13DK0011SA)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R18 259",
-    "price_n": 18259,
-    "sku": "13DK0011SA",
-    "handle": "lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
-    "url": "/products/lenovo-tc-neo-30s-g5-desktop-pc-core-i5-16gb-512gb-ssd-13dk0011sa",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DK0011SA_default.jpg"
+    "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R18 510",
+    "price_n": 18510,
+    "sku": "13HR001JSA",
+    "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
+    "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
    },
    {
     "brand": "Dell",
@@ -336,17 +314,6 @@
    }
   ],
   "high": [
-   {
-    "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
-    "spec": "Premium desktop",
-    "price": "R25 861",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
-    "sku": "BTO105_QCS1250_EMEA"
-   },
    {
     "brand": "HP",
     "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i7 · 8GB · 512GB SSD (D6RQ1EA)",
@@ -373,15 +340,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Tower Essential QVT1260: Desktop PC — Core i5 · 16GB · 1TB SSD (BTO006_QVT1260_EMEA)",
-    "spec": "Core i5 · 1TB SSD",
-    "price": "R28 862",
-    "price_n": 28862,
-    "sku": "BTO006_QVT1260_EMEA",
-    "handle": "dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
-    "url": "/products/dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO006_QVT1260_EMEA_default.jpg"
+    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R31 635",
+    "price_n": 31635,
+    "sku": "BTO108_QCS1250_EMEA",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "qty": 15,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -553,27 +520,16 @@
     "sku": "210-BQMZ"
    },
    {
-    "brand": "Dell",
-    "title": "Dell SE2726HM 27\" FHD Monitor",
-    "spec": "Crisp everyday screen",
-    "price": "R2 474",
-    "handle": "dell-se2726hm-27-fhd-monitor",
-    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
-    "sku": "210-BVCC"
-   },
-   {
-    "brand": "Acer",
-    "title": "Acer V206H 19.5\" HD Monitor (UM.IV6EE.024)",
-    "spec": "19.5\" screen",
-    "price": "R1 258",
-    "price_n": 1258,
-    "sku": "UM.IV6EE.024",
-    "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 45,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
+    "brand": "Hikvision",
+    "title": "Hikvision 18.5\" Borderless FHD Monitor",
+    "spec": "18.5\" screen",
+    "price": "R1 486",
+    "price_n": 1486,
+    "sku": "DS-D5019S0-1P0",
+    "handle": "hikvision-18-5-borderless-fhd-monitor",
+    "url": "/products/hikvision-18-5-borderless-fhd-monitor",
+    "qty": 87,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
     "brand": "Dell",
@@ -735,17 +691,6 @@
    }
   ],
   "multi": [
-   {
-    "brand": "Dell",
-    "title": "Dell SE2726HM 27\" FHD Monitor",
-    "spec": "Slim bezel · great for lots of windows",
-    "price": "R2 474",
-    "handle": "dell-se2726hm-27-fhd-monitor",
-    "url": "https://ubratech.co.za/products/dell-se2726hm-27-fhd-monitor",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/e/Dell_210BVCC_Monitor_New_47d6.jpg",
-    "sku": "210-BVCC"
-   },
    {
     "brand": "Hikvision",
     "title": "Hikvision 18.5\" Borderless FHD Monitor",
@@ -1418,7 +1363,7 @@
     "price": "R230",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1481,7 +1426,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1555,7 +1500,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -2193,16 +2138,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN Bluetooth 6.0 USB Adapter",
+    "brand": "Gizzu",
+    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
     "spec": "Cables And Adapters",
     "price": "R126",
     "price_n": 126,
-    "sku": "CM748-75073",
-    "handle": "ugreen-bluetooth-6-0-usb-adapter",
-    "url": "/products/ugreen-bluetooth-6-0-usb-adapter",
-    "qty": 197,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM748-75073_UGREEN-Bluetooth-6.0-USB-Adapter_hr01.jpeg"
+    "sku": "GCPCDP18",
+    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
+    "qty": 113,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2349,7 +2294,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 43,
+    "qty": 45,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -3121,6 +3066,6 @@
    "total": "R30 609"
   }
  ],
- "generated": "2026-12-02T20:01:20Z",
+ "generated": "2026-12-03T04:01:30Z",
  "v": 3
 }
