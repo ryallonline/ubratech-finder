@@ -75,16 +75,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "brand": "HP",
+    "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R16 213",
+    "price_n": 16213,
+    "sku": "C67GLEA",
+    "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "qty": 12,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/C/6/C67GCEA_1f78.jpg"
    },
    {
     "brand": "Dell",
@@ -295,7 +295,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 13,
+    "qty": 29,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -350,15 +350,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro Tower Essential QVT1260: Desktop PC — Core i5 · 16GB · 1TB SSD (BTO006_QVT1260_EMEA)",
+    "spec": "Core i5 · 1TB SSD",
+    "price": "R28 862",
+    "price_n": 28862,
+    "sku": "BTO006_QVT1260_EMEA",
+    "handle": "dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
+    "url": "/products/dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO006_QVT1260_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -435,7 +435,7 @@
     "sku": "NH.U3NEA.002",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-7-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-7-16gb-512gb-ssd-rtx-5050",
-    "qty": 12,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.002_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr01.jpg"
    }
   ],
@@ -501,18 +501,6 @@
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
-   },
-   {
-    "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 7600 MAVERICK Windows 11 Gaming PC (PCB_MAVERICK_02)",
-    "spec": "Ryzen 5",
-    "price": "R43 361",
-    "price_n": 43361,
-    "sku": "PCB_MAVERICK_02",
-    "handle": "pcbuilder-ryzen-5-7600-maverick-windows-11-gaming-pc-pcb_maverick_02",
-    "url": "/products/pcbuilder-ryzen-5-7600-maverick-windows-11-gaming-pc-pcb_maverick_02",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_MAVERICK_02_PCBuilder-Ryzen-5-7600-MAVERICK-Windows-11-Gaming-PC_wr_01.jpg"
    }
   ]
  },
@@ -542,28 +530,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R2 384",
-    "price_n": 2384,
-    "sku": "210-BWPH",
-    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "qty": 72,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 27\" FHD Monitor",
+    "spec": "27\" screen",
+    "price": "R2 379",
+    "price_n": 2379,
+    "sku": "B1GM6AS",
+    "handle": "hp-series-3-pro-27-fhd-monitor",
+    "url": "/products/hp-series-3-pro-27-fhd-monitor",
+    "qty": 47,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__63__fa1c.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 214",
-    "price_n": 3214,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi G27i 2026 27″ 200Hz Full HD 1080p IPS Gaming Monitor",
+    "spec": "27\" screen",
+    "price": "R3 251",
+    "price_n": 3251,
+    "sku": "ELA6370EU",
+    "handle": "xiaomi-g27i-2026-27-200hz-full-hd-1080p-ips-gaming-monitor",
+    "url": "/products/xiaomi-g27i-2026-27-200hz-full-hd-1080p-ips-gaming-monitor",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6370EU_Xiaomi-G27i-2026-27%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -642,6 +630,17 @@
   "gaming": [
    {
     "brand": "Acer",
+    "title": "Acer 24\" IPS FHD 120Hz Monitor",
+    "spec": "High refresh · smooth motion",
+    "price": "R2 014",
+    "handle": "acer-24-ips-fhd-120hz-monitor-3yr",
+    "url": "https://ubratech.co.za/products/acer-24-ips-fhd-120hz-monitor-3yr",
+    "qty": 29,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.QE1EE.G08_default.png",
+    "sku": "UM.QE1EE.G08"
+   },
+   {
+    "brand": "Acer",
     "title": "Acer 27\" IPS FHD 120Hz Monitor",
     "spec": "High refresh · smooth motion",
     "price": "R2 391",
@@ -652,23 +651,11 @@
     "sku": "UM.HE1EE.G08"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Value G3 Flat 24in Monitor 144Hz 3Y warranty",
-    "spec": "Monitors And Displays",
-    "price": "R2 014",
-    "price_n": 2014,
-    "sku": "LS24HG314EAXXA",
-    "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
-   },
-   {
     "brand": "HP",
     "title": "HP Series 3 Pro 322pv 21.45\" FHD 100Hz 5ms LED VA Monitor",
     "spec": "45\" screen",
-    "price": "R2 571",
-    "price_n": 2571,
+    "price": "R2 517",
+    "price_n": 2517,
     "sku": "HP-9U5A2AA",
     "handle": "hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
     "url": "/products/hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
@@ -676,16 +663,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Odyssey G5 Gaming 27\" QHD Monitor (LS27FG530EUXEN)",
+    "brand": "Xiaomi",
+    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
     "spec": "27\" screen",
-    "price": "R4 406",
-    "price_n": 4406,
-    "sku": "LS27FG530EUXEN",
-    "handle": "samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
-    "url": "/products/samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
-    "qty": 22,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27FG530EUXEN_default.jpg"
+    "price": "R4 240",
+    "price_n": 4240,
+    "sku": "ELA6556EU",
+    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "qty": 63,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
     "brand": "Asus",
@@ -696,7 +683,7 @@
     "sku": "PA278CGRV",
     "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
     "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 20,
+    "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
    }
   ],
@@ -726,16 +713,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6364EU_Xiaomi-G24i-2026-24%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
+    "brand": "HP",
+    "title": "HP Series 3 Pro 27\" FHD IPS 5ms Monitor",
     "spec": "27\" screen",
-    "price": "R4 240",
-    "price_n": 4240,
-    "sku": "ELA6556EU",
-    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 65,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
+    "price": "R3 776",
+    "price_n": 3776,
+    "sku": "B0CG8AS",
+    "handle": "hp-series-3-pro-27-fhd-ips-5ms-monitor",
+    "url": "/products/hp-series-3-pro-27-fhd-ips-5ms-monitor",
+    "qty": 10,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/0/B0CG8AS_da71.jpg"
    },
    {
     "brand": "Asus",
@@ -746,7 +733,7 @@
     "sku": "PA278CGRV",
     "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
     "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 20,
+    "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
    }
   ]
@@ -773,7 +760,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 258,
+    "qty": 257,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -797,7 +784,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 172,
+    "qty": 171,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -849,7 +836,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 172,
+    "qty": 171,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1041,16 +1028,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
+    "brand": "Cudy",
+    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
     "spec": "Router",
-    "price": "R1 522",
-    "price_n": 1522,
-    "sku": "DVB4451GL",
-    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "qty": 101,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
+    "price": "R1 638",
+    "price_n": 1638,
+    "sku": "M1200 3PACK -2",
+    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
    },
    {
     "brand": "Cudy",
@@ -1061,7 +1048,7 @@
     "sku": "WR11000",
     "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
     "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
-    "qty": 51,
+    "qty": 50,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
    },
    {
@@ -1115,7 +1102,7 @@
     "sku": "WR11000",
     "handle": "cudy-be11000-wi-fi7-gigabit-mesh-router",
     "url": "/products/cudy-be11000-wi-fi7-gigabit-mesh-router",
-    "qty": 51,
+    "qty": 50,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/WR11000_Cudy-BE11000-Wi-Fi7-Gigabit-Mesh-Router_wr_01.jpg"
    },
    {
@@ -1794,16 +1781,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
    },
    {
-    "brand": "Kingston",
-    "title": "Kingston 1024G SSD KC600 SATA3 2.5in SSD",
+    "brand": "Proline",
+    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
     "spec": "Storage",
-    "price": "R6 324",
-    "price_n": 6324,
-    "sku": "SKC600/1024G",
-    "handle": "kingston-1024g-ssd-kc600-sata3-2-5",
-    "url": "/products/kingston-1024g-ssd-kc600-sata3-2-5",
-    "qty": 8,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SKC600/1024G_default.jpg"
+    "price": "R5 344",
+    "price_n": 5344,
+    "sku": "SNV3SM3-1T0",
+    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1844,15 +1831,15 @@
    },
    {
     "brand": "Hiksemi",
-    "title": "Hiksemi Hiker 16GB DDR4 2666MHz Desktop Memory",
+    "title": "Hiksemi Hiker 8GB DDR5 4800MHz Desktop Memory",
     "spec": "Memory",
-    "price": "R2 529",
-    "price_n": 2529,
-    "sku": "HSC416U26Z1-16G",
-    "handle": "hiksemi-hiker-16gb-ddr4-2666mhz-desktop-memory",
-    "url": "/products/hiksemi-hiker-16gb-ddr4-2666mhz-desktop-memory",
-    "qty": 101,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/HSC416U26Z1-16G_wr_01a.jpg"
+    "price": "R2 788",
+    "price_n": 2788,
+    "sku": "HSC508U48Z1-8G",
+    "handle": "hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
+    "url": "/products/hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
+    "qty": 181,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
     "brand": "GeIL",
@@ -1863,7 +1850,7 @@
     "sku": "GP432GB3200C22SC",
     "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
     "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 65,
+    "qty": 61,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
@@ -1891,18 +1878,6 @@
     "url": "/products/asus-ugen-intel-arc-pro-b70-32gb-gddr6-graphics-card",
     "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/UGEN-ARC-PRO-B70-32G_ASUS-UGen-Intel-Arc-Pro-B70-32GB-GDDR6-Graphics-Card_wr_0.jpg"
-   },
-   {
-    "brand": "Asus",
-    "title": "ASUS TURBO Radeon AI PRO R9700 32GB GDDR6 Graphics Card",
-    "spec": "Graphics Cards",
-    "price": "R46 538",
-    "price_n": 46538,
-    "sku": "TURBO-AI-PRO-R9700-32G",
-    "handle": "asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
-    "url": "/products/asus-turbo-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/TURBO-AI-PRO-R9700-32G_ASUS-TURBO-Radeon-AI-PRO-R9700-32GB-GDDR6-Graphics-Card_wr_01.jpg"
    }
   ],
   "power": [
@@ -1925,7 +1900,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 258,
+    "qty": 257,
     "sku": "GU30WPRO"
    },
    {
@@ -2160,15 +2135,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN NW102 Cat6 U/UTP Flat Ethernet Cable 15m - Black",
+    "title": "UGREEN Cat8 Nylon Braided Ethernet Cable - 40Gbps with Modular Plugs - 5m",
     "spec": "Cables And Adapters",
-    "price": "R127",
-    "price_n": 127,
-    "sku": "NW102-50180",
-    "handle": "ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
-    "url": "/products/ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
-    "qty": 80,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/NW102-50172-wr-01.jpg"
+    "price": "R128",
+    "price_n": 128,
+    "sku": "NW153-80433",
+    "handle": "ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
+    "url": "/products/ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/nw153-wr-02.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2243,16 +2218,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K668WBO-WL",
-    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
+    "price": "R734",
+    "price_n": 734,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -3087,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T08:01:44Z",
+ "generated": "2026-12-04T09:01:30Z",
  "v": 3
 }
