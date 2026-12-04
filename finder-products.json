@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 747",
-    "price_n": 16747,
-    "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
     "brand": "Dell",
@@ -171,7 +171,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
+    "qty": 53,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -229,8 +229,8 @@
     "brand": "Giada",
     "title": "Giada F108D Intel N100 1xDDR4 3200 Mhz 2xHDMI",
     "spec": "Intel N100",
-    "price": "R5 827",
-    "price_n": 5827,
+    "price": "R5 903",
+    "price_n": 5903,
     "sku": "F108D-FV-N10040N0G-GIA",
     "handle": "giada-f108d-intel-n100-1xddr4-3200-mhz-2xhdmi",
     "url": "/products/giada-f108d-intel-n100-1xddr4-3200-mhz-2xhdmi",
@@ -338,27 +338,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
+    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R26 821",
-    "price_n": 26821,
-    "sku": "BY6U5ET",
-    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "qty": 11,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
+    "price": "R27 047",
+    "price_n": 27047,
+    "sku": "9H7N7ET",
+    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "qty": 14,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro 24 QC24251 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO103_QC24251_EMEA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R30 960",
+    "price_n": 30960,
+    "sku": "BTO103_QC24251_EMEA",
+    "handle": "dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "url": "/products/dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO103_QC24251_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -399,7 +399,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 9,
+    "qty": 15,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
@@ -423,7 +423,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
+    "qty": 53,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -499,7 +499,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 9,
+    "qty": 15,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    }
   ]
@@ -542,16 +542,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__63__fa1c.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
-    "spec": "27\" screen",
-    "price": "R3 273",
-    "price_n": 3273,
-    "sku": "UM.HV0EE.W01",
-    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "qty": 19,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 147",
+    "price_n": 3147,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1024,7 +1024,7 @@
     "sku": "DVB4423GL",
     "handle": "xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
     "url": "/products/xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
-    "qty": 53,
+    "qty": 43,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
@@ -1036,7 +1036,7 @@
     "sku": "DVB4451GL",
     "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
     "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "qty": 101,
+    "qty": 96,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
@@ -1048,7 +1048,7 @@
     "sku": "DVB4484GL",
     "handle": "xiaomi-mesh-system-ac1200-3-pack",
     "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 68,
+    "qty": 67,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
@@ -1090,7 +1090,7 @@
     "sku": "DVB4451GL",
     "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
     "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
-    "qty": 101,
+    "qty": 96,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
@@ -1102,7 +1102,7 @@
     "sku": "M6500 1PACK",
     "handle": "cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
     "url": "/products/cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
-    "qty": 20,
+    "qty": 17,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/M6500-1PACK_Cudy-BE6500-Wi-Fi-7-Mesh-Route-1pack-White.jpg"
    },
    {
@@ -1126,7 +1126,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 14,
+    "qty": 11,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1168,7 +1168,7 @@
     "sku": "M6500 1PACK",
     "handle": "cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
     "url": "/products/cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
-    "qty": 20,
+    "qty": 17,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/M6500-1PACK_Cudy-BE6500-Wi-Fi-7-Mesh-Route-1pack-White.jpg"
    },
    {
@@ -1379,8 +1379,8 @@
     "brand": "Port",
     "title": "Port Connect USB Type-C to 4-port USB-A 3.0/2.0 Hub",
     "spec": "4 ports",
-    "price": "R136",
-    "price_n": 136,
+    "price": "R137",
+    "price_n": 137,
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
@@ -1388,16 +1388,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX CONNECT Pro 6-in-1 Type-C Hub",
+    "brand": "Port",
+    "title": "Port Connect 5-in-1 USB Type-C 4K Docking Station",
     "spec": "Docking Station",
-    "price": "R491",
-    "price_n": 491,
-    "sku": "WX-HB111",
-    "handle": "winx-connect-pro-6-in-1-type-c-hub",
-    "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 278,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
+    "price": "R307",
+    "price_n": 307,
+    "sku": "900162",
+    "handle": "port-connect-5-in-1-usb-type-c-4k-docking-station",
+    "url": "/products/port-connect-5-in-1-usb-type-c-4k-docking-station",
+    "qty": 53,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
    },
    {
     "brand": "Targus",
@@ -1412,16 +1412,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro SD25 USB-C Smart Docking Station",
+    "brand": "Lenovo",
+    "title": "Lenovo ThinkPad Hybrid USB-C with USB-A Dock- RSA",
     "spec": "Docking Station",
-    "price": "R4 898",
-    "price_n": 4898,
-    "sku": "210-BRFM",
-    "handle": "dell-pro-sd25-usb-c-smart-docking-station",
-    "url": "/products/dell-pro-sd25-usb-c-smart-docking-station",
-    "qty": 55,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BRFM_8aa0.jpg"
+    "price": "R4 596",
+    "price_n": 4596,
+    "sku": "40AF0135SA",
+    "handle": "lenovo-thinkpad-hybrid-usb-c-with-usb-a-dock-rsa",
+    "url": "/products/lenovo-thinkpad-hybrid-usb-c-with-usb-a-dock-rsa",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/40AF0135SA_default.jpg"
    }
   ],
   "mac": [
@@ -1438,16 +1438,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
+    "brand": "Dell",
+    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
     "spec": "Docking Station",
-    "price": "R2 267",
-    "price_n": 2267,
-    "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "qty": 31,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
+    "price": "R1 489",
+    "price_n": 1489,
+    "sku": "470-BGCG",
+    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "qty": 35,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
     "brand": "HP",
@@ -1462,16 +1462,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/X/9X472UT_1_bf9e.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro SD25 USB-C Smart Docking Station",
+    "brand": "Lenovo",
+    "title": "Lenovo ThinkPad Hybrid USB-C with USB-A Dock- RSA",
     "spec": "Docking Station",
-    "price": "R4 898",
-    "price_n": 4898,
-    "sku": "210-BRFM",
-    "handle": "dell-pro-sd25-usb-c-smart-docking-station",
-    "url": "/products/dell-pro-sd25-usb-c-smart-docking-station",
-    "qty": 55,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BRFM_8aa0.jpg"
+    "price": "R4 596",
+    "price_n": 4596,
+    "sku": "40AF0135SA",
+    "handle": "lenovo-thinkpad-hybrid-usb-c-with-usb-a-dock-rsa",
+    "url": "/products/lenovo-thinkpad-hybrid-usb-c-with-usb-a-dock-rsa",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/40AF0135SA_default.jpg"
    }
   ],
   "legacy": [
@@ -1479,20 +1479,20 @@
     "brand": "Ugreen",
     "title": "UGREEN 4-Port USB 3.0 Hub · 5Gbps Data Transfer - 0.5m",
     "spec": "4 ports",
-    "price": "R166",
-    "price_n": 166,
+    "price": "R169",
+    "price_n": 169,
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 29,
+    "qty": 27,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
     "brand": "Ugreen",
     "title": "UGREEN 4-Port USB 3.0 Hub with Micro USB · 5Gbps Data Transfer - 1m",
     "spec": "4 ports",
-    "price": "R174",
-    "price_n": 174,
+    "price": "R176",
+    "price_n": 176,
     "sku": "CR113-20291",
     "handle": "ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
@@ -1503,12 +1503,12 @@
     "brand": "Ugreen",
     "title": "UGREEN 4-in-1 Type-C Hub · USB 3.0",
     "spec": "Docking Station",
-    "price": "R198",
-    "price_n": 198,
+    "price": "R195",
+    "price_n": 195,
     "sku": "CM219-70336",
     "handle": "ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
     "url": "/products/ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
-    "qty": 148,
+    "qty": 141,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/cm219-70336-wr-01a.jpg"
    },
    {
@@ -1814,7 +1814,7 @@
     "handle": "geil-orion-rgb-16gb-6000mhz-ddr5-desktop-gaming-memory-grey",
     "url": "https://ubratech.co.za/products/geil-orion-rgb-16gb-6000mhz-ddr5-desktop-gaming-memory-grey",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/GAVSG516GB6000C36CSC_Geil-Orion-V-RGB-16GB-6000MHz-DDR5-Desktop-Gaming-Memory-Grey_wr_01.jpg",
-    "qty": 3,
+    "qty": 4,
     "sku": "GAVSG516GB6000C36CSC"
    },
    {
@@ -1826,7 +1826,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 98,
+    "qty": 97,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1838,7 +1838,7 @@
     "sku": "PVSR416G360C0",
     "handle": "patriot-vipersteel-16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
     "url": "/products/patriot-vipersteel-16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 102,
+    "qty": 112,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/PVSR416G360C0_wr_-3.jpg"
    },
    {
@@ -1889,7 +1889,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 22,
+    "qty": 19,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -1963,7 +1963,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 113,
+    "qty": 87,
     "sku": "BHR9664EU"
    },
    {
@@ -2011,7 +2011,7 @@
     "sku": "BHR0883EU",
     "handle": "xiaomi-smart-double-stack-air-fryer-12l",
     "url": "/products/xiaomi-smart-double-stack-air-fryer-12l",
-    "qty": 60,
+    "qty": 29,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR0883EU_Xiaomi-Smart-Double-Stack-Air-Fryer-12L_wr_01a.jpg"
    }
   ],
@@ -2024,7 +2024,7 @@
     "handle": "xiaomi-soundbar-2-0ch",
     "url": "https://ubratech.co.za/products/xiaomi-soundbar-2-0ch",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/QBH4286EU_Xiaomi-Soundbar-2.0ch_wr_01.jpg",
-    "qty": 112,
+    "qty": 111,
     "sku": "QBH4286EU"
    },
    {
@@ -2035,7 +2035,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 166,
+    "qty": 163,
     "sku": "QBH4261GL"
    },
    {
@@ -2053,8 +2053,8 @@
     "brand": "Xiaomi",
     "title": "Xiaomi In-Ear Headphones Type C - Black",
     "spec": "Tv And Audio",
-    "price": "R110",
-    "price_n": 110,
+    "price": "R113",
+    "price_n": 113,
     "sku": "BHR8930GL",
     "handle": "xiaomi-in-ear-headphones-type-c-black",
     "url": "/products/xiaomi-in-ear-headphones-type-c-black",
@@ -2082,7 +2082,7 @@
     "sku": "BHR08W2GL",
     "handle": "xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
     "url": "/products/xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
-    "qty": 8,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/BHR08W2GL_Redmi-Headphones-Neo-ANC-Wireless-Over-Ears-White_wr_01a.jpg"
    },
    {
@@ -2142,7 +2142,7 @@
     "sku": "NW102-50180",
     "handle": "ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
     "url": "/products/ugreen-nw102-cat6-u-utp-flat-ethernet-cable-15m-black",
-    "qty": 78,
+    "qty": 57,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/NW102-50172-wr-01.jpg"
    },
    {
@@ -2214,7 +2214,7 @@
     "sku": "BHR8849GL",
     "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
     "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "qty": 78,
+    "qty": 77,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T14:01:23Z",
+ "generated": "2026-12-04T15:02:00Z",
  "v": 3
 }
