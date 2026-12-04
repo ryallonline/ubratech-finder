@@ -121,7 +121,7 @@
     "sku": "PV15250_RPLU_002_M_HOM",
     "handle": "dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
     "url": "/products/dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
-    "qty": 29,
+    "qty": 27,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
@@ -221,7 +221,7 @@
     "price": "R20 274",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 17,
+    "qty": 15,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA_default.png",
     "sku": "13DM0038SA"
    },
@@ -282,7 +282,7 @@
     "price": "R20 274",
     "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
     "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 17,
+    "qty": 15,
     "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA_default.png",
     "sku": "13DM0038SA"
    },
@@ -2146,16 +2146,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/nw153-wr-02.jpg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN 130W USB-C 3-port Car Charger",
-    "spec": "3 ports",
-    "price": "R419",
-    "price_n": 419,
-    "sku": "EC705-55511",
-    "handle": "ugreen-130w-usb-c-3-port-car-charger",
-    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
-    "qty": 29,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
+    "brand": "Gizzu",
+    "title": "Gizzu USB3.0 Active Extension Cable 10m",
+    "spec": "Cables And Adapters",
+    "price": "R422",
+    "price_n": 422,
+    "sku": "GCPU3UE10A",
+    "handle": "gizzu-usb3-0-active-extension-cable-10m",
+    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
+    "qty": 52,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
    },
    {
     "brand": "HP",
@@ -2290,7 +2290,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 41,
+    "qty": 25,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -2321,15 +2321,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
+    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
     "spec": "4MP",
-    "price": "R3 533",
-    "price_n": 3533,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 10,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
+    "price": "R3 385",
+    "price_n": 3385,
+    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
+    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
+    "qty": 18,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2416,7 +2416,7 @@
     "sku": "DS-2CE16D0T-LFS2.8MM",
     "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
     "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
    },
    {
@@ -2466,7 +2466,7 @@
     "sku": "DS-2CE16D0T-LFS2.8MM",
     "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
     "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
    },
    {
@@ -2516,7 +2516,7 @@
     "sku": "DS-2CE16D0T-LFS2.8MM",
     "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
     "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
    },
    {
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T11:21:11Z",
+ "generated": "2026-12-04T12:01:39Z",
  "v": 3
 }
