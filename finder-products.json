@@ -1979,16 +1979,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/06/YTC4040GL_wr_01.jpg"
    },
    {
-    "brand": "Hikvision",
-    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
-    "spec": "4MP",
-    "price": "R1 174",
-    "price_n": 1174,
-    "sku": "DS-2CV2041G2-IDW-2.8",
-    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
-    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
-    "qty": 4,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart Camera C400",
+    "spec": "Smart Home",
+    "price": "R1 206",
+    "price_n": 1206,
+    "sku": "BHR6619GL",
+    "handle": "xiaomi-smart-camera-c400",
+    "url": "/products/xiaomi-smart-camera-c400",
+    "qty": 104,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T11:01:33Z",
+ "generated": "2026-12-04T11:21:11Z",
  "v": 3
 }
