@@ -21,7 +21,7 @@
     "sku": "ZL.OTH11.051",
     "handle": "acer-etbook-14-r3-8gb-256gb-14-slim-bezel-windows-11-home-64-single-language",
     "url": "/products/acer-etbook-14-r3-8gb-256gb-14-slim-bezel-windows-11-home-64-single-language",
-    "qty": 12,
+    "qty": 48,
     "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.051_default.png"
    },
    {
@@ -33,7 +33,7 @@
     "sku": "NX.DZAEA.002",
     "handle": "acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
     "url": "/products/acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 7,
+    "qty": 49,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
@@ -45,7 +45,7 @@
     "sku": "NX.DQNEA.001",
     "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
     "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 17,
+    "qty": 49,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
    },
    {
@@ -88,15 +88,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
-    "spec": "15.6\" screen · 8GB RAM",
-    "price": "R20 243",
-    "price_n": 20243,
-    "sku": "PV15250_RPLU_004_P8L",
-    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "qty": 246,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -538,7 +538,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 28,
+    "qty": 27,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -623,7 +623,7 @@
     "sku": "210-BQTL",
     "handle": "dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
     "url": "/products/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
-    "qty": 7,
+    "qty": 6,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQTL_default.jpg"
    },
    {
@@ -830,8 +830,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 662",
-    "price_n": 1662,
+    "price": "R1 656",
+    "price_n": 1656,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -857,7 +857,7 @@
     "brand": "APC",
     "title": "APC Back-UPS 1200VA / 650W",
     "spec": "Backs up a PC + screen",
-    "price": "R2 959",
+    "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "qty": 20,
@@ -904,8 +904,8 @@
     "brand": "UPS",
     "title": "Acconet 1200VA/600W Offline UPS",
     "spec": "5-10 Minutes Run Time @ 600W Load.",
-    "price": "R1 662",
-    "price_n": 1662,
+    "price": "R1 656",
+    "price_n": 1656,
     "uid": "UT-CBF6889D",
     "pn": "DG1000VA + Fuses + Labels + Branding",
     "handle": "ups-acconet-1200va-600w-offline-ups-ac-ups-1000",
@@ -992,8 +992,8 @@
     "brand": "APC",
     "title": "APC Smart Line Interactive 3000VA/ 3KVA 2100W UPS Rack Mount…",
     "spec": "3KVA UPS",
-    "price": "R29 616",
-    "price_n": 29616,
+    "price": "R28 950",
+    "price_n": 28950,
     "sku": "SMC3000RMI2U",
     "handle": "apc-smart-line-interactive-3000va-3kva-2100w-ups-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "/products/apc-smart-line-interactive-3000va-3kva-2100w-ups-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
@@ -1030,15 +1030,15 @@
    },
    {
     "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-fi system - 2 Pack",
-    "spec": "Router",
-    "price": "R1 064",
-    "price_n": 1064,
-    "sku": "M1200 2PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-2-pack",
-    "qty": 200,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
+    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
+    "spec": "Wi-Fi 6",
+    "price": "R1 111",
+    "price_n": 1111,
+    "sku": "M3000W 1PACK",
+    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
+    "qty": 187,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1259,7 +1259,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 74,
+    "qty": 73,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1309,7 +1309,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 74,
+    "qty": 73,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1778,32 +1778,32 @@
     "sku": "DTKNG2/64GB",
     "handle": "kingston-64gb-datatraveler-kyson-220mb-s-metal-usb-3-2-gen-1",
     "url": "/products/kingston-64gb-datatraveler-kyson-220mb-s-metal-usb-3-2-gen-1",
-    "qty": 15,
+    "qty": 40,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
+    "brand": "SanDisk",
+    "title": "SanDisk Portable SSD (V3) - 500GB",
     "spec": "Storage",
-    "price": "R2 308",
-    "price_n": 2308,
-    "sku": "HS-SSD-FUTURE-L-512G",
-    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "qty": 31,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
+    "price": "R2 301",
+    "price_n": 2301,
+    "sku": "SDSSDE31-500G-G25",
+    "handle": "sandisk-portable-ssd-v3-500gb",
+    "url": "/products/sandisk-portable-ssd-v3-500gb",
+    "qty": 22,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
    },
    {
-    "brand": "Proline",
-    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
+    "brand": "Kingston",
+    "title": "Kingston 1024G SSD KC600 SATA3 2.5in SSD",
     "spec": "Storage",
-    "price": "R5 344",
-    "price_n": 5344,
-    "sku": "SNV3SM3-1T0",
-    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
+    "price": "R6 324",
+    "price_n": 6324,
+    "sku": "SKC600/1024G",
+    "handle": "kingston-1024g-ssd-kc600-sata3-2-5",
+    "url": "/products/kingston-1024g-ssd-kc600-sata3-2-5",
+    "qty": 8,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SKC600/1024G_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2231,16 +2231,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon K617 FIZZ 60% Wired RGB Gaming Keyboard - Black",
-    "spec": "Keyboards",
-    "price": "R378",
-    "price_n": 378,
-    "sku": "RD-K617-RGB",
-    "handle": "redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "qty": 115,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
+    "spec": "Mice",
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 78,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
     "brand": "Redragon",
@@ -2434,15 +2434,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP ColorVu Fixed Turret Analogue Camera",
+    "title": "Hikvision 2MP Smart Hybrid Light Audio Fixed Mini Bullet Analogue Camera",
     "spec": "2MP",
-    "price": "R468",
-    "price_n": 468,
-    "sku": "DS-2CE70DF0T-LPFS-2.8MM",
-    "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
+    "price": "R411",
+    "price_n": 411,
+    "sku": "DS-2CE16D0T-LFS2.8MM",
+    "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
    },
    {
     "brand": "Hikvision",
@@ -2453,7 +2453,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 288,
+    "qty": 273,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2503,7 +2503,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 288,
+    "qty": 273,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2534,15 +2534,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP ColorVu Fixed Turret Analogue Camera",
+    "title": "Hikvision 2MP Smart Hybrid Light Audio Fixed Mini Bullet Analogue Camera",
     "spec": "2MP",
-    "price": "R468",
-    "price_n": 468,
-    "sku": "DS-2CE70DF0T-LPFS-2.8MM",
-    "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
+    "price": "R411",
+    "price_n": 411,
+    "sku": "DS-2CE16D0T-LFS2.8MM",
+    "handle": "hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "url": "/products/hikvision-2mp-smart-hybrid-light-audio-fixed-mini-bullet-analogue-camera",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LFS2.8MM_1_1ecc.png"
    },
    {
     "brand": "Hikvision",
@@ -2553,7 +2553,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 288,
+    "qty": 273,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2575,8 +2575,8 @@
    "brand": "MikroTik",
    "title": "MikroTik mAP 2nD - 2.4GHz mini Indoor AP/CPE",
    "spec": "650MHz CPU, 64MB RAM, 802.11b/g/n dual chain, 2 x 10/100 LAN, RouterOS",
-   "price": "R887",
-   "price_n": 887,
+   "price": "R884",
+   "price_n": 884,
    "uid": "UT-4E6A680B",
    "pn": "RBmAP2nD",
    "handle": "mikrotik-map-2nd-2-4ghz-mini-indoor-ap-cpe",
@@ -2589,8 +2589,8 @@
    "brand": "Grandstream",
    "title": "Grandstream Enterprise in-Wall WiFi 5 Wave 2 Indoor Access Point",
    "spec": "2.03Gbps, 5GHz 4x4 MU-MIMO,2GHz 2x2 MIMO,Embedded control",
-   "price": "R1 398",
-   "price_n": 1398,
+   "price": "R1 394",
+   "price_n": 1394,
    "uid": "UT-75A223AE",
    "pn": "GWN7624",
    "handle": "grandstream-enterprise-in-wall-wifi-5-wave-2-indoor-access-point-gwn7624",
@@ -2662,8 +2662,8 @@
     "brand": "MikroTik",
     "title": "MikroTik 8 Gigabit 1x2.5Gbps SFP Dual Core Router",
     "spec": "USB 3.0, 512MB RAM, Dual-Core ARM CPU, Console Port",
-    "price": "R2 342",
-    "price_n": 2342,
+    "price": "R2 340",
+    "price_n": 2340,
     "uid": "UT-AFDA8080",
     "pn": "L009UiGS-RM",
     "handle": "mikrotik-8-gigabit-1x2-5gbps-sfp-dual-core-router-mt-rbl009uigs-rm",
@@ -2676,8 +2676,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi Gateway Max · UXG-Max",
     "spec": "4 x 2.5 Gbe LAN, 1 x 2.5 Gbe WAN, USB Type-C PSU",
-    "price": "R4 650",
-    "price_n": 4650,
+    "price": "R4 645",
+    "price_n": 4645,
     "uid": "UT-58814356",
     "pn": "UXG-Max-EU",
     "handle": "ubiquiti-unifi-gateway-max-uxg-max",
@@ -2734,8 +2734,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi 24 Port Gigabit 16 PoE 95W Switch 2SFP",
     "spec": "16 x 802.3at PoE+ ports. 2 x SFP ports. 95W total PoE availability",
-    "price": "R9 152",
-    "price_n": 9152,
+    "price": "R9 147",
+    "price_n": 9147,
     "uid": "UT-9C89402D",
     "pn": "USW-24-POE",
     "handle": "ubiquiti-unifi-24-port-gigabit-16-poe-95w-switch-2sfp-usw-24-poe",
@@ -2778,8 +2778,8 @@
     "brand": "Ubiquiti",
     "title": "Ubiquiti UniFi Wi-Fi 7 Pro XGS Indoor Access Point",
     "spec": "POE++, No PoE Injector included, 8 Spatial Streams, 500+ connected dev",
-    "price": "R7 352",
-    "price_n": 7352,
+    "price": "R7 342",
+    "price_n": 7342,
     "uid": "UT-EA187C13",
     "pn": "U7-Pro-XGS",
     "handle": "ubiquiti-unifi-wi-fi-7-pro-xgs-indoor-access-point-u7-pro-xgs",
@@ -3020,8 +3020,8 @@
      "brand": "Ubiquiti",
      "title": "Ubiquiti UniFi 24 Port Gigabit Switch, 16 PoE",
      "spec": "16 x 802.3at PoE+ ports. 2 x SFP ports. 95W total PoE availability",
-     "price": "R9 152",
-     "price_n": 9152,
+     "price": "R9 147",
+     "price_n": 9147,
      "uid": "UT-9C89402D",
      "pn": "USW-24-POE",
      "handle": "ubiquiti-unifi-24-port-gigabit-16-poe-95w-switch-2sfp-usw-24-poe",
@@ -3083,10 +3083,10 @@
      "kit_qty": 1
     }
    ],
-   "total_n": 30606,
-   "total": "R30 606"
+   "total_n": 30601,
+   "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T07:01:35Z",
+ "generated": "2026-12-04T08:01:44Z",
  "v": 3
 }
