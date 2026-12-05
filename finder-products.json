@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 16 Plus 16\" Intel Ultra 7 266V 16GB 512GB SSD Win 11 Pro Notebook",
-    "spec": "16\" screen · 16GB RAM · 512GB SSD",
-    "price": "R41 990",
-    "price_n": 41990,
-    "sku": "BTO211_PB16250",
-    "handle": "dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "url": "/products/dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__59__b4e1.png"
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-05T05:01:09Z",
+ "generated": "2026-12-05T06:01:22Z",
  "v": 3
 }
