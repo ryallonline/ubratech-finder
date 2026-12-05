@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-05T15:01:01Z",
+ "generated": "2026-12-05T16:01:18Z",
  "v": 3
 }
