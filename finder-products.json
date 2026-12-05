@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "title": "Dell Pro 16 Plus 16\" Intel Ultra 7 266V 16GB 512GB SSD Win 11 Pro Notebook",
+    "spec": "16\" screen · 16GB RAM · 512GB SSD",
+    "price": "R41 990",
+    "price_n": 41990,
+    "sku": "BTO211_PB16250",
+    "handle": "dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
+    "url": "/products/dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__59__b4e1.png"
    },
    {
     "brand": "Lenovo",
@@ -337,16 +337,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
+    "brand": "Dell",
+    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "price": "R27 283",
+    "price_n": 27283,
+    "sku": "BTO107_QCT1250_EMEA",
+    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
    },
    {
     "brand": "Dell",
@@ -1595,7 +1595,7 @@
     "brand": "TP-Link",
     "title": "TP-Link 5-Port Gigabit Desktop Switch",
     "spec": "More wired ports",
-    "price": "R125",
+    "price": "R130",
     "handle": "tp-link-5-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-5-port-desktop-switch",
     "qty": 42,
@@ -1606,7 +1606,7 @@
     "brand": "TP-Link",
     "title": "TP-Link 8-Port Desktop Switch",
     "spec": "More wired ports",
-    "price": "R137",
+    "price": "R146",
     "handle": "tp-link-8-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-8-port-desktop-switch",
     "qty": 4,
@@ -1617,8 +1617,8 @@
     "brand": "TP-Link",
     "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
     "spec": "16 ports",
-    "price": "R364",
-    "price_n": 364,
+    "price": "R384",
+    "price_n": 384,
     "sku": "TL-SF1016D",
     "handle": "tp-link-16-port-unmanaged-rackmount-switch",
     "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
@@ -1694,8 +1694,8 @@
     "brand": "TP-Link",
     "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
     "spec": "16 ports",
-    "price": "R364",
-    "price_n": 364,
+    "price": "R384",
+    "price_n": 384,
     "sku": "TL-SF1016D",
     "handle": "tp-link-16-port-unmanaged-rackmount-switch",
     "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
@@ -2146,16 +2146,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/NW102-50172-wr-01.jpg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN 130W USB-C 3-port Car Charger",
-    "spec": "3 ports",
-    "price": "R418",
-    "price_n": 418,
-    "sku": "EC705-55511",
-    "handle": "ugreen-130w-usb-c-3-port-car-charger",
-    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
-    "qty": 28,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
+    "brand": "TP-Link",
+    "title": "TP-Link Archer T4U AC1300 High Gain Dual Band Wi-Fi USB Adapter Router",
+    "spec": "Cables And Adapters",
+    "price": "R423",
+    "price_n": 423,
+    "sku": "ARCHER-T4U-PLUS",
+    "handle": "tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
+    "url": "/products/tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
+    "qty": 14,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_T4U_PLUS_1_abee.png"
    },
    {
     "brand": "HP",
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-04T20:01:29Z",
+ "generated": "2026-12-05T03:57:30Z",
  "v": 3
 }
