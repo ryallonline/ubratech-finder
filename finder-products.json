@@ -1371,7 +1371,7 @@
     "price": "R230",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1434,7 +1434,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1520,7 +1520,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    }
   ]
@@ -2207,27 +2207,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8849GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "qty": 76,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Redragon",
+    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
     "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K668WBO-WL",
+    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
     "brand": "Keychron",
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-05T07:00:58Z",
+ "generated": "2026-12-05T08:01:24Z",
  "v": 3
 }
