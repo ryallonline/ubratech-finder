@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -337,28 +337,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
+    "brand": "Dell",
+    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "price": "R27 283",
+    "price_n": 27283,
+    "sku": "BTO107_QCT1250_EMEA",
+    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro 24 QC24251 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO103_QC24251_EMEA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R30 960",
+    "price_n": 30960,
+    "sku": "BTO103_QC24251_EMEA",
+    "handle": "dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "url": "/products/dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO103_QC24251_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -2070,7 +2070,7 @@
     "sku": "RD-H894",
     "handle": "redragon-h894-titan-wireless-gaming-headset-black",
     "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 146,
+    "qty": 136,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-06T08:01:19Z",
+ "generated": "2026-12-06T09:01:25Z",
  "v": 3
 }
