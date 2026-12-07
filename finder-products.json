@@ -311,16 +311,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R18 510",
-    "price_n": 18510,
-    "sku": "13HR001JSA",
-    "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
-    "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
+    "brand": "HP",
+    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i5 · 8GB · 512GB SSD (D6RR1EA)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 567",
+    "price_n": 19567,
+    "sku": "D6RR1EA",
+    "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
+    "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
+    "qty": 7,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D6RR1EA_default.jpg"
    }
   ],
   "high": [
@@ -796,7 +796,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 154,
+    "qty": 147,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -848,7 +848,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 154,
+    "qty": 147,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1142,17 +1142,17 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
-    "brand": "Mercusys",
-    "title": "Mercusys Halo Wi-Fi 5 Mesh System (3-Pack)",
-    "spec": "600 Mbps at 2.4 GHz + 1300 Mbps at 5 GHz, 3× Gigabit Ports per Unit (W",
-    "price": "R1 398",
-    "price_n": 1398,
-    "uid": "UT-E3854A03",
-    "pn": "Halo H50G(3-pack)",
-    "handle": "mercusys-halo-wi-fi-5-mesh-system-3-pack-mrc-halo-h50g-3p",
-    "url": "/pages/mercusys-halo-wi-fi-5-mesh-system-3-pack-mrc-halo-h50g-3p",
+    "brand": "TP-Link Deco",
+    "title": "TP-Link Deco E4 AC1200 router Whole-Home Mesh System (2 Pack)",
+    "spec": "Wi-Fi router, MU-MIMO, Qualcomm CPU, 2 x FE Ports, Beamforming, Alexa ",
+    "price": "R1 243",
+    "price_n": 1243,
+    "uid": "UT-A81CCEFB",
+    "pn": "Deco E4(2-pack)",
+    "handle": "tp-link-deco-e4-ac1200-router-whole-home-mesh-system-2-pack",
+    "url": "/pages/tp-link-deco-e4-ac1200-router-whole-home-mesh-system-2-pack",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/8/1/5/5/18155.jpg",
+    "image": "https://miro.co.za/img/p/3/0/2/2/3022.jpg",
     "enquiry": true
    },
    {
@@ -2230,16 +2230,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Keychron",
+    "title": "Keychron CHERRY MX2A Speed Silver RGB Switch Set",
     "spec": "Keyboards",
     "price": "R729",
     "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "sku": "G203",
+    "handle": "keychron-cherry-mx2a-speed-silver-rgb-switch-set",
+    "url": "/products/keychron-cherry-mx2a-speed-silver-rgb-switch-set",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/SILVER-7.jpg"
    },
    {
     "brand": "Keychron",
@@ -2402,7 +2402,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 313,
+    "qty": 312,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -3012,6 +3012,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T10:02:08Z",
+ "generated": "2026-12-07T11:01:48Z",
  "v": 3
 }
