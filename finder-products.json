@@ -88,15 +88,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
+    "spec": "15.6\" screen · 8GB RAM",
+    "price": "R20 243",
+    "price_n": 20243,
+    "sku": "PV15250_RPLU_004_P8L",
+    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
+    "qty": 291,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
    },
    {
     "brand": "HP",
@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "title": "Dell Pro 16 Plus 16\" Intel Ultra 7 266V 16GB 512GB SSD Win 11 Pro Notebook",
+    "spec": "16\" screen · 16GB RAM · 512GB SSD",
+    "price": "R41 990",
+    "price_n": 41990,
+    "sku": "BTO211_PB16250",
+    "handle": "dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
+    "url": "/products/dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__59__b4e1.png"
    },
    {
     "brand": "Lenovo",
@@ -337,28 +337,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
+    "brand": "Dell",
+    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "price": "R27 283",
+    "price_n": 27283,
+    "sku": "BTO107_QCT1250_EMEA",
+    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R31 635",
-    "price_n": 31635,
-    "sku": "BTO108_QCS1250_EMEA",
-    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
+    "title": "Dell Pro 24 QC24251 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO103_QC24251_EMEA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R30 960",
+    "price_n": 30960,
+    "sku": "BTO103_QC24251_EMEA",
+    "handle": "dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "url": "/products/dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO103_QC24251_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -473,7 +473,7 @@
     "sku": "G815LP-U91610G0WR",
     "handle": "asus-rog-strix-g18-18-core-u9-16gb-1tb-win-11-home-notebook-g815lp-u91610g0wr",
     "url": "/products/asus-rog-strix-g18-18-core-u9-16gb-1tb-win-11-home-notebook-g815lp-u91610g0wr",
-    "qty": 4,
+    "qty": 3,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__706d.png"
    },
    {
@@ -784,7 +784,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 158,
+    "qty": 157,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -836,7 +836,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 158,
+    "qty": 157,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -2254,7 +2254,7 @@
     "sku": "DS-2CD2021G0-LIU-2.8MM",
     "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
-    "qty": 169,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
@@ -2266,7 +2266,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 14,
+    "qty": 11,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -2304,7 +2304,7 @@
     "sku": "DS-2CD2021G0-LIU-2.8MM",
     "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
-    "qty": 169,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
@@ -2316,7 +2316,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 14,
+    "qty": 11,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -2354,7 +2354,7 @@
     "sku": "DS-2CD2021G0-LIU-2.8MM",
     "handle": "hikvision-2mp-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-2mp-fixed-mini-bullet-network-camera",
-    "qty": 169,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2021G0_LIU_2.8MM_9325.png"
    },
    {
@@ -2390,7 +2390,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 343,
+    "qty": 313,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -2575,31 +2575,31 @@
    "enquiry": true
   },
   {
-   "brand": "Grandstream",
-   "title": "Grandstream Enterprise WiFi 7 Indoor Access Point",
-   "spec": "3.6Gbps, Dual-band 2x2:2 MU-MIMO, 256 client devices, 2x 2.5GbE, BLE, ",
-   "price": "R2 009",
-   "price_n": 2009,
-   "uid": "UT-B21A4B32",
-   "pn": "GWN7670E",
-   "handle": "grandstream-enterprise-wifi-7-indoor-access-point-gwn7670e",
-   "url": "/pages/grandstream-enterprise-wifi-7-indoor-access-point-gwn7670e",
+   "brand": "TP-Link Omada",
+   "title": "TP-Link Omada BE3600 Ceiling Mount Wi-Fi 7 Access Point",
+   "spec": "1×2.5G RJ45 Port, 688Mbps at 2.4 GHz + 4324 Mbps at 5 GHz, 802.3at PoE",
+   "price": "R2 056",
+   "price_n": 2056,
+   "uid": "UT-854B5586",
+   "pn": "EAP723",
+   "handle": "tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
+   "url": "/pages/tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/9/4/6/1/19461.jpg",
+   "image": "https://miro.co.za/img/p/1/6/9/5/7/16957.jpg",
    "enquiry": true
   },
   {
-   "brand": "HPE Networking Instant On",
-   "title": "HPE Networking Instant On WiFi 5 Wave 2 Indoor Access Point",
-   "spec": "Dual band, 802.11ac Wave2, 2033Mbps, PoE excl, GbE uplink port, 4x4:4 ",
-   "price": "R2 971",
-   "price_n": 2971,
-   "uid": "UT-6C793D55",
-   "pn": "R2X06A",
-   "handle": "hpe-networking-instant-on-wifi-5-wave-2-indoor-access-point-ap15",
-   "url": "/pages/hpe-networking-instant-on-wifi-5-wave-2-indoor-access-point-ap15",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise Outdoor WiFi 7 Long Range Access Point",
+   "spec": "Outdoor Long-Range Dual-Band Wi-Fi 7 Access Point/Bridge, 2x2:2 2.4/5G",
+   "price": "R3 007",
+   "price_n": 3007,
+   "uid": "UT-897D4726",
+   "pn": "GS-GWN7670LR",
+   "handle": "grandstream-enterprise-outdoor-wifi-7-long-range-access-point-gwn7670lr",
+   "url": "/pages/grandstream-enterprise-outdoor-wifi-7-long-range-access-point-gwn7670lr",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/0/7/2/6/10726.jpg",
+   "image": "https://miro.co.za/img/p/1/8/7/0/7/18707.jpg",
    "enquiry": true
   },
   {
@@ -2723,30 +2723,30 @@
   "wifi": [
    {
     "brand": "TP-Link Omada",
-    "title": "TP-Link AC1750 Ceiling Mount Dual-Band Access Point",
-    "spec": "450Mbps at 2.4GHz+1300Mbps at 5GHz, 2 x Gb LAN, 802.3at PoE Supported,",
-    "price": "R1 439",
-    "price_n": 1439,
-    "uid": "UT-5BDF31FC",
-    "pn": "EAP245",
-    "handle": "tp-link-ac1750-ceiling-mount-dual-band-access-point-tp-eap245",
-    "url": "/pages/tp-link-ac1750-ceiling-mount-dual-band-access-point-tp-eap245",
+    "title": "TP-Link AX1800 Ceiling Mount Dual-Band Access Point",
+    "spec": "1 Gb RJ45 Port, Ultra-Slim Design, Omada Mesh,  574Mbps at  2.4 GHz + ",
+    "price": "R1 530",
+    "price_n": 1530,
+    "uid": "UT-9E5BA4FE",
+    "pn": "EAP613",
+    "handle": "tp-link-ax1800-ceiling-mount-dual-band-access-point-tp-eap613",
+    "url": "/pages/tp-link-ax1800-ceiling-mount-dual-band-access-point-tp-eap613",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/5/8/2/1582.jpg",
+    "image": "https://miro.co.za/img/p/1/6/3/3/8/16338.jpg",
     "enquiry": true
    },
    {
-    "brand": "Grandstream",
-    "title": "Grandstream Enterprise WiFi 6 Indoor Access Point",
-    "spec": "5.40Gbps,2×2 2.4G,4×4 5G,1x GbE,1x 2,5G,PoE, 175m coverage,256 clients",
-    "price": "R2 358",
-    "price_n": 2358,
-    "uid": "UT-ACBB16B3",
-    "pn": "GWN7662",
-    "handle": "grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
-    "url": "/pages/grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
+    "brand": "TP-Link Omada",
+    "title": "TP-Link AX6000 Indoor WiFi 6 Ceiling Mount Access Point",
+    "spec": "1×2.5 Gigabit RJ45 Port, SPEED: 1148Mbps at  2.4 GHz + 4804 Mbps at 5 ",
+    "price": "R2 879",
+    "price_n": 2879,
+    "uid": "UT-347B6492",
+    "pn": "EAP683 UR",
+    "handle": "tp-link-ax6000-indoor-wifi-6-ceiling-mount-access-point-tp-eap683ur",
+    "url": "/pages/tp-link-ax6000-indoor-wifi-6-ceiling-mount-access-point-tp-eap683ur",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/3/3/4/9/13349.jpg",
+    "image": "https://miro.co.za/img/p/1/6/9/8/5/16985.jpg",
     "enquiry": true
    },
    {
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T06:03:07Z",
+ "generated": "2026-12-07T07:02:11Z",
  "v": 3
 }
