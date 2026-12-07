@@ -37,16 +37,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer LITE 14 R3 5400U 8 512 14\" FHD IPS SLIM BEZEL Windows 11 Home",
-    "spec": "14\" screen",
+    "brand": "Asus",
+    "title": "Asus VivoBook Go 15 E1504FA 15,6\" Ryzen-3 8GB 256GB Win 11 Home Notebook",
+    "spec": "Ryzen 3 · 6\" screen · 8GB RAM",
     "price": "R10 073",
     "price_n": 10073,
-    "sku": "NX.DQNEA.001",
-    "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 49,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
+    "sku": "E1504FA-382B1W",
+    "handle": "asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
+    "url": "/products/asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
+    "qty": 67,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_Go_15_E1504F_E1504G_Product_photo_1K_Mixed_Black_05_Non_Fingerprint_No_3ed0.jpg"
    },
    {
     "brand": "Lenovo",
@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 747",
-    "price_n": 16747,
-    "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
     "brand": "Dell",
@@ -126,15 +126,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R29 294",
-    "price_n": 29294,
-    "sku": "E40X9ET",
-    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
     "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "Dell",
@@ -295,7 +295,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 29,
+    "qty": 32,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -538,7 +538,7 @@
     "sku": "B1GM6AS",
     "handle": "hp-series-3-pro-27-fhd-monitor",
     "url": "/products/hp-series-3-pro-27-fhd-monitor",
-    "qty": 47,
+    "qty": 46,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__63__fa1c.png"
    },
    {
@@ -604,15 +604,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
+    "title": "Dell P2722HE 27\" FHD IPS Monitor",
     "spec": "27\" screen",
-    "price": "R10 423",
-    "price_n": 10423,
-    "sku": "210-BKTV",
-    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
-    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
-    "qty": 26,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
+    "price": "R17 762",
+    "price_n": 17762,
+    "sku": "210-BMDW",
+    "handle": "dell-p2722he-27-fhd-ips-monitor",
+    "url": "/products/dell-p2722he-27-fhd-ips-monitor",
+    "qty": 20,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BMDW_1_c0eb.png"
    },
    {
     "brand": "Asus",
@@ -663,28 +663,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/MAG-255F-E20_MSI-MAG-255F-E20-25-inch-FHD-200Hz-IPS-Gaming-Monitor-Black_wr_01a.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
+    "brand": "Samsung",
+    "title": "Samsung Odyssey G5 Gaming 27\" QHD Monitor (LS27FG530EUXEN)",
     "spec": "27\" screen",
-    "price": "R4 240",
-    "price_n": 4240,
-    "sku": "ELA6556EU",
-    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 63,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
+    "price": "R4 406",
+    "price_n": 4406,
+    "sku": "LS27FG530EUXEN",
+    "handle": "samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
+    "url": "/products/samsung-odyssey-g5-gaming-27-qhd-monitor-ls27fg530euxen",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27FG530EUXEN_default.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ProArt 27\" QHD 1440p IPS 144Hz Monitor with USB Type-C 96W PD",
-    "spec": "27\" screen",
-    "price": "R9 108",
-    "price_n": 9108,
-    "sku": "PA278CGRV",
-    "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
+    "brand": "Dell",
+    "title": "Dell UltraSharp U4924DW 49\" QHD IPS Curved USB-C Monitor",
+    "spec": "49\" screen",
+    "price": "R28 309",
+    "price_n": 28309,
+    "sku": "210-BGTX",
+    "handle": "dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
+    "url": "/products/dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BGTX_530a.png"
    }
   ],
   "multi": [
@@ -760,7 +760,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 225,
+    "qty": 218,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -784,7 +784,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 157,
+    "qty": 154,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -836,7 +836,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 157,
+    "qty": 154,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1024,7 +1024,7 @@
     "sku": "DVB4423GL",
     "handle": "xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
     "url": "/products/xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
-    "qty": 42,
+    "qty": 41,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
@@ -1192,7 +1192,7 @@
     "sku": "M6500 2PACK",
     "handle": "cudy-be6500-2-5g-mesh-wi-fi-7-system-2-pack",
     "url": "/products/cudy-be6500-2-5g-mesh-wi-fi-7-system-2-pack",
-    "qty": 17,
+    "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/M6500-2PACK_Cudy-BE6500-Wi-Fi-7-Mesh-Route-2pack-White_02.jpg"
    },
    {
@@ -1396,7 +1396,7 @@
     "sku": "900162",
     "handle": "port-connect-5-in-1-usb-type-c-4k-docking-station",
     "url": "/products/port-connect-5-in-1-usb-type-c-4k-docking-station",
-    "qty": 53,
+    "qty": 52,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
    },
    {
@@ -1446,7 +1446,7 @@
     "sku": "470-BGCG",
     "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
     "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 35,
+    "qty": 33,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
@@ -1484,7 +1484,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 22,
+    "qty": 13,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1687,7 +1687,7 @@
     "handle": "cudy-16-port-layer-2-managed-gigabit-poe-switch",
     "url": "https://ubratech.co.za/products/cudy-16-port-layer-2-managed-gigabit-poe-switch",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/GS2018PS2_wr_01.jpg",
-    "qty": 8,
+    "qty": 7,
     "sku": "GS2018PS2"
    },
    {
@@ -1781,16 +1781,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/CT480E100SSD8_wr_01.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot P220 2TB 2.5\" SSD",
-    "spec": "2.5\" screen",
-    "price": "R5 036",
-    "price_n": 5036,
-    "sku": "P220S2TB25",
-    "handle": "patriot-p220-2tb-2-5-ssd",
-    "url": "/products/patriot-p220-2tb-2-5-ssd",
-    "qty": 10,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/P220S2TB25_wr_01.jpg"
+    "brand": "Kingston",
+    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "spec": "Storage",
+    "price": "R5 159",
+    "price_n": 5159,
+    "sku": "SXS1000/1000G",
+    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1826,7 +1826,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 97,
+    "qty": 95,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1900,7 +1900,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 225,
+    "qty": 218,
     "sku": "GU30WPRO"
    },
    {
@@ -1963,7 +1963,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 87,
+    "qty": 76,
     "sku": "BHR9664EU"
    },
    {
@@ -2035,7 +2035,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 163,
+    "qty": 162,
     "sku": "QBH4261GL"
    },
    {
@@ -2070,7 +2070,7 @@
     "sku": "RD-H894",
     "handle": "redragon-h894-titan-wireless-gaming-headset-black",
     "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 136,
+    "qty": 134,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
@@ -2082,7 +2082,7 @@
     "sku": "BHR08W2GL",
     "handle": "xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
     "url": "/products/xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
-    "qty": 7,
+    "qty": 6,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/BHR08W2GL_Redmi-Headphones-Neo-ANC-Wireless-Over-Ears-White_wr_01a.jpg"
    },
    {
@@ -2107,7 +2107,7 @@
     "handle": "gizzu-2-port-65w-gan-wall-charger",
     "url": "https://ubratech.co.za/products/gizzu-2-port-65w-gan-wall-charger",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/GWCCU65W_Gizzu-2-Port-65W-GaN-Wall-Charger-White_wr_01b.jpg",
-    "qty": 279,
+    "qty": 274,
     "sku": "GWCCU65W"
    },
    {
@@ -2134,28 +2134,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu 4K Type-C to DisplayPort Cable 1.8m Poly",
+    "brand": "Ugreen",
+    "title": "UGREEN HD104-10109 HDMI 4K Cable Male to Male Black 5m - Black",
     "spec": "Cables And Adapters",
-    "price": "R128",
-    "price_n": 128,
-    "sku": "GCPCDP18",
-    "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "qty": 112,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
+    "price": "R130",
+    "price_n": 130,
+    "sku": "HD104-10109",
+    "handle": "ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "url": "/products/ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Slim Keyed Cable Security Lock",
+    "brand": "Targus",
+    "title": "Targus Wireless Presenter With Laser Pointer, lear & intuitive… (AMP13EU)",
     "spec": "Accessories",
-    "price": "R424",
-    "price_n": 424,
-    "sku": "901200",
-    "handle": "port-slim-keyed-cable-security-lock",
-    "url": "/products/port-slim-keyed-cable-security-lock",
-    "qty": 8,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/901200_67c8.jpg"
+    "price": "R427",
+    "price_n": 427,
+    "sku": "AMP13EU",
+    "handle": "targus-wireless-presenter-with-laser-pointer-lear-intuitive-amp13eu",
+    "url": "/products/targus-wireless-presenter-with-laser-pointer-lear-intuitive-amp13eu",
+    "qty": 67,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/AMP13EU_default.jpg"
    },
    {
     "brand": "HP",
@@ -2206,28 +2206,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
-    "spec": "Mice",
-    "price": "R374",
-    "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 108,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
+    "spec": "Keyboards",
+    "price": "R371",
+    "price_n": 371,
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 244,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
     "brand": "Redragon",
-    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
-    "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K668WBO-WL",
-    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
+    "title": "Redragon M991 RGB PRO ENLIGHTENMENT 26000 DPI Wireless Gaming Mouse - Black",
+    "spec": "Mice",
+    "price": "R709",
+    "price_n": 709,
+    "sku": "RD-M991RGB-PRO",
+    "handle": "redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
+    "url": "/products/redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
+    "qty": 31,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-M991RGB-PRO_Redragon-M991-RGB-PRO-ENLIGHTENMENT-26000-DPI-Wireless-Gaming-Mouse-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2328,7 +2328,7 @@
     "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
     "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
     "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "qty": 18,
+    "qty": 8,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
    },
    {
@@ -2371,15 +2371,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
+    "title": "Hikvision 4MP Acusense Bullet Camera",
     "spec": "4MP",
-    "price": "R3 385",
-    "price_n": 3385,
-    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
-    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
+    "price": "R3 533",
+    "price_n": 3533,
+    "sku": "DS-2CD2T46G2H-4I-2.8MM",
+    "handle": "hikvision-4mp-acusense-bullet-camera",
+    "url": "/products/hikvision-4mp-acusense-bullet-camera",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
    },
    {
     "brand": "Hikvision",
@@ -2904,68 +2904,6 @@
  },
  "kits": [
   {
-   "id": "cctv-vigi-4",
-   "slot": "cctv_ip_small",
-   "name": "TP-Link VIGI 4MP colour-at-night kit",
-   "blurb": "A colour picture at night, and a recorder with room to add two more of these cameras later.",
-   "badge": "Best value",
-   "mode": "quote",
-   "note": "The price is for the items. Delivery is quoted with your request, before you pay anything. Network cable and fitting are not included.",
-   "parts": [
-    {
-     "brand": "TP-Link VIGI",
-     "title": "TP-Link VIGI 4MP Outdoor Full-Colour PoE Bullet Camera",
-     "spec": "4MP, 2.8mm Fixed Lens, 1/3” Progressive Scan CMOS, H.265+/H.265/H.264+",
-     "price": "R953",
-     "price_n": 953,
-     "uid": "UT-C901214E",
-     "pn": "VIGI C340(2.8mm)",
-     "handle": "tp-link-vigi-4mp-outdoor-full-color-poe-bullet-camera-tp-vigi-c340-28",
-     "url": "/pages/tp-link-vigi-4mp-outdoor-full-color-poe-bullet-camera-tp-vigi-c340-28",
-     "qty": 9,
-     "image": "https://miro.co.za/img/p/1/7/9/2/5/17925.jpg",
-     "enquiry": true,
-     "role": "Cameras",
-     "note": "Colour picture at night",
-     "kit_qty": 4
-    },
-    {
-     "brand": "TP-Link VIGI",
-     "title": "TP-Link VIGI 8-Channel PoE+ NVR",
-     "spec": "H.265+/H.265/H.264+/H.264, 8 ch PoE⁺ (53 W), 80 Mbps in / 60 Mbps out,",
-     "price": "R1 986",
-     "price_n": 1986,
-     "uid": "UT-7B7788FF",
-     "pn": "VIGI NVR1008H-8P",
-     "handle": "tp-link-vigi-nvr1008h-8-channel-8mp-poe-nvr-nvr1008h-8p",
-     "url": "/pages/tp-link-vigi-nvr1008h-8-channel-8mp-poe-nvr-nvr1008h-8p",
-     "qty": 9,
-     "image": "https://miro.co.za/img/p/1/8/0/4/3/18043.jpg",
-     "enquiry": true,
-     "role": "Recorder",
-     "note": "Powers the cameras over the network cable, with room for two more",
-     "kit_qty": 1
-    },
-    {
-     "brand": "Seagate",
-     "title": "Seagate SkyHawk 2TB Surveillance Drive",
-     "spec": "3.5\" screen",
-     "price": "R2 974",
-     "price_n": 2974,
-     "sku": "ST2000VX017",
-     "handle": "seagate-skyhawk-surveillance-2tb-3-5-sata-internal-hdd",
-     "url": "/products/seagate-skyhawk-surveillance-2tb-3-5-sata-internal-hdd",
-     "qty": 4,
-     "image": "https://www.pinnacle.co.za/media/catalog/product/S/T/ST2000VX017_9199.jpg",
-     "role": "Storage",
-     "note": "Built to record all day",
-     "kit_qty": 1
-    }
-   ],
-   "total_n": 8772,
-   "total": "R8 772"
-  },
-  {
    "id": "office-unifi-24",
    "slot": "office_small",
    "name": "Small office network",
@@ -3062,6 +3000,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T08:02:35Z",
+ "generated": "2026-12-07T09:01:31Z",
  "v": 3
 }
