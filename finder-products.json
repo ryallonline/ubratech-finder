@@ -76,27 +76,27 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 747",
-    "price_n": 16747,
-    "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
-    "spec": "15.6\" screen · 8GB RAM",
-    "price": "R20 243",
-    "price_n": 20243,
-    "sku": "PV15250_RPLU_004_P8L",
-    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "qty": 246,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -784,7 +784,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 163,
+    "qty": 158,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -836,7 +836,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 163,
+    "qty": 158,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T05:01:46Z",
+ "generated": "2026-12-07T06:03:07Z",
  "v": 3
 }
