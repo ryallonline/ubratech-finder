@@ -675,16 +675,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/MAG-255F-E20_MSI-MAG-255F-E20-25-inch-FHD-200Hz-IPS-Gaming-Monitor-Black_wr_01a.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
-    "spec": "27\" screen",
-    "price": "R4 240",
-    "price_n": 4240,
-    "sku": "ELA6556EU",
-    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 61,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
+    "brand": "LG",
+    "title": "LG 34 Inch UltraWide WQHD 1800R Curved 120Hz Monitor",
+    "spec": "34\" screen",
+    "price": "R6 673",
+    "price_n": 6673,
+    "sku": "34U601B-B.AFBQ",
+    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "qty": 34,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
     "brand": "Dell",
@@ -1770,16 +1770,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL1TBPEC_Patriot-Transporter-Lite-1TB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "Proline",
-    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
-    "spec": "Storage",
-    "price": "R5 344",
-    "price_n": 5344,
-    "sku": "SNV3SM3-1T0",
-    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
+    "brand": "SanDisk",
+    "title": "SanDisk Optimus GX 7100 1TB NVMe SSD",
+    "spec": "1TB NVMe SSD",
+    "price": "R5 278",
+    "price_n": 5278,
+    "sku": "SDSP71100TAN-000E0",
+    "handle": "sandisk-optimus-gx-7100-1tb-nvme-ssd",
+    "url": "/products/sandisk-optimus-gx-7100-1tb-nvme-ssd",
+    "qty": 113,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSP71100TAN_000E0_d4e8.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1795,6 +1795,17 @@
    }
   ],
   "memory": [
+   {
+    "brand": "Hiksemi",
+    "title": "Hiksemi Hiker 16GB DDR5 4800MHz Desktop Memory",
+    "spec": "Desktop DDR5 upgrade",
+    "price": "R4 154",
+    "handle": "hiksemi-hiker-16gb-ddr5-4800mhz-desktop-memory",
+    "url": "https://ubratech.co.za/products/hiksemi-hiker-16gb-ddr5-4800mhz-desktop-memory",
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC516U48Z1-16G_Hiksemi-Hiker-16GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg",
+    "qty": 199,
+    "sku": "HSC516U48Z1-16G"
+   },
    {
     "brand": "GeIL",
     "title": "GeIL Orion RGB 16GB 6000MHz DDR5 Gaming Memory",
@@ -1831,16 +1842,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/PVSR416G360C0_wr_-3.jpg"
    },
    {
-    "brand": "GeIL",
-    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
+    "brand": "Kingston",
+    "title": "Kingston 16GB DDR4 3200MHz SODIMM",
     "spec": "Memory",
-    "price": "R4 784",
-    "price_n": 4784,
-    "sku": "GP432GB3200C22SC",
-    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 61,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
+    "price": "R4 717",
+    "price_n": 4717,
+    "sku": "KCP432SD8/16",
+    "handle": "kingston-16gb-ddr4-3200mhz-sodimm",
+    "url": "/products/kingston-16gb-ddr4-3200mhz-sodimm",
+    "qty": 80,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/KCP432SD8/16_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2989,6 +3000,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T16:02:07Z",
+ "generated": "2026-12-07T17:01:49Z",
  "v": 3
 }
