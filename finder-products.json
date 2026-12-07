@@ -87,16 +87,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 15.6\" Core-C3 8GB 512GB Win 11 Pro Notebook",
-    "spec": "15.6\" screen · 8GB RAM",
-    "price": "R20 243",
-    "price_n": 20243,
-    "sku": "PV15250_RPLU_004_P8L",
-    "handle": "dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-15-6-core-c3-8gb-512gb-win-11-pro-notebook",
-    "qty": 291,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__93__df5f.png"
+    "brand": "Acer",
+    "title": "Acer EXO16 51 77QK Laptop — Core Ultra 7 · 16GB · 512GB SSD (NX.EM3EA.003)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R20 462",
+    "price_n": 20462,
+    "sku": "NX.EM3EA.003",
+    "handle": "acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
+    "url": "/products/acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
+    "qty": 75,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.003_default.jpg"
    },
    {
     "brand": "HP",
@@ -126,27 +126,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R29 294",
+    "price_n": 29294,
+    "sku": "E40X9ET",
+    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 13,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -295,7 +295,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 32,
+    "qty": 31,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -403,16 +403,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
-    "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
-    "price": "R19 391",
-    "price_n": 19391,
-    "sku": "FA506NCG-78512B0W",
-    "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
-    "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
-    "qty": 27,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R16 753",
+    "price_n": 16753,
+    "sku": "PCB_SCOUT_05",
+    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "qty": 16,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
     "brand": "Acer",
@@ -501,6 +501,18 @@
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "qty": 15,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+   },
+   {
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R16 753",
+    "price_n": 16753,
+    "sku": "PCB_SCOUT_05",
+    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "qty": 16,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    }
   ]
  },
@@ -526,7 +538,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 27,
+    "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -646,7 +658,7 @@
     "price": "R2 391",
     "handle": "acer-27-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-27-ips-fhd-120hz-monitor-3yr",
-    "qty": 9,
+    "qty": 10,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HE1EE.G08_default.jpg",
     "sku": "UM.HE1EE.G08"
    },
@@ -1246,7 +1258,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 73,
+    "qty": 72,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1296,7 +1308,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 73,
+    "qty": 72,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1400,16 +1412,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
+    "brand": "Dell",
+    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
     "spec": "Docking Station",
-    "price": "R2 267",
-    "price_n": 2267,
-    "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "qty": 31,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
+    "price": "R1 489",
+    "price_n": 1489,
+    "sku": "470-BGCG",
+    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "qty": 33,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
     "brand": "Lenovo",
@@ -1450,16 +1462,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Thunderbolt 4 100W G6 Docking Station",
+    "brand": "Dell",
+    "title": "Dell Pro WD25 13OW USB-C Docking Station",
     "spec": "Docking Station",
-    "price": "R3 366",
-    "price_n": 3366,
-    "sku": "9X472UT",
-    "handle": "hp-thunderbolt-4-100w-g6-docking-station",
-    "url": "/products/hp-thunderbolt-4-100w-g6-docking-station",
-    "qty": 29,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/X/9X472UT_1_bf9e.jpg"
+    "price": "R3 344",
+    "price_n": 3344,
+    "sku": "210-BRFQ",
+    "handle": "dell-pro-wd25-13ow-usb-c-docking-station",
+    "url": "/products/dell-pro-wd25-13ow-usb-c-docking-station",
+    "qty": 181,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/r/Artboard_1_4_100_1c4d.jpg"
    },
    {
     "brand": "Lenovo",
@@ -1571,7 +1583,7 @@
     "sku": "981-001407",
     "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
     "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "qty": 24,
+    "qty": 23,
     "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
    {
@@ -1769,28 +1781,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Crucial",
-    "title": "Crucial E100 480GB PCIe Gen4 2280 NVMe M.2 SSD",
+    "brand": "Hiksemi",
+    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
     "spec": "Storage",
-    "price": "R2 199",
-    "price_n": 2199,
-    "sku": "CT480E100SSD8",
-    "handle": "crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
-    "url": "/products/crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
-    "qty": 102,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/CT480E100SSD8_wr_01.jpg"
+    "price": "R2 308",
+    "price_n": 2308,
+    "sku": "HS-SSD-FUTURE-L-512G",
+    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "qty": 30,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
    },
    {
     "brand": "Kingston",
-    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "title": "Kingston 1024G SSD KC600 SATA3 2.5in SSD",
     "spec": "Storage",
-    "price": "R5 159",
-    "price_n": 5159,
-    "sku": "SXS1000/1000G",
-    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
+    "price": "R6 324",
+    "price_n": 6324,
+    "sku": "SKC600/1024G",
+    "handle": "kingston-1024g-ssd-kc600-sata3-2-5",
+    "url": "/products/kingston-1024g-ssd-kc600-sata3-2-5",
+    "qty": 8,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SKC600/1024G_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1826,7 +1838,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 95,
+    "qty": 91,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -2134,16 +2146,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN HD104-10109 HDMI 4K Cable Male to Male Black 5m - Black",
-    "spec": "Cables And Adapters",
-    "price": "R130",
-    "price_n": 130,
-    "sku": "HD104-10109",
-    "handle": "ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
-    "url": "/products/ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
+    "brand": "ASRock",
+    "title": "ASRock DESKMINI Vesa Mount Kit",
+    "spec": "Accessories",
+    "price": "R131",
+    "price_n": 131,
+    "sku": "90-BXG2T0-A0XCR3W",
+    "handle": "asrock-deskmini-vesa-mount-kit",
+    "url": "/products/asrock-deskmini-vesa-mount-kit",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/90-BXG2T0-A0XCR3W_wr_01.jpg"
    },
    {
     "brand": "Targus",
@@ -2206,28 +2218,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
-    "spec": "Keyboards",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "WX-CO101",
-    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "qty": 244,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "spec": "Mice",
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon M991 RGB PRO ENLIGHTENMENT 26000 DPI Wireless Gaming Mouse - Black",
-    "spec": "Mice",
-    "price": "R709",
-    "price_n": 709,
-    "sku": "RD-M991RGB-PRO",
-    "handle": "redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
-    "url": "/products/redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
-    "qty": 31,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-M991RGB-PRO_Redragon-M991-RGB-PRO-ENLIGHTENMENT-26000-DPI-Wireless-Gaming-Mouse-Black_wr_01a.jpg"
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
+    "spec": "Keyboards",
+    "price": "R729",
+    "price_n": 729,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2266,7 +2278,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 11,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -2316,7 +2328,7 @@
     "sku": "DS-2CD2T47G3-LIY-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 11,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
@@ -2340,7 +2352,7 @@
     "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
     "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "qty": 59,
+    "qty": 58,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
    }
   ],
@@ -3000,6 +3012,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T09:01:31Z",
+ "generated": "2026-12-07T10:02:08Z",
  "v": 3
 }
