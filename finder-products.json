@@ -33,7 +33,7 @@
     "sku": "NX.DZAEA.002",
     "handle": "acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
     "url": "/products/acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 49,
+    "qty": 24,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
@@ -71,20 +71,20 @@
     "sku": "83GW0077ZA",
     "handle": "lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
     "url": "/products/lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
-    "qty": 14,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 16 Plus 16\" Intel Ultra 7 266V 16GB 512GB SSD Win 11 Pro Notebook",
-    "spec": "16\" screen · 16GB RAM · 512GB SSD",
-    "price": "R41 990",
-    "price_n": 41990,
-    "sku": "BTO211_PB16250",
-    "handle": "dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "url": "/products/dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__59__b4e1.png"
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -350,15 +350,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 24 QC24251 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO103_QC24251_EMEA)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R30 960",
-    "price_n": 30960,
-    "sku": "BTO103_QC24251_EMEA",
-    "handle": "dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
-    "url": "/products/dell-pro-24-qc24251-desktop-pc-core-ultra-5-16gb-512gb-ssd-bto103_qc24251_emea",
-    "qty": 5,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO103_QC24251_EMEA_default.jpg"
+    "title": "Dell Pro Slim QCS1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO108_QCS1250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R31 635",
+    "price_n": 31635,
+    "sku": "BTO108_QCS1250_EMEA",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "url": "/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-7-512gb-ssd-bto108_qcs1250_emea",
+    "qty": 14,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -604,15 +604,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell UltraSharp U2725QE 27\" 4K Thunderbolt Hub Monitor",
+    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
     "spec": "27\" screen",
-    "price": "R15 826",
-    "price_n": 15826,
-    "sku": "210-BQTL",
-    "handle": "dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
-    "url": "/products/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe-68-6cm-27-0-screen-resolution-3840-x-2160-screen-mode-4k-uhd-stand-adustments-tilt-pivot-height-swivel-standard-refresh-rate-120-hz",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQTL_default.jpg"
+    "price": "R10 423",
+    "price_n": 10423,
+    "sku": "210-BKTV",
+    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "qty": 26,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
    },
    {
     "brand": "Asus",
@@ -646,7 +646,7 @@
     "price": "R2 391",
     "handle": "acer-27-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-27-ips-fhd-120hz-monitor-3yr",
-    "qty": 4,
+    "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HE1EE.G08_default.jpg",
     "sku": "UM.HE1EE.G08"
    },
@@ -1458,7 +1458,7 @@
     "sku": "9X472UT",
     "handle": "hp-thunderbolt-4-100w-g6-docking-station",
     "url": "/products/hp-thunderbolt-4-100w-g6-docking-station",
-    "qty": 51,
+    "qty": 29,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/X/9X472UT_1_bf9e.jpg"
    },
    {
@@ -2146,16 +2146,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link Archer T4U AC1300 High Gain Dual Band Wi-Fi USB Adapter Router",
-    "spec": "Cables And Adapters",
-    "price": "R423",
-    "price_n": 423,
-    "sku": "ARCHER-T4U-PLUS",
-    "handle": "tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "url": "/products/tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "qty": 14,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_T4U_PLUS_1_abee.png"
+    "brand": "Port",
+    "title": "Port Slim Keyed Cable Security Lock",
+    "spec": "Accessories",
+    "price": "R424",
+    "price_n": 424,
+    "sku": "901200",
+    "handle": "port-slim-keyed-cable-security-lock",
+    "url": "/products/port-slim-keyed-cable-security-lock",
+    "qty": 8,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/901200_67c8.jpg"
    },
    {
     "brand": "HP",
@@ -2166,7 +2166,7 @@
     "sku": "872V1AA",
     "handle": "hyperx-quadcast-2-rgb-usb-streaming-microphone-black",
     "url": "/products/hyperx-quadcast-2-rgb-usb-streaming-microphone-black",
-    "qty": 4,
+    "qty": 5,
     "image": "https://www.pinnacle.co.za/media/catalog/product/8/7/872V1AA_1_8a63.png"
    }
   ],
@@ -3062,6 +3062,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T07:31:58Z",
+ "generated": "2026-12-07T08:02:35Z",
  "v": 3
 }
