@@ -87,16 +87,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "brand": "Acer",
+    "title": "Acer EXO16 51 77QK Laptop — Core Ultra 7 · 16GB · 512GB SSD (NX.EM3EA.003)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R20 462",
+    "price_n": 20462,
+    "sku": "NX.EM3EA.003",
+    "handle": "acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
+    "url": "/products/acer-exo16-51-77qk-laptop-core-ultra-7-16gb-512gb-ssd-nx-em3ea-003",
+    "qty": 73,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.003_default.jpg"
    },
    {
     "brand": "HP",
@@ -107,7 +107,7 @@
     "sku": "C38KZAT",
     "handle": "hp-probook-4-g1ir-16-core-7-150u-16gb-512gb-win-11-pro-notebook",
     "url": "/products/hp-probook-4-g1ir-16-core-7-150u-16gb-512gb-win-11-pro-notebook",
-    "qty": 61,
+    "qty": 80,
     "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KZAT_8ea2.jpg"
    }
   ],
@@ -171,7 +171,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
+    "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -413,7 +413,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
+    "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -786,7 +786,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 153,
+    "qty": 152,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -838,7 +838,7 @@
     "price": "R863",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 153,
+    "qty": 152,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1386,7 +1386,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 278,
+    "qty": 182,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -2417,7 +2417,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
+    "qty": 446,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2467,7 +2467,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
+    "qty": 446,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2517,7 +2517,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 448,
+    "qty": 446,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2555,7 +2555,7 @@
     "sku": "BHR08NBGL",
     "handle": "xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
     "url": "/products/xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
-    "qty": 144,
+    "qty": 99,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
    },
    {
@@ -2579,7 +2579,7 @@
     "sku": "BHR8683GL",
     "handle": "xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
     "url": "/products/xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
-    "qty": 125,
+    "qty": 122,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR8683GL_Xiaomi-Smart-Camera-C301_03-1.jpeg"
    },
    {
@@ -2691,7 +2691,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 194,
+    "qty": 189,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2703,7 +2703,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 606,
+    "qty": 604,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3163,6 +3163,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-08T12:02:02Z",
+ "generated": "2026-12-08T13:02:25Z",
  "v": 3
 }
