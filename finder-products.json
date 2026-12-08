@@ -126,27 +126,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R29 294",
-    "price_n": 29294,
-    "sku": "E40X9ET",
-    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
     "qty": 18,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 16 Plus 16\" Intel Ultra 7 266V 16GB 512GB SSD Win 11 Pro Notebook",
-    "spec": "16\" screen · 16GB RAM · 512GB SSD",
-    "price": "R41 990",
-    "price_n": 41990,
-    "sku": "BTO211_PB16250",
-    "handle": "dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "url": "/products/dell-pro-16-plus-16-intel-ultra-7-266v-16gb-512gb-ssd-win-11-pro-notebook",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__59__b4e1.png"
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -1760,16 +1760,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL1TBPEC_Patriot-Transporter-Lite-1TB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Optimus GX 7100 1TB NVMe SSD",
-    "spec": "1TB NVMe SSD",
-    "price": "R5 278",
-    "price_n": 5278,
-    "sku": "SDSP71100TAN-000E0",
-    "handle": "sandisk-optimus-gx-7100-1tb-nvme-ssd",
-    "url": "/products/sandisk-optimus-gx-7100-1tb-nvme-ssd",
-    "qty": 113,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSP71100TAN_000E0_d4e8.jpg"
+    "brand": "Proline",
+    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
+    "spec": "Storage",
+    "price": "R5 344",
+    "price_n": 5344,
+    "sku": "SNV3SM3-1T0",
+    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2533,6 +2533,168 @@
     "qty": 149,
     "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__38__d25a.png"
    }
+  ],
+  "wifi_in": [
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart C201 1080p Indoor Wi-Fi Security Camera – White",
+    "spec": "Smart Home",
+    "price": "R655",
+    "price_n": 655,
+    "sku": "BHR08NBGL",
+    "handle": "xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
+    "url": "/products/xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
+    "qty": 105,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision Network PT Security Camera, 4mm Lens, 2MP",
+    "spec": "2MP",
+    "price": "R783",
+    "price_n": 783,
+    "sku": "DS-2CV2Q21G1-IDW-4",
+    "handle": "hikvision-network-pt-security-camera-4mm-lens-2mp",
+    "url": "/products/hikvision-network-pt-security-camera-4mm-lens-2mp",
+    "qty": 149,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2Q21G1-IDW-wr-01.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart C301 2K Indoor Wi-Fi Security Camera-White",
+    "spec": "Smart Home",
+    "price": "R932",
+    "price_n": 932,
+    "sku": "BHR8683GL",
+    "handle": "xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
+    "url": "/products/xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
+    "qty": 125,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR8683GL_Xiaomi-Smart-Camera-C301_03-1.jpeg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart Camera C400",
+    "spec": "Smart Home",
+    "price": "R1 206",
+    "price_n": 1206,
+    "sku": "BHR6619GL",
+    "handle": "xiaomi-smart-camera-c400",
+    "url": "/products/xiaomi-smart-camera-c400",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart Camera C500",
+    "spec": "Smart Home",
+    "price": "R1 306",
+    "price_n": 1306,
+    "sku": "BHR089AEU",
+    "handle": "xiaomi-smart-camera-c500",
+    "url": "/products/xiaomi-smart-camera-c500",
+    "qty": 31,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR089AEU_Xiaomi-Smart-Camera-C500_wr_01a.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Smart Camera C500 Dual (4MP, 360° PTZ, AI Detection, Night Vision)",
+    "spec": "4MP",
+    "price": "R2 045",
+    "price_n": 2045,
+    "sku": "BHR8755EU",
+    "handle": "xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
+    "url": "/products/xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/Xiaomi-Smart-Camera-C500-Dual-Front.jpg"
+   }
+  ],
+  "wifi_out": [
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 2MP",
+    "spec": "2MP",
+    "price": "R1 098",
+    "price_n": 1098,
+    "sku": "DS-2CV2021G2-IDW-2.8",
+    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
+    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
+    "qty": 43,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
+    "spec": "4MP",
+    "price": "R1 174",
+    "price_n": 1174,
+    "sku": "DS-2CV2041G2-IDW-2.8",
+    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision Fixed Dome Outdoor Security Camera, 4mm Lens, 2MP",
+    "spec": "2MP",
+    "price": "R1 424",
+    "price_n": 1424,
+    "sku": "DS-2CV2121G2-IDW-4",
+    "handle": "hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
+    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
+    "qty": 15,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision Fixed Dome Outdoor Security Camera, 2.8mm Lens, 2MP",
+    "spec": "2MP",
+    "price": "R1 466",
+    "price_n": 1466,
+    "sku": "DS-2CV2121G2-IDW-2.8",
+    "handle": "hikvision-fixed-dome-outdoor-security-camera-2-8mm-lens-2mp",
+    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-2-8mm-lens-2mp",
+    "qty": 18,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Outdoor Camera CW300",
+    "spec": "Smart Home",
+    "price": "R1 486",
+    "price_n": 1486,
+    "sku": "BHR8097EU",
+    "handle": "xiaomi-outdoor-camera-cw300",
+    "url": "/products/xiaomi-outdoor-camera-cw300",
+    "qty": 154,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/BHR8097EU_wr_01.jpg"
+   }
+  ],
+  "wifi_card": [
+   {
+    "brand": "SanDisk",
+    "title": "Sandisk High Endurance 64GB Class 3 MicroSDXC Card with Adapter",
+    "spec": "Storage",
+    "price": "R457",
+    "price_n": 457,
+    "sku": "SDSQQNR-064G-GN6IA",
+    "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
+    "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
+    "qty": 195,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
+   },
+   {
+    "brand": "SanDisk",
+    "title": "Sandisk High Endurance 128GB Class 3 MicroSDXC Card with Adapter",
+    "spec": "Storage",
+    "price": "R632",
+    "price_n": 632,
+    "sku": "SDSQQNR-128G-GN6IA",
+    "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
+    "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
+    "qty": 694,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
+   }
   ]
  },
  "wifi_ap": [
@@ -2990,6 +3152,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-08T06:02:58Z",
+ "generated": "2026-12-08T07:02:50Z",
  "v": 3
 }
