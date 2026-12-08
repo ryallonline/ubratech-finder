@@ -76,15 +76,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "price": "R16 747",
+    "price_n": 16747,
+    "sku": "NX.EM3EA.004",
+    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
+    "qty": 16,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
    },
    {
     "brand": "Dell",
@@ -126,15 +126,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R29 294",
+    "price_n": 29294,
+    "sku": "E40X9ET",
+    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
    },
    {
     "brand": "Dell",
@@ -215,17 +215,6 @@
  "desktop": {
   "entry": [
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R20 274",
-    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA_default.png",
-    "sku": "13DM0038SA"
-   },
-   {
     "brand": "Giada",
     "title": "Giada F108D Intel N100 1xDDR4 3200 Mhz 2xHDMI",
     "spec": "Intel N100",
@@ -276,17 +265,6 @@
   ],
   "mid": [
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Neo 50s G6 Desktop — Core Ultra 5 · 16GB · 512GB SSD",
-    "spec": "Performance desktop",
-    "price": "R20 274",
-    "handle": "lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "url": "https://ubratech.co.za/products/lenovo-neo-50s-g6-desktop-pc-core-ultra-5-16gb-512gb-ssd-13dm0038sa",
-    "qty": 15,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/13DM0038SA_default.png",
-    "sku": "13DM0038SA"
-   },
-   {
     "brand": "PCBuilder",
     "title": "PCBuilder Intel i5-12400 HOME MASTER Windows 11 Desktop PC",
     "spec": "Desktops",
@@ -311,16 +289,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Pro Tower 290 G9 E PCI PC Desktop PC — Core i5 · 8GB · 512GB SSD (D6RR1EA)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 567",
-    "price_n": 19567,
-    "sku": "D6RR1EA",
-    "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
-    "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i5-8gb-512gb-ssd-d6rr1ea",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/D6RR1EA_default.jpg"
+    "brand": "Lenovo",
+    "title": "Lenovo Neo 50q G6 Tiny Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (13HR001JSA)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R18 510",
+    "price_n": 18510,
+    "sku": "13HR001JSA",
+    "handle": "lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
+    "url": "/products/lenovo-neo-50q-g6-tiny-desktop-pc-core-ultra-5-16gb-512gb-ssd-13hr001jsa",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/13HR001JSA_default.png"
+   },
+   {
+    "brand": "Dell",
+    "title": "Dell Pro Tower Essential QVT1260 Core-i3 8GB 512GB Windows 11 Pro Desktop",
+    "spec": "Core i3 · 8GB RAM",
+    "price": "R20 038",
+    "price_n": 20038,
+    "sku": "BTO001_QVT1260_EMEA",
+    "handle": "dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
+    "url": "/products/dell-pro-tower-essential-qvt1260-core-i3-8gb-512gb-windows-11-pro-desktop",
+    "qty": 88,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO001_QVT1260_EMEA_aad7.jpg"
    }
   ],
   "high": [
@@ -337,16 +327,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
+    "brand": "HP",
+    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 283",
-    "price_n": 27283,
-    "sku": "BTO107_QCT1250_EMEA",
-    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
+    "price": "R27 047",
+    "price_n": 27047,
+    "sku": "9H7N7ET",
+    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "qty": 14,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
     "brand": "Dell",
@@ -530,16 +520,16 @@
     "sku": "210-BQMZ"
    },
    {
-    "brand": "Acer",
-    "title": "Acer V206H 19.5\" HD Monitor (UM.IV6EE.024)",
-    "spec": "19.5\" screen",
-    "price": "R1 258",
-    "price_n": 1258,
-    "sku": "UM.IV6EE.024",
-    "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 27,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
+    "brand": "Hikvision",
+    "title": "Hikvision 18.5\" Borderless FHD Monitor",
+    "spec": "18.5\" screen",
+    "price": "R1 486",
+    "price_n": 1486,
+    "sku": "DS-D5019S0-1P0",
+    "handle": "hikvision-18-5-borderless-fhd-monitor",
+    "url": "/products/hikvision-18-5-borderless-fhd-monitor",
+    "qty": 84,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
     "brand": "HP",
@@ -555,15 +545,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP Series 3 Pro 22\" FHD Monitor",
-    "spec": "22\" screen",
-    "price": "R3 034",
-    "price_n": 3034,
-    "sku": "9U5A2AA",
-    "handle": "hp-series-3-pro-22-fhd-monitor",
-    "url": "/products/hp-series-3-pro-22-fhd-monitor",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 147",
+    "price_n": 3147,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1371,7 +1361,7 @@
     "price": "R230",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1434,7 +1424,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1508,7 +1498,7 @@
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 10,
+    "qty": 74,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -2146,16 +2136,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
    },
    {
-    "brand": "Hdcvt",
-    "title": "HDCVT SWITCH HDMI 2.0 5-1",
-    "spec": "Cables And Adapters",
-    "price": "R437",
-    "price_n": 437,
-    "sku": "HDS-B51",
-    "handle": "hdcvt-switch-hdmi-2-0-5-1",
-    "url": "/products/hdcvt-switch-hdmi-2-0-5-1",
-    "qty": 153,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2020/11/AC0224000734_wr_01a.jpg"
+    "brand": "Targus",
+    "title": "Targus - USB-C 4 Port Hub AL Case, Turn one USB-C Port into 4 USB-A…",
+    "spec": "4 ports",
+    "price": "R433",
+    "price_n": 433,
+    "sku": "ACH226EU",
+    "handle": "targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
+    "url": "/products/targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
+    "qty": 19,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/ACH226EU_default.jpg"
    },
    {
     "brand": "HP",
@@ -2206,16 +2196,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
-    "spec": "Keyboards",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "WX-CO101",
-    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "qty": 245,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "spec": "Mice",
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
     "brand": "Winx",
@@ -2254,7 +2244,7 @@
     "sku": "DS-2CD2121G0-LIU-2.8MM",
     "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 241,
+    "qty": 265,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
    },
    {
@@ -2304,7 +2294,7 @@
     "sku": "DS-2CD2121G0-LIU-2.8MM",
     "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 241,
+    "qty": 265,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
    },
    {
@@ -2354,7 +2344,7 @@
     "sku": "DS-2CD2121G0-LIU-2.8MM",
     "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 241,
+    "qty": 265,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
    },
    {
@@ -3000,6 +2990,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-07T20:01:35Z",
+ "generated": "2026-12-08T04:01:37Z",
  "v": 3
 }
