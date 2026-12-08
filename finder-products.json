@@ -14,15 +14,15 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer ETBook 14 R3 8GB 256GB 14\" Slim Bezel Windows 11 Home 64 Single Language",
-    "spec": "14\" screen · 8GB RAM",
-    "price": "R7 932",
-    "price_n": 7932,
-    "sku": "ZL.OTH11.051",
-    "handle": "acer-etbook-14-r3-8gb-256gb-14-slim-bezel-windows-11-home-64-single-language",
-    "url": "/products/acer-etbook-14-r3-8gb-256gb-14-slim-bezel-windows-11-home-64-single-language",
-    "qty": 39,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.051_default.png"
+    "title": "Acer ETBook 14 Celeron 8GB 256GB 14in FHD 16:9 Windows 11 Home 64Bit Single Language",
+    "spec": "Celeron · 8GB RAM",
+    "price": "R6 925",
+    "price_n": 6925,
+    "sku": "ZL.OTH11.055",
+    "handle": "acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
+    "url": "/products/acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
+    "qty": 19,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.055_default.png"
    },
    {
     "brand": "Acer",
@@ -37,16 +37,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus VivoBook Go 15 E1504FA 15,6\" Ryzen-3 8GB 256GB Win 11 Home Notebook",
-    "spec": "Ryzen 3 · 6\" screen · 8GB RAM",
+    "brand": "Acer",
+    "title": "Acer LITE 14 R3 5400U 8 512 14\" FHD IPS SLIM BEZEL Windows 11 Home",
+    "spec": "14\" screen",
     "price": "R10 073",
     "price_n": 10073,
-    "sku": "E1504FA-382B1W",
-    "handle": "asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
-    "url": "/products/asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
-    "qty": 67,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_Go_15_E1504F_E1504G_Product_photo_1K_Mixed_Black_05_Non_Fingerprint_No_3ed0.jpg"
+    "sku": "NX.DQNEA.001",
+    "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
+    "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
+    "qty": 50,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 12,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "HP",
@@ -1748,16 +1748,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
+    "brand": "SanDisk",
+    "title": "SanDisk Portable SSD (V3) - 500GB",
     "spec": "Storage",
-    "price": "R2 308",
-    "price_n": 2308,
-    "sku": "HS-SSD-FUTURE-L-512G",
-    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "qty": 29,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
+    "price": "R2 457",
+    "price_n": 2457,
+    "sku": "SDSSDE31-500G-G25",
+    "handle": "sandisk-portable-ssd-v3-500gb",
+    "url": "/products/sandisk-portable-ssd-v3-500gb",
+    "qty": 20,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
    },
    {
     "brand": "Proline",
@@ -1832,16 +1832,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "GeIL",
-    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
+    "brand": "Patriot",
+    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
     "spec": "Memory",
-    "price": "R4 784",
-    "price_n": 4784,
-    "sku": "GP432GB3200C22SC",
-    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 61,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
+    "price": "R5 036",
+    "price_n": 5036,
+    "sku": "PVSR432G360C8K",
+    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "qty": 161,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2345,7 +2345,7 @@
     "sku": "DS-2CD2T47G2H-LI-2.8MM",
     "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
-    "qty": 178,
+    "qty": 5,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T47G2H_LI_image_4_17d1.png"
    },
    {
@@ -3141,6 +3141,6 @@
    "total": "R30 601"
   }
  ],
- "generated": "2026-12-08T16:01:42Z",
+ "generated": "2026-12-08T17:01:31Z",
  "v": 3
 }
