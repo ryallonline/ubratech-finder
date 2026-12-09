@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (BTO212_PB14250_EMEA-5G)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R39 945",
-    "price_n": 39945,
-    "sku": "BTO212_PB14250_EMEA-5G",
-    "handle": "dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
-    "url": "/products/dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
-    "qty": 40,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB14250_EMEA-5G_default.jpg"
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -359,7 +359,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ],
@@ -373,7 +373,7 @@
     "sku": "PW516261-U7-321TB-5G",
     "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
     "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
    }
   ]
@@ -431,28 +431,28 @@
   ],
   "ultra": [
    {
-    "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Core 7 · 8GB · 512GB SSD · RTX 5050",
-    "spec": "Core 7 · 512GB SSD",
-    "price": "R29 568",
-    "price_n": 29568,
-    "sku": "NH.QZ9EA.00P",
-    "handle": "acer-nitro-v-15-gaming-laptop-core-7-8gb-512gb-ssd-rtx-5050",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-core-7-8gb-512gb-ssd-rtx-5050",
-    "qty": 130,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZ9EA_00P_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
+    "brand": "Asus",
+    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
+    "spec": "Ryzen 7 · 512GB SSD",
+    "price": "R29 563",
+    "price_n": 29563,
+    "sku": "FA608UMI-716512G0W",
+    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "qty": 35,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 15 Aurora 15.3\" Core-7 16GB 512GB Win 11 Home Notebook",
-    "spec": "Core 7 · 15.3\" screen · 16GB RAM",
-    "price": "R37 955",
-    "price_n": 37955,
-    "sku": "DA15260_MASTER_CTO",
-    "handle": "dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
-    "url": "/products/dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
-    "qty": 8,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__16__1e12.png"
+    "brand": "Asus",
+    "title": "Asus TUF Gaming F16 FX608JMI Laptop — Core i7 · 8GB · 1TB SSD · RTX 5060",
+    "spec": "Core i7 · 1TB SSD",
+    "price": "R36 517",
+    "price_n": 36517,
+    "sku": "FX608JMI-I71610G0W",
+    "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
+    "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
+    "qty": 13,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
    },
    {
     "brand": "Asus",
@@ -544,16 +544,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
-    "spec": "27\" screen",
-    "price": "R3 273",
-    "price_n": 3273,
-    "sku": "UM.HV0EE.W01",
-    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "qty": 20,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -576,7 +576,7 @@
     "price": "R6 260",
     "handle": "dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
     "url": "https://ubratech.co.za/products/dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
-    "qty": 48,
+    "qty": 47,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKJF_default.png",
     "sku": "210-BKJF"
    },
@@ -1225,7 +1225,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 55,
+    "qty": 52,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1275,7 +1275,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 55,
+    "qty": 52,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1499,7 +1499,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 81,
+    "qty": 78,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1728,7 +1728,7 @@
     "brand": "Seagate",
     "title": "Seagate IronWolf NAS 8TB 3.5\" SATA HDD",
     "spec": "NAS-grade · always-on",
-    "price": "R7 097",
+    "price": "R7 125",
     "handle": "seagate-ironwolf-nas-8tb-3-5-sata-internal-hdd",
     "url": "https://ubratech.co.za/products/seagate-ironwolf-nas-8tb-3-5-sata-internal-hdd",
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/ST8000VN004_Seagate-IronWolf-NAS-8TB-SATA-Hard-Drive_wr_01a.jpg",
@@ -1744,7 +1744,7 @@
     "sku": "DTKNG2/64GB",
     "handle": "kingston-64gb-datatraveler-kyson-220mb-s-metal-usb-3-2-gen-1",
     "url": "/products/kingston-64gb-datatraveler-kyson-220mb-s-metal-usb-3-2-gen-1",
-    "qty": 40,
+    "qty": 35,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
@@ -1760,16 +1760,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Extreme Portable SSD (V3) - 1TB",
+    "brand": "Proline",
+    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
     "spec": "Storage",
-    "price": "R5 432",
-    "price_n": 5432,
-    "sku": "SDSSDE70-1T00-G25",
-    "handle": "sandisk-extreme-portable-ssd-v3-1tb",
-    "url": "/products/sandisk-extreme-portable-ssd-v3-1tb",
-    "qty": 14,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__954f.png"
+    "price": "R5 344",
+    "price_n": 5344,
+    "sku": "SNV3SM3-1T0",
+    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2136,16 +2136,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link Archer T4U AC1300 High Gain Dual Band Wi-Fi USB Adapter Router",
-    "spec": "Cables And Adapters",
-    "price": "R423",
-    "price_n": 423,
-    "sku": "ARCHER-T4U-PLUS",
-    "handle": "tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "url": "/products/tp-link-archer-t4u-ac1300-high-gain-dual-band-wi-fi-usb-adapter-router",
-    "qty": 14,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/R/ARCHER_T4U_PLUS_1_abee.png"
+    "brand": "Ugreen",
+    "title": "UGREEN 130W USB-C 3-port Car Charger",
+    "spec": "3 ports",
+    "price": "R418",
+    "price_n": 418,
+    "sku": "EC705-55511",
+    "handle": "ugreen-130w-usb-c-3-port-car-charger",
+    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
+    "qty": 26,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
    },
    {
     "brand": "HP",
@@ -2186,15 +2186,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 108,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 76,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
     "brand": "Redragon",
@@ -2238,27 +2238,27 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Smart Hybrid Light with ColorVu Fixed Mini Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 750",
-    "price_n": 2750,
-    "sku": "DS-2CD2046G2H-I-2.8MM",
-    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 172,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
+    "price": "R2 839",
+    "price_n": 2839,
+    "sku": "DS-2CD2047G2H-LI-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
+    "qty": 455,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Smart Hybrid ColorVu Bullet IP Camera",
+    "title": "Hikvision 4MP Fixed Bullet Network Camera",
     "spec": "4MP",
-    "price": "R3 128",
-    "price_n": 3128,
-    "sku": "DS-2CD2T47G3-LIY-2.8MM",
-    "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
+    "price": "R3 248",
+    "price_n": 3248,
+    "sku": "DS-2CD2T46G2H-2I-2.8MM",
+    "handle": "hikvision-4mp-fixed-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
+    "qty": 90,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
    },
    {
     "brand": "Hikvision",
@@ -2290,25 +2290,25 @@
     "brand": "Hikvision",
     "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 750",
-    "price_n": 2750,
+    "price": "R2 897",
+    "price_n": 2897,
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 172,
+    "qty": 1052,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Strobe Light Audible Warning Fixed Turret IP Camera",
+    "title": "Hikvision 4MP Darkfighter Fiexed Bullet IP Camera",
     "spec": "4MP",
-    "price": "R3 414",
-    "price_n": 3414,
-    "sku": "DS-2CD2346G2H-IS2U-SL-2.8MM",
-    "handle": "hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-strobe-light-audible-warning-fixed-turret-ip-camera",
-    "qty": 8,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2346G2H_IS2U_SL_2.8MM_98ea.jpg"
+    "price": "R3 578",
+    "price_n": 3578,
+    "sku": "DS-2CD2T46G2H-4I-4MM",
+    "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "qty": 179,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
     "brand": "Hikvision",
@@ -2338,27 +2338,27 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 956",
-    "price_n": 2956,
-    "sku": "DS-2CD2146G2H-I-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
-    "qty": 208,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
+    "price": "R2 897",
+    "price_n": 2897,
+    "sku": "DS-2CD2046G2H-I-2.8MM",
+    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
+    "qty": 1052,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
+    "title": "Hikvision 4MP Acusense Fixed Mini Dome IP Camera",
     "spec": "4MP",
-    "price": "R3 563",
-    "price_n": 3563,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
+    "price": "R3 628",
+    "price_n": 3628,
+    "sku": "DS-2CD2546G2-IS2.8MM",
+    "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "qty": 94,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
     "brand": "Hikvision",
@@ -2402,12 +2402,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
     "spec": "5MP",
-    "price": "R687",
-    "price_n": 687,
+    "price": "R695",
+    "price_n": 695,
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 148,
+    "qty": 422,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2452,12 +2452,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
     "spec": "5MP",
-    "price": "R687",
-    "price_n": 687,
+    "price": "R695",
+    "price_n": 695,
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 148,
+    "qty": 422,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2502,12 +2502,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
     "spec": "5MP",
-    "price": "R687",
-    "price_n": 687,
+    "price": "R695",
+    "price_n": 695,
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 148,
+    "qty": 422,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2533,7 +2533,7 @@
     "sku": "BHR08NBGL",
     "handle": "xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
     "url": "/products/xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
-    "qty": 112,
+    "qty": 133,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
    },
    {
@@ -2681,7 +2681,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 603,
+    "qty": 602,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3141,6 +3141,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T13:01:27Z",
+ "generated": "2026-12-09T14:01:29Z",
  "v": 3
 }
