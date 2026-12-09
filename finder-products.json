@@ -75,28 +75,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R17 628",
-    "price_n": 17628,
-    "sku": "NX.ELVEA.001",
-    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
-    "qty": 51,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
-   },
-   {
     "brand": "HP",
     "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
     "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
-    "price": "R19 730",
-    "price_n": 19730,
+    "price": "R16 759",
+    "price_n": 16759,
     "sku": "C67GLEA",
     "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
     "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
     "qty": 8,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__79__4c8a.png"
+   },
+   {
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 15.6\" FHD Core i5-1334U 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Core i5 · 15.6\" screen · 16GB RAM",
+    "price": "R19 472",
+    "price_n": 19472,
+    "sku": "PV15250_RPLU_005_P8L",
+    "handle": "dell-pro-15-essential-pv15250-15-6-fhd-core-i5-1334u-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-essential-pv15250-15-6-fhd-core-i5-1334u-16gb-512gb-win-11-pro-notebook",
+    "qty": 146,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_005_P8L_5d6f.jpg"
    },
    {
     "brand": "HP",
@@ -107,7 +107,7 @@
     "sku": "DS5L4ET",
     "handle": "hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
     "url": "/products/hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
-    "qty": 9,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DS5L4ET_default.png"
    }
   ],
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
-    "spec": "1TB SSD",
-    "price": "R29 001",
-    "price_n": 29001,
-    "sku": "PV14255_KRK_501",
-    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 30,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
+    "brand": "HP",
+    "title": "HP 15S 15.6\" FHD UltraSlim Core 7-150U 16GB 512GB Win 11 Home Silver Notebook",
+    "spec": "Core 7 · 15.6\" screen · 16GB RAM",
+    "price": "R28 965",
+    "price_n": 28965,
+    "sku": "D6ZS9EA",
+    "handle": "hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
+    "url": "/products/hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
+    "qty": 27,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
    },
    {
     "brand": "Dell",
@@ -278,15 +278,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R16 753",
-    "price_n": 16753,
-    "sku": "PCB_SCOUT_05",
-    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+    "title": "PCBuilder Intel i5-12400 OFFICE MASTER Core Windows 11 Pro Desktop PC",
+    "spec": "Desktops",
+    "price": "R15 078",
+    "price_n": 15078,
+    "sku": "PCB_OFFICE_I516G-V3",
+    "handle": "pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "url": "/products/pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "qty": 8,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
     "brand": "Dell",
@@ -838,7 +838,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 18,
+    "qty": 17,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -1437,7 +1437,7 @@
     "sku": "9X472UT",
     "handle": "hp-thunderbolt-4-100w-g6-docking-station",
     "url": "/products/hp-thunderbolt-4-100w-g6-docking-station",
-    "qty": 29,
+    "qty": 24,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/X/9X472UT_1_bf9e.jpg"
    },
    {
@@ -2186,27 +2186,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8849GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
-    "qty": 76,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Redragon",
+    "title": "Redragon TRUNDLE RGB Wireless Mechanical Keyboard - White",
     "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K668WBO-WL",
+    "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
     "brand": "Keychron",
@@ -2400,15 +2400,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Two-Way & Seren Fixed Bullet Analogue Camera",
-    "spec": "2MP",
-    "price": "R588",
-    "price_n": 588,
-    "sku": "DS-2CE16D0T-LPXTS-2.8MM",
-    "handle": "hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "url": "/products/hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "qty": 391,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LPXTS_2.8MM_1_8432.png"
+    "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
+    "spec": "5MP",
+    "price": "R687",
+    "price_n": 687,
+    "sku": "DS-2CE70KF0T-LPFS-2.8MM",
+    "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "qty": 148,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2450,15 +2450,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Two-Way & Seren Fixed Bullet Analogue Camera",
-    "spec": "2MP",
-    "price": "R588",
-    "price_n": 588,
-    "sku": "DS-2CE16D0T-LPXTS-2.8MM",
-    "handle": "hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "url": "/products/hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "qty": 391,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LPXTS_2.8MM_1_8432.png"
+    "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
+    "spec": "5MP",
+    "price": "R687",
+    "price_n": 687,
+    "sku": "DS-2CE70KF0T-LPFS-2.8MM",
+    "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "qty": 148,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2500,15 +2500,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP Two-Way & Seren Fixed Bullet Analogue Camera",
-    "spec": "2MP",
-    "price": "R588",
-    "price_n": 588,
-    "sku": "DS-2CE16D0T-LPXTS-2.8MM",
-    "handle": "hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "url": "/products/hikvision-2mp-two-way-seren-fixed-bullet-analogue-camera",
-    "qty": 391,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_LPXTS_2.8MM_1_8432.png"
+    "title": "Hikvision 3K 5MP ColorVu Smart Hybrid Light Fixed Turret Analogue Camera",
+    "spec": "5MP",
+    "price": "R687",
+    "price_n": 687,
+    "sku": "DS-2CE70KF0T-LPFS-2.8MM",
+    "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
+    "qty": 148,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
     "brand": "Hikvision",
@@ -3141,6 +3141,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T07:17:24Z",
+ "generated": "2026-12-09T08:02:38Z",
  "v": 3
 }
