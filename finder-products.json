@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "title": "Dell Pro 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (BTO212_PB14250_EMEA-5G)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R39 945",
+    "price_n": 39945,
+    "sku": "BTO212_PB14250_EMEA-5G",
+    "handle": "dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
+    "url": "/products/dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
+    "qty": 40,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB14250_EMEA-5G_default.jpg"
    },
    {
     "brand": "HP",
@@ -335,7 +335,7 @@
     "sku": "BTO107_QCT1250_EMEA",
     "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
     "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "qty": 5,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
    },
    {
@@ -528,20 +528,20 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 84,
+    "qty": 82,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Value G3 Flat 27in Monitor 144Hz 3Y warranty",
-    "spec": "Monitors And Displays",
-    "price": "R2 316",
-    "price_n": 2316,
-    "sku": "LS27HG314EAXXA",
-    "handle": "samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
-    "url": "/products/samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 27\" FHD Monitor",
+    "spec": "27\" screen",
+    "price": "R2 379",
+    "price_n": 2379,
+    "sku": "B1GM6AS",
+    "handle": "hp-series-3-pro-27-fhd-monitor",
+    "url": "/products/hp-series-3-pro-27-fhd-monitor",
+    "qty": 41,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__63__fa1c.png"
    },
    {
     "brand": "Acer",
@@ -674,7 +674,7 @@
     "sku": "210-BGTX",
     "handle": "dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
     "url": "/products/dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
-    "qty": 9,
+    "qty": 7,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BGTX_530a.png"
    }
   ],
@@ -688,7 +688,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 84,
+    "qty": 82,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -738,7 +738,7 @@
     "price": "R442",
     "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
     "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
-    "qty": 50,
+    "qty": 48,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
     "sku": "LAL-R1818"
    },
@@ -1105,7 +1105,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 11,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1183,21 +1183,21 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 11,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
     "brand": "TP-Link Deco",
-    "title": "TP-Link Deco BE25 BE3600 Wi-Fi 7 Mesh (3-Pack)",
-    "spec": "4324 Mbps on 5 GHz + 688 Mbps on 2.4 GHz, 2 × 2.5 Gigabit Ports (WAN/L",
-    "price": "R5 773",
-    "price_n": 5773,
-    "uid": "UT-E2E36155",
-    "pn": "Deco BE25(3-pack)",
-    "handle": "tp-link-deco-be25-be3600-wi-fi-7-mesh-3-pack-tp-decobe25-3p",
-    "url": "/pages/tp-link-deco-be25-be3600-wi-fi-7-mesh-3-pack-tp-decobe25-3p",
+    "title": "TP-Link Deco M4 AC1200 router Whole-Home Mesh System (3 Pack)",
+    "spec": "Wi-Fi router, MU-MIMO, Qualcomm CPU, 2 x Gb Ports, Beamforming, Alexa ",
+    "price": "R2 486",
+    "price_n": 2486,
+    "uid": "UT-013E3E85",
+    "pn": "DECO M4(3-Pack)",
+    "handle": "tp-link-deco-m4-ac1200-router-whole-home-mesh-system-3-pack",
+    "url": "/pages/tp-link-deco-m4-ac1200-router-whole-home-mesh-system-3-pack",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/8/3/3/9/18339.jpg",
+    "image": "https://miro.co.za/img/p/1/5/6/0/1560.jpg",
     "enquiry": true
    },
    {
@@ -1499,7 +1499,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 86,
+    "qty": 85,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1748,16 +1748,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Portable SSD (V3) - 500GB",
+    "brand": "Hiksemi",
+    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
     "spec": "Storage",
-    "price": "R2 457",
-    "price_n": 2457,
-    "sku": "SDSSDE31-500G-G25",
-    "handle": "sandisk-portable-ssd-v3-500gb",
-    "url": "/products/sandisk-portable-ssd-v3-500gb",
-    "qty": 20,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_9437.png"
+    "price": "R2 308",
+    "price_n": 2308,
+    "sku": "HS-SSD-FUTURE-L-512G",
+    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
+    "qty": 29,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
    },
    {
     "brand": "Proline",
@@ -2124,16 +2124,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN HD104-10109 HDMI 4K Cable Male to Male Black 5m - Black",
-    "spec": "Cables And Adapters",
-    "price": "R130",
-    "price_n": 130,
-    "sku": "HD104-10109",
-    "handle": "ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
-    "url": "/products/ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
+    "brand": "Gizzu",
+    "title": "GIZZU Voltage Protector 16A",
+    "spec": "Power Adapter",
+    "price": "R131",
+    "price_n": 131,
+    "sku": "GSP16A",
+    "handle": "gizzu-voltage-protector-16a",
+    "url": "/products/gizzu-voltage-protector-16a",
+    "qty": 203,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2217,7 +2217,7 @@
     "sku": "Q6H-P1",
     "handle": "keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-q6h-p1",
     "url": "/products/keychron-q6-he-qmk-full-size-wireless-custom-mechanical-keyboard-q6h-p1",
-    "qty": 14,
+    "qty": 13,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/07/Q6H-P1_Keychron-Q6-HE-QMK-Full-size-Wireless-Custom-Mechanical-Keyboard-Nebula-Switch-%E2%80%93-Shell-White_wr_01a.jpg"
    }
   ]
@@ -2333,7 +2333,7 @@
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 81,
+    "qty": 79,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
@@ -2681,7 +2681,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 604,
+    "qty": 603,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3141,6 +3141,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T09:01:16Z",
+ "generated": "2026-12-09T10:01:23Z",
  "v": 3
 }
