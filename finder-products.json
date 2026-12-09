@@ -76,39 +76,39 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer EXO16 51 53W7 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EM3EA.004)",
+    "title": "Acer EXO14 72 51AG Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.ELVEA.001)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 747",
-    "price_n": 16747,
-    "sku": "NX.EM3EA.004",
-    "handle": "acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "url": "/products/acer-exo16-51-53w7-laptop-core-ultra-5-16gb-512gb-ssd-nx-em3ea-004",
-    "qty": 16,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EM3EA.004_default.jpg"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "price": "R17 628",
+    "price_n": 17628,
+    "sku": "NX.ELVEA.001",
+    "handle": "acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "url": "/products/acer-exo14-72-51ag-laptop-core-ultra-5-16gb-512gb-ssd-nx-elvea-001",
+    "qty": 51,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.ELVEA.001_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 G1iR 14\" Core 7-150U 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Core 7 · 14\" screen · 16GB RAM",
-    "price": "R21 703",
-    "price_n": 21703,
-    "sku": "C38KZAT",
-    "handle": "hp-probook-4-g1ir-16-core-7-150u-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g1ir-16-core-7-150u-16gb-512gb-win-11-pro-notebook",
-    "qty": 80,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KZAT_8ea2.jpg"
+    "title": "HP ProBook 4 G1a 14\" AI Ryzen 5-230 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R19 730",
+    "price_n": 19730,
+    "sku": "C67GLEA",
+    "handle": "hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g1a-14-ai-ryzen-5-230-16gb-512gb-win-11-pro-notebook",
+    "qty": 8,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__79__4c8a.png"
+   },
+   {
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 16in Laptop — Core 5 · 8GB · 512GB SSD",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R21 595",
+    "price_n": 21595,
+    "sku": "DS5L4ET",
+    "handle": "hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
+    "url": "/products/hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5L4ET_default.png"
    }
   ],
   "high": [
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 15S 15.6\" FHD UltraSlim Core 7-150U 16GB 512GB Win 11 Home Silver Notebook",
-    "spec": "Core 7 · 15.6\" screen · 16GB RAM",
-    "price": "R28 965",
-    "price_n": 28965,
-    "sku": "D6ZS9EA",
-    "handle": "hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
-    "url": "/products/hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
-    "qty": 27,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
+    "spec": "1TB SSD",
+    "price": "R29 001",
+    "price_n": 29001,
+    "sku": "PV14255_KRK_501",
+    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
+    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
+    "qty": 30,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
    },
    {
     "brand": "Dell",
@@ -544,16 +544,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
-    "spec": "27\" screen",
-    "price": "R3 273",
-    "price_n": 3273,
-    "sku": "UM.HV0EE.W01",
-    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
-    "qty": 20,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
+    "brand": "Port",
+    "title": "Port Connect 15.6\" Full HD Touchscreen Portable Monitor",
+    "spec": "15.6\" screen",
+    "price": "R3 280",
+    "price_n": 3280,
+    "sku": "902101T",
+    "handle": "port-connect-15-6-full-hd-touchscreen-portable-monitor",
+    "url": "/products/port-connect-15-6-full-hd-touchscreen-portable-monitor",
+    "qty": 8,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/902101T-WR-01b.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -770,8 +770,8 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA 1KVA UPS",
     "spec": "1KVA UPS",
-    "price": "R1 007",
-    "price_n": 1007,
+    "price": "R910",
+    "price_n": 910,
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
@@ -824,7 +824,7 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA UPS",
     "spec": "Backs up a PC + screen",
-    "price": "R1 007",
+    "price": "R910",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
     "qty": 152,
@@ -846,12 +846,12 @@
     "brand": "Eaton",
     "title": "Eaton 5E 900VA GEN2 USB IEC UPS",
     "spec": "Ups And Power",
-    "price": "R1 648",
-    "price_n": 1648,
+    "price": "R1 603",
+    "price_n": 1603,
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 24,
+    "qty": 71,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -2250,15 +2250,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Bullet Network Camera",
+    "title": "Hikvision 4MP Smart Hybrid ColorVu Bullet IP Camera",
     "spec": "4MP",
-    "price": "R3 248",
-    "price_n": 3248,
-    "sku": "DS-2CD2T46G2H-2I-2.8MM",
-    "handle": "hikvision-4mp-fixed-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
-    "qty": 90,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
+    "price": "R3 128",
+    "price_n": 3128,
+    "sku": "DS-2CD2T47G3-LIY-2.8MM",
+    "handle": "hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-bullet-ip-camera",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__30__be02.png"
    },
    {
     "brand": "Hikvision",
@@ -2312,15 +2312,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP AcuSense PTRZ Varifocal Dome IP Camera",
+    "title": "Hikvision 4MP Smart-Hybrid Light with ColorVu Motorized Varifocal Bullet IP Camera",
     "spec": "4MP",
-    "price": "R4 698",
-    "price_n": 4698,
-    "sku": "DS-2CD2746G2H-IPTRZS-2.8-12MM",
-    "handle": "hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
-    "qty": 105,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2746G2H_IPTRZS_2.8_12MM_c431.jpg"
+    "price": "R4 911",
+    "price_n": 4911,
+    "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
+    "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
+    "qty": 56,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
    }
   ],
   "ip_large": [
@@ -2328,8 +2328,8 @@
     "brand": "Hikvision",
     "title": "Hikvision 2MP IR and White Light Mini PT Network IP Camera",
     "spec": "2MP",
-    "price": "R965",
-    "price_n": 965,
+    "price": "R871",
+    "price_n": 871,
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
@@ -2395,7 +2395,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 446,
+    "qty": 440,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2445,7 +2445,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 446,
+    "qty": 440,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2495,7 +2495,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 446,
+    "qty": 440,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -3125,22 +3125,22 @@
      "brand": "Eaton",
      "title": "Eaton 5E 900VA UPS",
      "spec": "Ups And Power",
-     "price": "R1 648",
-     "price_n": 1648,
+     "price": "R1 603",
+     "price_n": 1603,
      "sku": "5E900UI",
      "handle": "eaton-5e-900va-gen2-usb-iec-ups",
      "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-     "qty": 24,
+     "qty": 71,
      "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png",
      "role": "Backup power",
      "note": "Covers short power cuts. Not sized for load shedding",
      "kit_qty": 1
     }
    ],
-   "total_n": 30695,
-   "total": "R30 695"
+   "total_n": 30650,
+   "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T06:03:05Z",
+ "generated": "2026-12-09T07:02:52Z",
  "v": 3
 }
