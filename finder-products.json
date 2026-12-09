@@ -228,27 +228,27 @@
    },
    {
     "brand": "Giada",
-    "title": "Giada D612 i5-1235U 2x DDR4 3200Mhz",
+    "title": "Giada VM27 with N6210 4G DDR4 on board, 64G EMMC on board",
     "spec": "Desktops",
-    "price": "R7 897",
-    "price_n": 7897,
-    "sku": "D612-1235U40N0G-GIA",
-    "handle": "giada-d612-i5-1235u-2x-ddr4-3200mhz",
-    "url": "/products/giada-d612-i5-1235u-2x-ddr4-3200mhz",
-    "qty": 63,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/02/D612-1235U40N0G-GIA_wr_01.jpeg"
+    "price": "R7 664",
+    "price_n": 7664,
+    "sku": "VM27-N621042E6G-GIA",
+    "handle": "giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
+    "url": "/products/giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/VM27-N621042E6G-GIA_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R9 852",
-    "price_n": 9852,
-    "sku": "PCB_BASE_01",
-    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+    "title": "PCBuilder CUBE Intel i5-1235U 8GB DDR4 512GB Windows 11 Home Mini PC",
+    "spec": "8GB RAM",
+    "price": "R9 859",
+    "price_n": 9859,
+    "sku": "PCB_CUBE_I58G_HOME_V2",
+    "handle": "pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "url": "/products/pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "qty": 27,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_CUBE_I58G_HOME_V2_PCBuilder-CUBE-Intel-i5-1235U-8GB-DDR4-512GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -544,16 +544,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "brand": "Acer",
+    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
+    "spec": "27\" screen",
+    "price": "R3 273",
+    "price_n": 3273,
+    "sku": "UM.HV0EE.W01",
+    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -712,7 +712,7 @@
     "sku": "ELA6568EU",
     "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
     "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 107,
+    "qty": 101,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
@@ -751,7 +751,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 191,
+    "qty": 168,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1326,18 +1326,6 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/X/D/XD3_40TEK_PNC_3_ca89.png",
     "qty": 20,
     "sku": "XD3-40TEK/PNC"
-   },
-   {
-    "brand": "Niimbot",
-    "title": "Niimbot D11 D110 D101 H1S Thermal Label 12.5x7 Printer",
-    "spec": "Printers",
-    "price": "R76",
-    "price_n": 76,
-    "sku": "T12.5*74+35-65YELLOW CABL",
-    "handle": "niimbot-d11-d110-d101-h1s-thermal-label-12-5x7-printer",
-    "url": "/products/niimbot-d11-d110-d101-h1s-thermal-label-12-5x7-printer",
-    "qty": 33,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/09/T12.5x7435-65YELLOW-CABL_wr_01.jpg"
    }
   ]
  },
@@ -1347,10 +1335,10 @@
     "brand": "Port",
     "title": "Port USB-C Mini Dock with HDMI",
     "spec": "One cable · power + screen",
-    "price": "R230",
+    "price": "R213",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "https://ubratech.co.za/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 9,
+    "qty": 138,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg",
     "sku": "900140"
    },
@@ -1408,12 +1396,12 @@
     "brand": "Port",
     "title": "Port USB-C Mini with HDMI Docking Station",
     "spec": "Docking Station",
-    "price": "R230",
-    "price_n": 230,
+    "price": "R213",
+    "price_n": 213,
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 9,
+    "qty": 138,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1482,12 +1470,12 @@
     "brand": "Port",
     "title": "Port USB-C Mini with HDMI Docking Station",
     "spec": "Docking Station",
-    "price": "R230",
-    "price_n": 230,
+    "price": "R213",
+    "price_n": 213,
     "sku": "900140",
     "handle": "port-usb-c-mini-with-hdmi-docking-station",
     "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 9,
+    "qty": 138,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
@@ -1828,7 +1816,7 @@
     "sku": "GAP58GB5600C46SC",
     "handle": "geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
     "url": "/products/geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
-    "qty": 28,
+    "qty": 17,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/GAP58GB5600C46SC_GeIL_Pristine_V_8GB_DDR5_5600MHz_AMD_EXP_wr_01.png"
    },
    {
@@ -1890,7 +1878,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 191,
+    "qty": 168,
     "sku": "GU30WPRO"
    },
    {
@@ -2124,28 +2112,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "GIZZU Voltage Protector 16A",
-    "spec": "Power Adapter",
-    "price": "R131",
-    "price_n": 131,
-    "sku": "GSP16A",
-    "handle": "gizzu-voltage-protector-16a",
-    "url": "/products/gizzu-voltage-protector-16a",
-    "qty": 203,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi 3A Braided USB Type-C Cable (10cm, 60W)",
+    "spec": "Cables And Adapters",
+    "price": "R135",
+    "price_n": 135,
+    "sku": "BHR08W0GL",
+    "handle": "xiaomi-3a-braided-usb-type-c-cable-10cm-60w",
+    "url": "/products/xiaomi-3a-braided-usb-type-c-cable-10cm-60w",
+    "qty": 204,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/BHR08W0GL-_Xiaomi-3A-Braided-USB-Type-C-Cable-10cm-60W_wr01.jpeg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN 130W USB-C 3-port Car Charger",
-    "spec": "3 ports",
+    "brand": "Gizzu",
+    "title": "Gizzu USB3.0 Active Extension Cable 10m",
+    "spec": "Cables And Adapters",
     "price": "R418",
     "price_n": 418,
-    "sku": "EC705-55511",
-    "handle": "ugreen-130w-usb-c-3-port-car-charger",
-    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
-    "qty": 26,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
+    "sku": "GCPU3UE10A",
+    "handle": "gizzu-usb3-0-active-extension-cable-10m",
+    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
+    "qty": 51,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
    },
    {
     "brand": "HP",
@@ -2257,7 +2245,7 @@
     "sku": "DS-2CD2T46G2H-2I-2.8MM",
     "handle": "hikvision-4mp-fixed-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
-    "qty": 90,
+    "qty": 86,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
    },
    {
@@ -2607,7 +2595,7 @@
     "sku": "DS-2CV2021G2-IDW-2.8",
     "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
     "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
-    "qty": 46,
+    "qty": 51,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
    },
    {
@@ -3141,6 +3129,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T14:01:29Z",
+ "generated": "2026-12-09T15:01:25Z",
  "v": 3
 }
