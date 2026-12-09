@@ -700,7 +700,7 @@
     "sku": "210-BWPM",
     "handle": "dell-pro-24-adjustable-stand-monitor-e2426hs-1x-hdmi-1x-dp-1x-vga",
     "url": "/products/dell-pro-24-adjustable-stand-monitor-e2426hs-1x-hdmi-1x-dp-1x-vga",
-    "qty": 5,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPM_default.png"
    },
    {
@@ -712,7 +712,7 @@
     "sku": "ELA6568EU",
     "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
     "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 108,
+    "qty": 107,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
@@ -991,7 +991,7 @@
     "sku": "WR1300",
     "handle": "cudy-ac1200-gigabit-wi-fi-mesh-router",
     "url": "/products/cudy-ac1200-gigabit-wi-fi-mesh-router",
-    "qty": 299,
+    "qty": 297,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/WR1300_wr_01.jpg"
    },
    {
@@ -1225,7 +1225,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 57,
+    "qty": 55,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1275,7 +1275,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 57,
+    "qty": 55,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1499,7 +1499,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 85,
+    "qty": 81,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1816,7 +1816,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 88,
+    "qty": 86,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1828,7 +1828,7 @@
     "sku": "GAP58GB5600C46SC",
     "handle": "geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
     "url": "/products/geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
-    "qty": 48,
+    "qty": 28,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/GAP58GB5600C46SC_GeIL_Pristine_V_8GB_DDR5_5600MHz_AMD_EXP_wr_01.png"
    },
    {
@@ -3141,6 +3141,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T11:01:24Z",
+ "generated": "2026-12-09T12:01:36Z",
  "v": 3
 }
