@@ -88,15 +88,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 15.6\" FHD Core i5-1334U 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Core i5 · 15.6\" screen · 16GB RAM",
-    "price": "R19 472",
-    "price_n": 19472,
-    "sku": "PV15250_RPLU_005_P8L",
-    "handle": "dell-pro-15-essential-pv15250-15-6-fhd-core-i5-1334u-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/dell-pro-15-essential-pv15250-15-6-fhd-core-i5-1334u-16gb-512gb-win-11-pro-notebook",
-    "qty": 146,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_005_P8L_5d6f.jpg"
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -176,15 +176,15 @@
    },
    {
     "brand": "Asus",
-    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
-    "spec": "Ryzen 7 · 512GB SSD",
-    "price": "R35 636",
-    "price_n": 35636,
-    "sku": "FA608UMI-716512G0W",
-    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "qty": 41,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
+    "title": "Asus TUF Gaming F16 FX608JMI Laptop — Core i7 · 8GB · 1TB SSD · RTX 5060",
+    "spec": "Core i7 · 1TB SSD",
+    "price": "R36 517",
+    "price_n": 36517,
+    "sku": "FX608JMI-I71610G0W",
+    "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
+    "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
+    "qty": 13,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
    },
    {
     "brand": "Asus",
@@ -401,8 +401,20 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
+    "qty": 22,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+   },
+   {
+    "brand": "Asus",
+    "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
+    "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
+    "price": "R19 391",
+    "price_n": 19391,
+    "sku": "FA506NCG-78512B0W",
+    "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "qty": 12,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
    },
    {
     "brand": "Acer",
@@ -415,18 +427,6 @@
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
-   },
-   {
-    "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 7 · 16GB · 512GB SSD · RTX 5050",
-    "spec": "Ryzen 7 · 512GB SSD",
-    "price": "R24 637",
-    "price_n": 24637,
-    "sku": "NH.U3NEA.002",
-    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-7-16gb-512gb-ssd-rtx-5050",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-7-16gb-512gb-ssd-rtx-5050",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.002_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr01.jpg"
    }
   ],
   "ultra": [
@@ -501,7 +501,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
+    "qty": 22,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    }
   ]
@@ -544,16 +544,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect 15.6\" Full HD Touchscreen Portable Monitor",
-    "spec": "15.6\" screen",
-    "price": "R3 280",
-    "price_n": 3280,
-    "sku": "902101T",
-    "handle": "port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "url": "/products/port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/902101T-WR-01b.jpg"
+    "brand": "Acer",
+    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
+    "spec": "27\" screen",
+    "price": "R3 273",
+    "price_n": 3273,
+    "sku": "UM.HV0EE.W01",
+    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -662,7 +662,7 @@
     "sku": "34U601B-B.AFBQ",
     "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
     "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "qty": 26,
+    "qty": 25,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
@@ -775,7 +775,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 152,
+    "qty": 151,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -827,7 +827,7 @@
     "price": "R910",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 152,
+    "qty": 151,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1840,7 +1840,7 @@
     "sku": "PVSR432G360C8K",
     "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
     "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 161,
+    "qty": 160,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
    },
    {
@@ -1879,7 +1879,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 15,
+    "qty": 14,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -1982,15 +1982,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Air Purifier 4 Compact EU",
-    "spec": "Appliances",
-    "price": "R2 048",
-    "price_n": 2048,
-    "sku": "BHR5860EU",
-    "handle": "xiaomi-smart-air-purifier-4-compact-eu",
-    "url": "/products/xiaomi-smart-air-purifier-4-compact-eu",
-    "qty": 194,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/06/BHR5860EU_wr_01.jpg"
+    "title": "Xiaomi Smart Doorbell 3S",
+    "spec": "Smart Home",
+    "price": "R2 049",
+    "price_n": 2049,
+    "sku": "BHR7068GL",
+    "handle": "xiaomi-smart-doorbell-3s",
+    "url": "/products/xiaomi-smart-doorbell-3s",
+    "qty": 37,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/BHR7068GL_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2025,7 +2025,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 158,
+    "qty": 156,
     "sku": "QBH4261GL"
    },
    {
@@ -2064,16 +2064,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Redmi Headphones Neo ANC Wireless Over-Ears - White",
-    "spec": "Tv And Audio",
-    "price": "R1 213",
-    "price_n": 1213,
-    "sku": "BHR08W2GL",
-    "handle": "xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
-    "url": "/products/xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/BHR08W2GL_Redmi-Headphones-Neo-ANC-Wireless-Over-Ears-White_wr_01a.jpg"
+    "brand": "HP",
+    "title": "HP HyperX Cloud Stinger 3 Wired Gaming Headset Black",
+    "spec": "Headsets",
+    "price": "R1 081",
+    "price_n": 1081,
+    "sku": "BS1T5AA",
+    "handle": "hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
+    "url": "/products/hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
+    "qty": 20,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/S/BS1T5AA_5dbd.jpg"
    },
    {
     "brand": "HP",
@@ -2097,7 +2097,7 @@
     "handle": "gizzu-2-port-65w-gan-wall-charger",
     "url": "https://ubratech.co.za/products/gizzu-2-port-65w-gan-wall-charger",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/GWCCU65W_Gizzu-2-Port-65W-GaN-Wall-Charger-White_wr_01b.jpg",
-    "qty": 274,
+    "qty": 272,
     "sku": "GWCCU65W"
    },
    {
@@ -2125,15 +2125,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN Cat8 Nylon Braided Ethernet Cable - 40Gbps with Modular Plugs - 5m",
+    "title": "UGREEN HD104-10109 HDMI 4K Cable Male to Male Black 5m - Black",
     "spec": "Cables And Adapters",
     "price": "R130",
     "price_n": 130,
-    "sku": "NW153-80433",
-    "handle": "ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
-    "url": "/products/ugreen-cat8-nylon-braided-ethernet-cable-40gbps-with-modular-plugs-5m",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/nw153-wr-02.jpg"
+    "sku": "HD104-10109",
+    "handle": "ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "url": "/products/ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "qty": 111,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2369,7 +2369,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 306,
+    "qty": 305,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -2395,7 +2395,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 440,
+    "qty": 420,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2445,7 +2445,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 440,
+    "qty": 420,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2495,7 +2495,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 440,
+    "qty": 420,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -3141,6 +3141,6 @@
    "total": "R30 650"
   }
  ],
- "generated": "2026-12-09T08:02:38Z",
+ "generated": "2026-12-09T09:01:16Z",
  "v": 3
 }
