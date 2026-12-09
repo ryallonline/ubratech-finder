@@ -770,8 +770,8 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA 1KVA UPS",
     "spec": "1KVA UPS",
-    "price": "R863",
-    "price_n": 863,
+    "price": "R1 007",
+    "price_n": 1007,
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
@@ -824,7 +824,7 @@
     "brand": "Hikvision",
     "title": "Hikvision 1000VA UPS",
     "spec": "Backs up a PC + screen",
-    "price": "R863",
+    "price": "R1 007",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
     "qty": 152,
@@ -846,12 +846,12 @@
     "brand": "Eaton",
     "title": "Eaton 5E 900VA GEN2 USB IEC UPS",
     "spec": "Ups And Power",
-    "price": "R1 554",
-    "price_n": 1554,
+    "price": "R1 648",
+    "price_n": 1648,
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 71,
+    "qty": 24,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -2226,15 +2226,15 @@
   "ip_small": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm Fixed Dome Network Camera",
+    "title": "Hikvision 2MP Fixed Dome Network Camera",
     "spec": "2MP",
-    "price": "R1 317",
-    "price_n": 1317,
-    "sku": "DS-2CD2121G0-LIU-2.8MM",
-    "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 260,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
+    "price": "R1 370",
+    "price_n": 1370,
+    "sku": "DS-2CD2121G0-LIU-4MM",
+    "handle": "hikvision-2mp-fixed-dome-network-camera",
+    "url": "/products/hikvision-2mp-fixed-dome-network-camera",
+    "qty": 573,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
     "brand": "Hikvision",
@@ -2250,15 +2250,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP Fixed Bullet Network Camera",
     "spec": "4MP",
-    "price": "R3 003",
-    "price_n": 3003,
-    "sku": "DS-2CD2T46G2H-2I-4MM",
-    "handle": "hikvision-4mp-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-mini-bullet-network-camera",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_4MM_1_306c.png"
+    "price": "R3 248",
+    "price_n": 3248,
+    "sku": "DS-2CD2T46G2H-2I-2.8MM",
+    "handle": "hikvision-4mp-fixed-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
+    "qty": 90,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
    },
    {
     "brand": "Hikvision",
@@ -2276,15 +2276,15 @@
   "ip_medium": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm Fixed Dome Network Camera",
+    "title": "Hikvision 2MP Fixed Dome Network Camera",
     "spec": "2MP",
-    "price": "R1 317",
-    "price_n": 1317,
-    "sku": "DS-2CD2121G0-LIU-2.8MM",
-    "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 260,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
+    "price": "R1 370",
+    "price_n": 1370,
+    "sku": "DS-2CD2121G0-LIU-4MM",
+    "handle": "hikvision-2mp-fixed-dome-network-camera",
+    "url": "/products/hikvision-2mp-fixed-dome-network-camera",
+    "qty": 573,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
     "brand": "Hikvision",
@@ -2312,41 +2312,41 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Smart-Hybrid Light with ColorVu Motorized Varifocal Bullet IP Camera",
+    "title": "Hikvision 4MP AcuSense PTRZ Varifocal Dome IP Camera",
     "spec": "4MP",
-    "price": "R4 721",
-    "price_n": 4721,
-    "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
-    "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "qty": 56,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
+    "price": "R4 698",
+    "price_n": 4698,
+    "sku": "DS-2CD2746G2H-IPTRZS-2.8-12MM",
+    "handle": "hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-ptrz-varifocal-dome-ip-camera",
+    "qty": 105,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2746G2H_IPTRZS_2.8_12MM_c431.jpg"
    }
   ],
   "ip_large": [
    {
     "brand": "Hikvision",
-    "title": "Hikvision 2MP 2.8mm Fixed Dome Network Camera",
+    "title": "Hikvision 2MP IR and White Light Mini PT Network IP Camera",
     "spec": "2MP",
-    "price": "R1 317",
-    "price_n": 1317,
-    "sku": "DS-2CD2121G0-LIU-2.8MM",
-    "handle": "hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "url": "/products/hikvision-2mp-2-8mm-fixed-dome-network-camera",
-    "qty": 260,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_2.8MM_4d7a.jpg"
+    "price": "R965",
+    "price_n": 965,
+    "sku": "DS-2DE2C200MWG-E",
+    "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
+    "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
+    "qty": 81,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Smart Hybrid ColorVu Fixed Bullet IP Camera",
+    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
     "spec": "4MP",
-    "price": "R2 872",
-    "price_n": 2872,
-    "sku": "DS-2CD2T47G2H-LI-2.8MM",
-    "handle": "hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
-    "url": "/products/hikvision-4mp-smart-hybrid-colorvu-fixed-bullet-ip-camera",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T47G2H_LI_image_4_17d1.png"
+    "price": "R2 956",
+    "price_n": 2956,
+    "sku": "DS-2CD2146G2H-I-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "qty": 208,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
    },
    {
     "brand": "Hikvision",
@@ -3125,22 +3125,22 @@
      "brand": "Eaton",
      "title": "Eaton 5E 900VA UPS",
      "spec": "Ups And Power",
-     "price": "R1 554",
-     "price_n": 1554,
+     "price": "R1 648",
+     "price_n": 1648,
      "sku": "5E900UI",
      "handle": "eaton-5e-900va-gen2-usb-iec-ups",
      "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-     "qty": 71,
+     "qty": 24,
      "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png",
      "role": "Backup power",
      "note": "Covers short power cuts. Not sized for load shedding",
      "kit_qty": 1
     }
    ],
-   "total_n": 30601,
-   "total": "R30 601"
+   "total_n": 30695,
+   "total": "R30 695"
   }
  ],
- "generated": "2026-12-09T05:01:42Z",
+ "generated": "2026-12-09T06:03:05Z",
  "v": 3
 }
