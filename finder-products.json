@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 12,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -171,7 +171,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 54,
+    "qty": 53,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -235,7 +235,7 @@
     "sku": "VM27-N621042E6G-GIA",
     "handle": "giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
     "url": "/products/giada-vm27-with-n6210-4g-ddr4-on-board-64g-emmc-on-board",
-    "qty": 24,
+    "qty": 23,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/VM27-N621042E6G-GIA_wr_01a.jpg"
    },
    {
@@ -388,7 +388,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 22,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -412,7 +412,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 54,
+    "qty": 53,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    }
   ],
@@ -488,7 +488,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 22,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    }
   ]
@@ -551,7 +551,7 @@
     "sku": "ELA6221EU",
     "handle": "xiaomi-a27ui-27-60hz-4k-ips-office-monitor",
     "url": "/products/xiaomi-a27ui-27-60hz-4k-ips-office-monitor",
-    "qty": 46,
+    "qty": 45,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6221EU_Xiaomi-A27Ui-27-inch-60Hz-4K-IPS-Office-Monitor_wr_01b.jpg"
    }
   ],
@@ -592,16 +592,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BVWB_default.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ProArt PA27JCV 27\" 5K HDR 60Hz IPS Display",
+    "brand": "Dell",
+    "title": "Dell P2722HE 27\" FHD IPS Monitor",
     "spec": "27\" screen",
-    "price": "R19 517",
-    "price_n": 19517,
-    "sku": "PA27JCV",
-    "handle": "asus-proart-pa27jcv-27-5k-hdr-60hz-ips-display",
-    "url": "/products/asus-proart-pa27jcv-27-5k-hdr-60hz-ips-display",
-    "qty": 15,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/PA27JCV_Asus-ProArt-PA27JCV-27-inch-5K-HDR-60Hz-IPS-Display-%E2%80%93-Black_wr_01.jpg"
+    "price": "R17 762",
+    "price_n": 17762,
+    "sku": "210-BMDW",
+    "handle": "dell-p2722he-27-fhd-ips-monitor",
+    "url": "/products/dell-p2722he-27-fhd-ips-monitor",
+    "qty": 20,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BMDW_1_c0eb.png"
    },
    {
     "brand": "Asus",
@@ -738,7 +738,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 168,
+    "qty": 166,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -762,7 +762,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 150,
+    "qty": 140,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -814,7 +814,7 @@
     "price": "R910",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 150,
+    "qty": 140,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -1438,7 +1438,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 13,
+    "qty": 12,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1723,16 +1723,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Transporter Lite 1TB USB3.2 Type-C External Portable SSD - Red",
+    "brand": "MSI",
+    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
     "spec": "Storage",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PTPL1TBPEC",
-    "handle": "patriot-transporter-lite-1tb-usb3-2-type-c-external-portable-ssd-red",
-    "url": "/products/patriot-transporter-lite-1tb-usb3-2-type-c-external-portable-ssd-red",
-    "qty": 6,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL1TBPEC_Patriot-Transporter-Lite-1TB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
+    "price": "R2 229",
+    "price_n": 2229,
+    "sku": "M461M2NVME500GB",
+    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
+    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
+    "qty": 71,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
     "brand": "Proline",
@@ -1815,7 +1815,7 @@
     "sku": "PVSR432G360C8K",
     "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
     "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 160,
+    "qty": 159,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
    },
    {
@@ -1865,7 +1865,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 168,
+    "qty": 166,
     "sku": "GU30WPRO"
    },
    {
@@ -1928,7 +1928,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 82,
+    "qty": 81,
     "sku": "BHR9664EU"
    },
    {
@@ -2099,28 +2099,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi 3A Braided USB Type-C Cable (10cm, 60W)",
-    "spec": "Cables And Adapters",
-    "price": "R135",
-    "price_n": 135,
-    "sku": "BHR08W0GL",
-    "handle": "xiaomi-3a-braided-usb-type-c-cable-10cm-60w",
-    "url": "/products/xiaomi-3a-braided-usb-type-c-cable-10cm-60w",
-    "qty": 204,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/BHR08W0GL-_Xiaomi-3A-Braided-USB-Type-C-Cable-10cm-60W_wr01.jpeg"
+    "brand": "Port",
+    "title": "Port Connect Desktop Cable Manager for Mouse and Keyboard",
+    "spec": "Accessories",
+    "price": "R136",
+    "price_n": 136,
+    "sku": "901243",
+    "handle": "port-connect-desktop-cable-manager-for-mouse-and-keyboard",
+    "url": "/products/port-connect-desktop-cable-manager-for-mouse-and-keyboard",
+    "qty": 30,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/901243_Port-Connect-Desktop-Cable-Manager-Black_wr_01a.jpg"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu USB3.0 Active Extension Cable 10m",
-    "spec": "Cables And Adapters",
-    "price": "R418",
-    "price_n": 418,
-    "sku": "GCPU3UE10A",
-    "handle": "gizzu-usb3-0-active-extension-cable-10m",
-    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
-    "qty": 51,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
+    "brand": "Targus",
+    "title": "Targus - USB-C 4 Port Hub AL Case, Turn one USB-C Port into 4 USB-A…",
+    "spec": "4 ports",
+    "price": "R414",
+    "price_n": 414,
+    "sku": "ACH226EU",
+    "handle": "targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
+    "url": "/products/targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
+    "qty": 19,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/ACH226EU_default.jpg"
    },
    {
     "brand": "HP",
@@ -2220,7 +2220,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 435,
+    "qty": 434,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -3116,6 +3116,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T08:01:26Z",
+ "generated": "2026-12-10T09:01:44Z",
  "v": 3
 }
