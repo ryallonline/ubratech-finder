@@ -87,16 +87,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G1iR 14' Core-5 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Core 5 · 16GB RAM",
-    "price": "R20 222",
-    "price_n": 20222,
-    "sku": "C38KYAT",
-    "handle": "hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KYAT_6615.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -125,16 +125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
-    "spec": "Core 5 · 512GB SSD",
-    "price": "R29 364",
-    "price_n": 29364,
-    "sku": "DS5H9ET",
-    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
-    "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
+    "brand": "Dell",
+    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
+    "spec": "1TB SSD",
+    "price": "R29 001",
+    "price_n": 29001,
+    "sku": "PV14255_KRK_501",
+    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
+    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
+    "qty": 30,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
    },
    {
     "brand": "Dell",
@@ -285,7 +285,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 20,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -335,7 +335,7 @@
     "sku": "9H7N7ET",
     "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
     "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 33,
+    "qty": 23,
     "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
@@ -388,7 +388,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 20,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -418,16 +418,16 @@
   ],
   "ultra": [
    {
-    "brand": "Asus",
-    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
-    "spec": "Ryzen 7 · 512GB SSD",
-    "price": "R29 563",
-    "price_n": 29563,
-    "sku": "FA608UMI-716512G0W",
-    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "qty": 34,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
+    "brand": "Acer",
+    "title": "Acer NITRO V 15 Gaming Laptop — Core 7 · 8GB · 512GB SSD · RTX 5050",
+    "spec": "Core 7 · 512GB SSD",
+    "price": "R29 568",
+    "price_n": 29568,
+    "sku": "NH.QZ9EA.00P",
+    "handle": "acer-nitro-v-15-gaming-laptop-core-7-8gb-512gb-ssd-rtx-5050",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-core-7-8gb-512gb-ssd-rtx-5050",
+    "qty": 130,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZ9EA_00P_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
    },
    {
     "brand": "Asus",
@@ -488,7 +488,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 20,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    }
   ]
@@ -593,15 +593,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell P2722HE 27\" FHD IPS Monitor",
+    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
     "spec": "27\" screen",
-    "price": "R17 762",
-    "price_n": 17762,
-    "sku": "210-BMDW",
-    "handle": "dell-p2722he-27-fhd-ips-monitor",
-    "url": "/products/dell-p2722he-27-fhd-ips-monitor",
-    "qty": 20,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BMDW_1_c0eb.png"
+    "price": "R10 423",
+    "price_n": 10423,
+    "sku": "210-BKTV",
+    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "qty": 25,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
    },
    {
     "brand": "Asus",
@@ -641,28 +641,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "LG",
-    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
-    "spec": "34\" screen",
-    "price": "R6 673",
-    "price_n": 6673,
-    "sku": "34U601B-B.AFBQ",
-    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "qty": 25,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
+    "brand": "Xiaomi",
+    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
+    "spec": "27\" screen",
+    "price": "R4 240",
+    "price_n": 4240,
+    "sku": "ELA6556EU",
+    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "qty": 55,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell UltraSharp U4924DW 49\" QHD IPS Curved USB-C Monitor",
-    "spec": "49\" screen",
-    "price": "R28 309",
-    "price_n": 28309,
-    "sku": "210-BGTX",
-    "handle": "dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
-    "url": "/products/dell-ultrasharp-u4924dw-49-qhd-ips-curved-usb-c-monitor",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BGTX_530a.png"
+    "brand": "Asus",
+    "title": "Asus ProArt 27\" QHD 1440p IPS 144Hz Monitor with USB Type-C 96W PD",
+    "spec": "27\" screen",
+    "price": "R9 108",
+    "price_n": 9108,
+    "sku": "PA278CGRV",
+    "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
+    "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
    }
   ],
   "multi": [
@@ -1338,7 +1338,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 29,
+    "qty": 24,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1501,7 +1501,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 199,
+    "qty": 216,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1877,7 +1877,7 @@
     "sku": "ATOM V350",
     "handle": "antec-atom-v350-non-modular-power-supply",
     "url": "/products/antec-atom-v350-non-modular-power-supply",
-    "qty": 199,
+    "qty": 223,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
@@ -1889,7 +1889,7 @@
     "sku": "CSK850 PRO",
     "handle": "antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
     "url": "/products/antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
-    "qty": 33,
+    "qty": 41,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/CSK850-PRO_wr_11.jpg"
    },
    {
@@ -1928,7 +1928,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 76,
+    "qty": 75,
     "sku": "BHR9664EU"
    },
    {
@@ -2172,27 +2172,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - White",
     "spec": "Mice",
     "price": "R374",
     "price_n": 374,
-    "sku": "BHR8850GL",
-    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
-    "qty": 108,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
+    "sku": "BHR8849GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-white",
+    "qty": 76,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8849GL_wr_01a.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect Bluetooth Wireless and Rechargeable Executive Mouse - Black",
-    "spec": "Mice",
+    "brand": "Keychron",
+    "title": "Keychron CHERRY MX2A Speed Silver RGB Switch Set",
+    "spec": "Keyboards",
     "price": "R729",
     "price_n": 729,
-    "sku": "900716",
-    "handle": "port-executive-wireless-black-mouse",
-    "url": "/products/port-executive-wireless-black-mouse",
-    "qty": 97,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/900716_Port-Connect-Wireless-Rechargeable-Executive-Bluetooth-Mouse_wr_05.jpg"
+    "sku": "G203",
+    "handle": "keychron-cherry-mx2a-speed-silver-rgb-switch-set",
+    "url": "/products/keychron-cherry-mx2a-speed-silver-rgb-switch-set",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/SILVER-7.jpg"
    },
    {
     "brand": "Keychron",
@@ -2369,7 +2369,7 @@
     "sku": "DS-2CE76D0T-EXIPF3.6MM",
     "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
     "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
-    "qty": 99,
+    "qty": 79,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
    },
    {
@@ -2381,7 +2381,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 406,
+    "qty": 386,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2419,7 +2419,7 @@
     "sku": "DS-2CE76D0T-EXIPF3.6MM",
     "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
     "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
-    "qty": 99,
+    "qty": 79,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
    },
    {
@@ -2431,7 +2431,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 406,
+    "qty": 386,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -2469,7 +2469,7 @@
     "sku": "DS-2CE76D0T-EXIPF3.6MM",
     "handle": "hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
     "url": "/products/hikvision-2mp-3-6mm-20m-ir-turret-analogue-camera",
-    "qty": 99,
+    "qty": 79,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE76D0T_EXIPF3.6MM_a4c9.jpg"
    },
    {
@@ -2481,7 +2481,7 @@
     "sku": "DS-2CE70DF0T-LPFS-2.8MM",
     "handle": "hikvision-2mp-colorvu-fixed-turret-analogue-camera",
     "url": "/products/hikvision-2mp-colorvu-fixed-turret-analogue-camera",
-    "qty": 406,
+    "qty": 386,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70DF0T_LPFS_2.8MM_1_cd82.png"
    },
    {
@@ -3139,6 +3139,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T13:01:21Z",
+ "generated": "2026-12-10T14:01:33Z",
  "v": 3
 }
