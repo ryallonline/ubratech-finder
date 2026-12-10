@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -532,16 +532,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "LG",
-    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
+    "brand": "Samsung",
+    "title": "Samsung Value G3 Flat 27in Monitor 144Hz 3Y warranty",
     "spec": "Monitors And Displays",
-    "price": "R2 364",
-    "price_n": 2364,
-    "sku": "27BF410B-B.AFBQ",
-    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
-    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
-    "qty": 39,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
+    "price": "R2 316",
+    "price_n": 2316,
+    "sku": "LS27HG314EAXXA",
+    "handle": "samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
+    "url": "/products/samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
     "brand": "Acer",
@@ -3129,6 +3129,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T05:01:28Z",
+ "generated": "2026-12-10T06:01:48Z",
  "v": 3
 }
