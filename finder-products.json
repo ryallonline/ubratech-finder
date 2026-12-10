@@ -33,7 +33,7 @@
     "sku": "HP.NBETB.004",
     "handle": "acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
     "url": "/products/acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
-    "qty": 29,
+    "qty": 31,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/HP_NBETB_004_Acer_Gadget_E10_ETBook_R3_156_Laptop_Ryz_wr_01.png"
    },
    {
@@ -125,28 +125,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
-    "spec": "1TB SSD",
-    "price": "R29 001",
-    "price_n": 29001,
-    "sku": "PV14255_KRK_501",
-    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 30,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "qty": 18,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -340,27 +340,27 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Tower Essential QVT1260: Desktop PC — Core i5 · 16GB · 1TB SSD (BTO006_QVT1260_EMEA)",
-    "spec": "Core i5 · 1TB SSD",
-    "price": "R28 862",
-    "price_n": 28862,
-    "sku": "BTO006_QVT1260_EMEA",
-    "handle": "dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
-    "url": "/products/dell-pro-tower-essential-qvt1260-desktop-pc-core-i5-16gb-1tb-ssd-bto006_qvt1260_emea",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO006_QVT1260_EMEA_default.jpg"
+    "title": "Dell Pro Micro QCM1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO107_QCM1250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R39 796",
+    "price_n": 39796,
+    "sku": "BTO107_QCM1250_EMEA",
+    "handle": "dell-pro-micro-qcm1250-desktop-pc-core-ultra-7-512gb-ssd-bto107_qcm1250_emea",
+    "url": "/products/dell-pro-micro-qcm1250-desktop-pc-core-ultra-7-512gb-ssd-bto107_qcm1250_emea",
+    "qty": 17,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCM1250_EMEA_default.png"
    },
    {
     "brand": "HP",
-    "title": "HP EliteStudio 8 G1i AI NT 23.8 in Ultra726553 Desktop PC — 64GB · 1TB SSD (D15HLET)",
+    "title": "HP EliteStudio 8 G1i Desktop PC — 64GB · 1TB SSD (D15H0ET)",
     "spec": "1TB SSD",
-    "price": "R65 014",
-    "price_n": 65014,
-    "sku": "D15HLET",
-    "handle": "hp-elitestudio-8-g1i-ai-nt-23-8-in-ultra726553-desktop-pc-64gb-1tb-ssd-d15hlet",
-    "url": "/products/hp-elitestudio-8-g1i-ai-nt-23-8-in-ultra726553-desktop-pc-64gb-1tb-ssd-d15hlet",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/D15HLET_default.jpg"
+    "price": "R71 020",
+    "price_n": 71020,
+    "sku": "D15H0ET",
+    "handle": "hp-elitestudio-8-g1i-desktop-pc-64gb-1tb-ssd-d15h0et",
+    "url": "/products/hp-elitestudio-8-g1i-desktop-pc-64gb-1tb-ssd-d15h0et",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D15H0ET_default.jpg"
    }
   ],
   "creator": []
@@ -679,16 +679,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
+    "brand": "LG",
+    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 384",
-    "price_n": 2384,
-    "sku": "210-BWPH",
-    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "qty": 72,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
+    "price": "R2 364",
+    "price_n": 2364,
+    "sku": "27BF410B-B.AFBQ",
+    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
+    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
+    "qty": 39,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1092,7 +1092,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 7,
+    "qty": 3,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1170,7 +1170,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 7,
+    "qty": 3,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1513,7 +1513,7 @@
     "sku": "RD-H889",
     "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
     "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 114,
+    "qty": 113,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
@@ -1569,15 +1569,15 @@
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
-    "spec": "16 ports",
-    "price": "R384",
-    "price_n": 384,
-    "sku": "TL-SF1016D",
-    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
-    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
-    "qty": 24,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
+    "title": "TP-Link 5 Port Gigabit Smart Switch",
+    "spec": "5 ports",
+    "price": "R326",
+    "price_n": 326,
+    "sku": "TL-SG105E",
+    "handle": "tp-link-5-port-gigabit-smart-switch",
+    "url": "/products/tp-link-5-port-gigabit-smart-switch",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SG105E_ef37.jpg"
    },
    {
     "brand": "Huawei",
@@ -1723,28 +1723,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "MSI",
-    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
+    "brand": "Patriot",
+    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
     "spec": "Storage",
-    "price": "R2 229",
-    "price_n": 2229,
-    "sku": "M461M2NVME500GB",
-    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
-    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 71,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
+    "price": "R2 265",
+    "price_n": 2265,
+    "sku": "PVP301TB28UDG",
+    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "Proline",
-    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
-    "spec": "Storage",
-    "price": "R5 344",
-    "price_n": 5344,
-    "sku": "SNV3SM3-1T0",
-    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "brand": "Seagate",
+    "title": "Seagate Ironwolf Pro 4TB 256MB 7200 RPM 3.5″ SATA HDD",
+    "spec": "3.5\" screen",
+    "price": "R5 319",
+    "price_n": 5319,
+    "sku": "ST4000NT001",
+    "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
+    "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
     "qty": 18,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1807,16 +1807,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
+    "brand": "GeIL",
+    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
     "spec": "Memory",
-    "price": "R5 036",
-    "price_n": 5036,
-    "sku": "PVSR432G360C8K",
-    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 159,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
+    "price": "R4 784",
+    "price_n": 4784,
+    "sku": "GP432GB3200C22SC",
+    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "qty": 60,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2099,28 +2099,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "ASRock",
-    "title": "ASRock DESKMINI Vesa Mount Kit",
-    "spec": "Accessories",
+    "brand": "Gizzu",
+    "title": "GIZZU Voltage Protector 16A",
+    "spec": "Power Adapter",
     "price": "R131",
     "price_n": 131,
-    "sku": "90-BXG2T0-A0XCR3W",
-    "handle": "asrock-deskmini-vesa-mount-kit",
-    "url": "/products/asrock-deskmini-vesa-mount-kit",
-    "qty": 5,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/90-BXG2T0-A0XCR3W_wr_01.jpg"
+    "sku": "GSP16A",
+    "handle": "gizzu-voltage-protector-16a",
+    "url": "/products/gizzu-voltage-protector-16a",
+    "qty": 203,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port 45W Universal AC Adapter (900096B-EU)",
-    "spec": "Cables And Adapters",
+    "brand": "Redragon",
+    "title": "Redragon HARROW Wireless X/D-input(Digital/Analog) PC Controller - Black",
+    "spec": "Accessories",
     "price": "R414",
     "price_n": 414,
-    "sku": "900096B-EU",
-    "handle": "port-45w-universal-ac-adapter-900096b-eu",
-    "url": "/products/port-45w-universal-ac-adapter-900096b-eu",
-    "qty": 90,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__2__35ed.png"
+    "sku": "RD-G808",
+    "handle": "redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
+    "url": "/products/redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
+    "qty": 127,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2018/03/Redragon_RD-G808_wr_01b.jpg"
    },
    {
     "brand": "HP",
@@ -2148,6 +2148,17 @@
     "sku": "920-008685"
    },
    {
+    "brand": "Logitech",
+    "title": "Logitech C920s Pro Full-HD Webcam",
+    "spec": "Sharp video for calls",
+    "price": "R1 657",
+    "handle": "logitech-c920s-pro-full-hd-usb-webcam",
+    "url": "https://ubratech.co.za/products/logitech-c920s-pro-full-hd-usb-webcam",
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/6/960_001252_9ebb.jpg",
+    "qty": 9,
+    "sku": "960-001252"
+   },
+   {
     "brand": "Redragon",
     "title": "Redragon BM-4049 1200DPI Wired Optical Mouse",
     "spec": "Mice",
@@ -2172,16 +2183,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
-    "spec": "Keyboards",
+    "brand": "Port",
+    "title": "Port Connect Bluetooth Wireless and Rechargeable Executive Mouse - Black",
+    "spec": "Mice",
     "price": "R729",
     "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "sku": "900716",
+    "handle": "port-executive-wireless-black-mouse",
+    "url": "/products/port-executive-wireless-black-mouse",
+    "qty": 97,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/900716_Port-Connect-Wireless-Rechargeable-Executive-Bluetooth-Mouse_wr_05.jpg"
    },
    {
     "brand": "Keychron",
@@ -2208,7 +2219,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 573,
+    "qty": 572,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2258,7 +2269,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 573,
+    "qty": 572,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2703,31 +2714,31 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada BE3600 Ceiling Mount Wi-Fi 7 Access Point",
-   "spec": "1×2.5G RJ45 Port, 688Mbps at 2.4 GHz + 4324 Mbps at 5 GHz, 802.3at PoE",
-   "price": "R2 056",
-   "price_n": 2056,
-   "uid": "UT-854B5586",
-   "pn": "EAP723",
-   "handle": "tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
-   "url": "/pages/tp-link-omada-be3600-ceiling-mount-wi-fi-7-access-point-tp-eap723",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise WiFi 7 In-Wall Indoor Access Point",
+   "spec": "3,6 Gbps, 2x2:2 2.4G/5G, 1x 2.5GbE PoE,175m coverage,256 clients, Embe",
+   "price": "R2 080",
+   "price_n": 2080,
+   "uid": "UT-CBAB3810",
+   "pn": "GWN7670WM",
+   "handle": "grandstream-enterprise-wifi-7-in-wall-indoor-access-point-gwn7670wm",
+   "url": "/pages/grandstream-enterprise-wifi-7-in-wall-indoor-access-point-gwn7670wm",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/6/9/5/7/16957.jpg",
+   "image": "https://miro.co.za/img/p/1/7/9/3/4/17934.jpg",
    "enquiry": true
   },
   {
-   "brand": "Grandstream",
-   "title": "Grandstream Enterprise Outdoor WiFi 7 Long Range Access Point",
-   "spec": "Outdoor Long-Range Dual-Band Wi-Fi 7 Access Point/Bridge, 2x2:2 2.4/5G",
-   "price": "R3 007",
-   "price_n": 3007,
-   "uid": "UT-897D4726",
-   "pn": "GS-GWN7670LR",
-   "handle": "grandstream-enterprise-outdoor-wifi-7-long-range-access-point-gwn7670lr",
-   "url": "/pages/grandstream-enterprise-outdoor-wifi-7-long-range-access-point-gwn7670lr",
+   "brand": "HPE Networking Instant On",
+   "title": "HPE Networking Instant On WiFi 5 Wave 2 Indoor Access Point",
+   "spec": "Dual band, 802.11ac Wave2, 2033Mbps, PoE excl, GbE uplink port, 4x4:4 ",
+   "price": "R2 971",
+   "price_n": 2971,
+   "uid": "UT-6C793D55",
+   "pn": "R2X06A",
+   "handle": "hpe-networking-instant-on-wifi-5-wave-2-indoor-access-point-ap15",
+   "url": "/pages/hpe-networking-instant-on-wifi-5-wave-2-indoor-access-point-ap15",
    "qty": 9,
-   "image": "https://miro.co.za/img/p/1/8/7/0/7/18707.jpg",
+   "image": "https://miro.co.za/img/p/1/0/7/2/6/10726.jpg",
    "enquiry": true
   },
   {
@@ -2776,17 +2787,17 @@
     "enquiry": true
    },
    {
-    "brand": "Ubiquiti",
-    "title": "Ubiquiti UniFi Gateway Max · UXG-Max",
-    "spec": "4 x 2.5 Gbe LAN, 1 x 2.5 Gbe WAN, USB Type-C PSU",
-    "price": "R4 650",
-    "price_n": 4650,
-    "uid": "UT-58814356",
-    "pn": "UXG-Max-EU",
-    "handle": "ubiquiti-unifi-gateway-max-uxg-max",
-    "url": "/pages/ubiquiti-unifi-gateway-max-uxg-max",
+    "brand": "MikroTik",
+    "title": "MikroTik Heavy Duty 7 Gigabit 1x2.5Gbps 1 SFP+ Router · MT-RB5009UG+S+IN",
+    "spec": "4x 1.4GHz CPU, 1GB RAM, RouterOS L5, 802.3af/at",
+    "price": "R4 439",
+    "price_n": 4439,
+    "uid": "UT-7966E2A8",
+    "pn": "RB5009UG+S+IN",
+    "handle": "mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
+    "url": "/pages/mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/7/1/4/6/17146.jpg",
+    "image": "https://miro.co.za/img/p/5/5/2/7/5527.jpg",
     "enquiry": true
    },
    {
@@ -2864,17 +2875,17 @@
     "enquiry": true
    },
    {
-    "brand": "TP-Link Omada",
-    "title": "TP-Link AX6000 Indoor WiFi 6 Ceiling Mount Access Point",
-    "spec": "1×2.5 Gigabit RJ45 Port, SPEED: 1148Mbps at  2.4 GHz + 4804 Mbps at 5 ",
-    "price": "R2 879",
-    "price_n": 2879,
-    "uid": "UT-347B6492",
-    "pn": "EAP683 UR",
-    "handle": "tp-link-ax6000-indoor-wifi-6-ceiling-mount-access-point-tp-eap683ur",
-    "url": "/pages/tp-link-ax6000-indoor-wifi-6-ceiling-mount-access-point-tp-eap683ur",
+    "brand": "HPE Networking Instant On",
+    "title": "HPE Networking Instant On WiFi 6 Indoor Access Point",
+    "spec": "Dual band, 802.11ax, 1774Mbps, PoE excl, GbE uplink port, 2X2:2 MU-MIM",
+    "price": "R2 522",
+    "price_n": 2522,
+    "uid": "UT-A00C11C3",
+    "pn": "R4W02A",
+    "handle": "hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
+    "url": "/pages/hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/6/9/8/5/16985.jpg",
+    "image": "https://miro.co.za/img/p/1/0/7/3/6/10736.jpg",
     "enquiry": true
    },
    {
@@ -3128,6 +3139,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T11:01:09Z",
+ "generated": "2026-12-10T12:01:17Z",
  "v": 3
 }
