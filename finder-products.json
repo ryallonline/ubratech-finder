@@ -327,28 +327,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 23,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "brand": "Dell",
+    "title": "Dell 14S DS14265 Desktop PC — Ryzen AI 7 · 16GB · 512GB SSD (DS14265-R7-16512GBHOM)",
+    "spec": "Ryzen AI 7 · 512GB SSD",
+    "price": "R27 977",
+    "price_n": 27977,
+    "sku": "DS14265-R7-16512GBHOM",
+    "handle": "dell-14s-ds14265-desktop-pc-ryzen-ai-7-16gb-512gb-ssd-ds14265-r7-16512gbhom",
+    "url": "/products/dell-14s-ds14265-desktop-pc-ryzen-ai-7-16gb-512gb-ssd-ds14265-r7-16512gbhom",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS14265-R7-16512GBHOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Micro QCM1250 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (BTO107_QCM1250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R39 796",
-    "price_n": 39796,
-    "sku": "BTO107_QCM1250_EMEA",
-    "handle": "dell-pro-micro-qcm1250-desktop-pc-core-ultra-7-512gb-ssd-bto107_qcm1250_emea",
-    "url": "/products/dell-pro-micro-qcm1250-desktop-pc-core-ultra-7-512gb-ssd-bto107_qcm1250_emea",
-    "qty": 17,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCM1250_EMEA_default.png"
+    "brand": "HP",
+    "title": "HP ProStudio 4 AiO G1i 24in Desktop PC — Core Ultra 5 · 24GB · 512GB SSD (D6PJ5ET)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R36 693",
+    "price_n": 36693,
+    "sku": "D6PJ5ET",
+    "handle": "hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
+    "url": "/products/hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D6PJ5ET_default.png"
    },
    {
     "brand": "HP",
@@ -723,7 +723,7 @@
     "sku": "ELA5585EU",
     "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
     "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
-    "qty": 47,
+    "qty": 46,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
    }
   ]
@@ -3176,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T16:01:38Z",
+ "generated": "2026-12-10T17:01:14Z",
  "v": 3
 }
