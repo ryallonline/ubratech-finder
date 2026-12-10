@@ -1957,27 +1957,27 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Air Purifier 4 Compact EU",
-    "spec": "Appliances",
-    "price": "R2 048",
-    "price_n": 2048,
-    "sku": "BHR5860EU",
-    "handle": "xiaomi-smart-air-purifier-4-compact-eu",
-    "url": "/products/xiaomi-smart-air-purifier-4-compact-eu",
-    "qty": 199,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/06/BHR5860EU_wr_01.jpg"
+    "title": "Xiaomi Smart Doorbell 3S",
+    "spec": "Smart Home",
+    "price": "R2 049",
+    "price_n": 2049,
+    "sku": "BHR7068GL",
+    "handle": "xiaomi-smart-doorbell-3s",
+    "url": "/products/xiaomi-smart-doorbell-3s",
+    "qty": 35,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/BHR7068GL_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Double Stack Air Fryer 12L",
+    "title": "Xiaomi Smart Air Purifier 4 Pro",
     "spec": "Appliances",
-    "price": "R4 658",
-    "price_n": 4658,
-    "sku": "BHR0883EU",
-    "handle": "xiaomi-smart-double-stack-air-fryer-12l",
-    "url": "/products/xiaomi-smart-double-stack-air-fryer-12l",
-    "qty": 20,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR0883EU_Xiaomi-Smart-Double-Stack-Air-Fryer-12L_wr_01a.jpg"
+    "price": "R6 235",
+    "price_n": 6235,
+    "sku": "BHR5056EU",
+    "handle": "xiaomi-smart-air-purifier-4-pro",
+    "url": "/products/xiaomi-smart-air-purifier-4-pro",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR5056EU_Xiaomi-Smart-Air-Purifier-4-Pro-White_wr_01a.jpg"
    }
   ],
   "audio": [
@@ -3128,6 +3128,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T10:56:28Z",
+ "generated": "2026-12-10T11:01:09Z",
  "v": 3
 }
