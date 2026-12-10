@@ -121,7 +121,7 @@
     "sku": "PV15250_RPLU_002_M_HOM",
     "handle": "dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
     "url": "/products/dell-pro-15-essential-pv15250-laptop-16gb-512gb-ssd-pv15250_rplu_002_m_hom",
-    "qty": 26,
+    "qty": 25,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
@@ -327,16 +327,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO104_QCT1250_EMEA_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Tower QCT1250 Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BTO107_QCT1250_EMEA)",
+    "brand": "HP",
+    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 283",
-    "price_n": 27283,
-    "sku": "BTO107_QCT1250_EMEA",
-    "handle": "dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "url": "/products/dell-pro-tower-qct1250-desktop-pc-core-ultra-5-512gb-ssd-bto107_qct1250_emea",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO107_QCT1250_EMEA_default.png"
+    "price": "R27 047",
+    "price_n": 27047,
+    "sku": "9H7N7ET",
+    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "qty": 13,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
     "brand": "Dell",
@@ -351,32 +351,19 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/BTO108_QCS1250_EMEA_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 32GB · 1TB SSD (PW516261-U7-321TB-5G)",
-    "spec": "Core Ultra 7 · 1TB SSD",
-    "price": "R72 632",
-    "price_n": 72632,
-    "sku": "PW516261-U7-321TB-5G",
-    "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
+    "brand": "HP",
+    "title": "HP EliteStudio 8 G1i AI NT 23.8 in Ultra726553 Desktop PC — 64GB · 1TB SSD (D15HLET)",
+    "spec": "1TB SSD",
+    "price": "R65 014",
+    "price_n": 65014,
+    "sku": "D15HLET",
+    "handle": "hp-elitestudio-8-g1i-ai-nt-23-8-in-ultra726553-desktop-pc-64gb-1tb-ssd-d15hlet",
+    "url": "/products/hp-elitestudio-8-g1i-ai-nt-23-8-in-ultra726553-desktop-pc-64gb-1tb-ssd-d15hlet",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D15HLET_default.jpg"
    }
   ],
-  "creator": [
-   {
-    "brand": "Dell",
-    "title": "Dell Pro Precision 5 16 PW516261 Desktop PC — Core Ultra 7 · 32GB · 1TB SSD (PW516261-U7-321TB-5G)",
-    "spec": "Core Ultra 7 · 1TB SSD",
-    "price": "R72 632",
-    "price_n": 72632,
-    "sku": "PW516261-U7-321TB-5G",
-    "handle": "dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "url": "/products/dell-pro-precision-5-16-pw516261-desktop-pc-core-ultra-7-32gb-1tb-ssd-pw516261-u7-321tb-5g",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PW516261-U7-321TB-5G_default.jpg"
-   }
-  ]
+  "creator": []
  },
  "gaming": {
   "entry": [
@@ -655,7 +642,7 @@
    },
    {
     "brand": "LG",
-    "title": "LG 34 Inch UltraWide WQHD 1800R Curved 120Hz Monitor",
+    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
     "spec": "34\" screen",
     "price": "R6 673",
     "price_n": 6673,
@@ -1188,16 +1175,16 @@
    },
    {
     "brand": "TP-Link Deco",
-    "title": "TP-Link Deco M4 AC1200 router Whole-Home Mesh System (3 Pack)",
-    "spec": "Wi-Fi router, MU-MIMO, Qualcomm CPU, 2 x Gb Ports, Beamforming, Alexa ",
-    "price": "R2 486",
-    "price_n": 2486,
-    "uid": "UT-013E3E85",
-    "pn": "DECO M4(3-Pack)",
-    "handle": "tp-link-deco-m4-ac1200-router-whole-home-mesh-system-3-pack",
-    "url": "/pages/tp-link-deco-m4-ac1200-router-whole-home-mesh-system-3-pack",
+    "title": "TP-Link Deco BE25 BE3600 Wi-Fi 7 Mesh (3-Pack)",
+    "spec": "4324 Mbps on 5 GHz + 688 Mbps on 2.4 GHz, 2 × 2.5 Gigabit Ports (WAN/L",
+    "price": "R5 773",
+    "price_n": 5773,
+    "uid": "UT-E2E36155",
+    "pn": "Deco BE25(3-pack)",
+    "handle": "tp-link-deco-be25-be3600-wi-fi-7-mesh-3-pack-tp-decobe25-3p",
+    "url": "/pages/tp-link-deco-be25-be3600-wi-fi-7-mesh-3-pack-tp-decobe25-3p",
     "qty": 9,
-    "image": "https://miro.co.za/img/p/1/5/6/0/1560.jpg",
+    "image": "https://miro.co.za/img/p/1/8/3/3/9/18339.jpg",
     "enquiry": true
    },
    {
@@ -1705,11 +1692,11 @@
     "brand": "Hiksemi",
     "title": "Hiksemi Wave 1TB PCIe Gen3 NVMe SSD",
     "spec": "M.2 2280 · big speed boost",
-    "price": "R3 298",
+    "price": "R2 899",
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 123,
+    "qty": 186,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -2157,7 +2144,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 30,
+    "qty": 31,
     "sku": "920-008685"
    },
    {
@@ -2295,7 +2282,7 @@
     "sku": "DS-2CD2T46G2H-4I-4MM",
     "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
     "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "qty": 179,
+    "qty": 164,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
@@ -2357,7 +2344,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 306,
+    "qty": 305,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -3129,6 +3116,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T07:01:04Z",
+ "generated": "2026-12-10T08:01:26Z",
  "v": 3
 }
