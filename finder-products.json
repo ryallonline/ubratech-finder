@@ -87,16 +87,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "brand": "HP",
+    "title": "HP ProBook 4 G1iR 14' Core-5 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Core 5 · 16GB RAM",
+    "price": "R20 222",
+    "price_n": 20222,
+    "sku": "C38KYAT",
+    "handle": "hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g1ir-14-core-5-16gb-512gb-win-11-pro-notebook",
+    "qty": 4,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/C/3/C38KYAT_6615.jpg"
    },
    {
     "brand": "HP",
@@ -1092,7 +1092,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 3,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1170,7 +1170,7 @@
     "sku": "DVB4480GL",
     "handle": "xiaomi-mesh-system-be3600-pro-3-pack",
     "url": "/products/xiaomi-mesh-system-be3600-pro-3-pack",
-    "qty": 3,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4480GL_Xiaomi-BE3600-Pro-Dual-Band-Mesh-Router-3-Pack_hr01a.jpeg"
    },
    {
@@ -1350,7 +1350,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 182,
+    "qty": 173,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1518,15 +1518,15 @@
    },
    {
     "brand": "Logitech",
-    "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
+    "title": "Logitech Z207 Bluetooth Speakers Black. Dual Bluetooth support,…",
     "spec": "Headsets",
-    "price": "R1 423",
-    "price_n": 1423,
-    "sku": "981-001407",
-    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "qty": 21,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
+    "price": "R1 466",
+    "price_n": 1466,
+    "sku": "980-001295",
+    "handle": "logitech-z207-bluetooth-speakers-black-dual-bluetooth-support",
+    "url": "/products/logitech-z207-bluetooth-speakers-black-dual-bluetooth-support",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/980-001295_default.jpg"
    },
    {
     "brand": "HP",
@@ -1957,15 +1957,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Doorbell 3S",
-    "spec": "Smart Home",
-    "price": "R2 049",
-    "price_n": 2049,
-    "sku": "BHR7068GL",
-    "handle": "xiaomi-smart-doorbell-3s",
-    "url": "/products/xiaomi-smart-doorbell-3s",
-    "qty": 35,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/BHR7068GL_wr_01a.jpg"
+    "title": "Xiaomi Smart Graphene Heater",
+    "spec": "Appliances",
+    "price": "R2 137",
+    "price_n": 2137,
+    "sku": "BHR084SEU",
+    "handle": "xiaomi-smart-graphene-heater",
+    "url": "/products/xiaomi-smart-graphene-heater",
+    "qty": 107,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR084SEU_Xiaomi-Smart-Graphene-Heater_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2000,7 +2000,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 156,
+    "qty": 155,
     "sku": "QBH4261GL"
    },
    {
@@ -2039,16 +2039,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "HP",
-    "title": "HP HyperX Cloud Stinger 3 Wired Gaming Headset Black",
-    "spec": "Headsets",
-    "price": "R1 081",
-    "price_n": 1081,
-    "sku": "BS1T5AA",
-    "handle": "hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
-    "url": "/products/hp-hyperx-cloud-stinger-3-wired-gaming-headset-black",
-    "qty": 20,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/S/BS1T5AA_5dbd.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Redmi Headphones Neo ANC Wireless Over-Ears - White",
+    "spec": "Tv And Audio",
+    "price": "R1 213",
+    "price_n": 1213,
+    "sku": "BHR08W2GL",
+    "handle": "xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
+    "url": "/products/xiaomi-redmi-headphones-neo-anc-wireless-over-ears-white",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/BHR08W2GL_Redmi-Headphones-Neo-ANC-Wireless-Over-Ears-White_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -2099,28 +2099,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "GIZZU Voltage Protector 16A",
-    "spec": "Power Adapter",
+    "brand": "ASRock",
+    "title": "ASRock DESKMINI Vesa Mount Kit",
+    "spec": "Accessories",
     "price": "R131",
     "price_n": 131,
-    "sku": "GSP16A",
-    "handle": "gizzu-voltage-protector-16a",
-    "url": "/products/gizzu-voltage-protector-16a",
-    "qty": 203,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/GSP16A_wr_01a.jpg"
+    "sku": "90-BXG2T0-A0XCR3W",
+    "handle": "asrock-deskmini-vesa-mount-kit",
+    "url": "/products/asrock-deskmini-vesa-mount-kit",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/90-BXG2T0-A0XCR3W_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon HARROW Wireless X/D-input(Digital/Analog) PC Controller - Black",
-    "spec": "Accessories",
+    "brand": "Port",
+    "title": "Port 45W Universal AC Adapter (900096B-EU)",
+    "spec": "Cables And Adapters",
     "price": "R414",
     "price_n": 414,
-    "sku": "RD-G808",
-    "handle": "redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
-    "url": "/products/redragon-harrow-wireless-x-d-input-digital-analog-pc-controller-black",
-    "qty": 127,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2018/03/Redragon_RD-G808_wr_01b.jpg"
+    "sku": "900096B-EU",
+    "handle": "port-45w-universal-ac-adapter-900096b-eu",
+    "url": "/products/port-45w-universal-ac-adapter-900096b-eu",
+    "qty": 90,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__2__35ed.png"
    },
    {
     "brand": "HP",
@@ -2171,16 +2171,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon K617 FIZZ 60% Wired RGB Gaming Keyboard - Black",
-    "spec": "Keyboards",
-    "price": "R375",
-    "price_n": 375,
-    "sku": "RD-K617-RGB",
-    "handle": "redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "qty": 100,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Dual-mode Wireless Silent Mouse 2 - Black",
+    "spec": "Mice",
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR8850GL",
+    "handle": "xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "url": "/products/xiaomi-dual-mode-wireless-silent-mouse-2-black",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/Xiaomi_BHR8850GL_wr_01a.jpg"
    },
    {
     "brand": "Port",
@@ -2567,7 +2567,7 @@
     "sku": "BHR089AEU",
     "handle": "xiaomi-smart-camera-c500",
     "url": "/products/xiaomi-smart-camera-c500",
-    "qty": 14,
+    "qty": 10,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR089AEU_Xiaomi-Smart-Camera-C500_wr_01a.jpg"
    },
    {
@@ -3139,6 +3139,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T12:01:17Z",
+ "generated": "2026-12-10T13:01:21Z",
  "v": 3
 }
