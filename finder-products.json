@@ -636,7 +636,7 @@
     "price": "R2 014",
     "handle": "acer-24-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-24-ips-fhd-120hz-monitor-3yr",
-    "qty": 28,
+    "qty": 14,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.QE1EE.G08_default.png",
     "sku": "UM.QE1EE.G08"
    },
@@ -837,7 +837,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 17,
+    "qty": 13,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -3176,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T15:01:19Z",
+ "generated": "2026-12-10T16:01:38Z",
  "v": 3
 }
