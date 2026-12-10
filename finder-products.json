@@ -138,15 +138,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 12,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -278,15 +278,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R16 753",
-    "price_n": 16753,
-    "sku": "PCB_SCOUT_05",
-    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+    "title": "PCBuilder Intel i5-12400 OFFICE MASTER Core Windows 11 Pro Desktop PC",
+    "spec": "Desktops",
+    "price": "R15 078",
+    "price_n": 15078,
+    "sku": "PCB_OFFICE_I516G-V3",
+    "handle": "pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "url": "/products/pcbuilder-intel-i5-12400-office-master-core-windows-11-pro-desktop-pc",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/PCB_OFFICE_I516G-V3_wr_01e.jpg"
    },
    {
     "brand": "Lenovo",
@@ -381,15 +381,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
+    "title": "PCBuilder Ryzen 5 5600GT DEFENDER Windows 11 Gaming PC",
     "spec": "Ryzen 5",
-    "price": "R16 753",
-    "price_n": 16753,
-    "sku": "PCB_SCOUT_05",
-    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+    "price": "R12 809",
+    "price_n": 12809,
+    "sku": "PCB_DEFENDER_05",
+    "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "qty": 13,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
     "brand": "Asus",
@@ -430,16 +430,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZ9EA_00P_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus TUF Gaming F16 FX608JMI Laptop — Core i7 · 8GB · 1TB SSD · RTX 5060",
-    "spec": "Core i7 · 1TB SSD",
-    "price": "R36 517",
-    "price_n": 36517,
-    "sku": "FX608JMI-I71610G0W",
-    "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "qty": 13,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
+    "brand": "Dell",
+    "title": "Dell Alienware 15 Aurora 15.3\" Core-7 16GB 512GB Win 11 Home Notebook",
+    "spec": "Core 7 · 15.3\" screen · 16GB RAM",
+    "price": "R37 955",
+    "price_n": 37955,
+    "sku": "DA15260_MASTER_CTO",
+    "handle": "dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
+    "url": "/products/dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
+    "qty": 8,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__16__1e12.png"
    },
    {
     "brand": "Asus",
@@ -481,6 +481,18 @@
    },
    {
     "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5600GT DEFENDER Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R12 809",
+    "price_n": 12809,
+    "sku": "PCB_DEFENDER_05",
+    "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "qty": 13,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
+   },
+   {
+    "brand": "PCBuilder",
     "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
     "spec": "Ryzen 5",
     "price": "R16 753",
@@ -519,28 +531,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
+    "brand": "Samsung",
+    "title": "Samsung Value G3 Flat 27in Monitor 144Hz 3Y warranty",
     "spec": "Monitors And Displays",
-    "price": "R2 263",
-    "price_n": 2263,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 127,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
+    "price": "R2 316",
+    "price_n": 2316,
+    "sku": "LS27HG314EAXXA",
+    "handle": "samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
+    "url": "/products/samsung-value-g3-flat-27in-monitor-144hz-3y-warranty",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS27HG314EAXXA_default.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "brand": "Acer",
+    "title": "Acer Nitro VG270 27\" IPS FHD 1MS 240HZ Gaming Monitor 3Yr",
+    "spec": "27\" screen",
+    "price": "R3 273",
+    "price_n": 3273,
+    "sku": "UM.HV0EE.W01",
+    "handle": "acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "url": "/products/acer-nitro-vg270-27-ips-fhd-1ms-240hz-gaming-monitor-3yr",
+    "qty": 20,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.HV0EE.W01_default.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -838,7 +850,7 @@
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 71,
+    "qty": 70,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -994,16 +1006,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
-    "brand": "Mercusys",
-    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
-    "spec": "Networking And Wireless",
-    "price": "R1 637",
-    "price_n": 1637,
-    "sku": "HALO-H80X-2-PACK",
-    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 61,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
+    "brand": "Xiaomi",
+    "title": "Xiaomi AC1200 Whole Home Mesh Wi-Fi System (DVB4451GL)",
+    "spec": "Router",
+    "price": "R1 522",
+    "price_n": 1522,
+    "sku": "DVB4451GL",
+    "handle": "xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "url": "/products/xiaomi-ac1200-whole-home-mesh-wi-fi-system-dvb4451gl",
+    "qty": 96,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/DVB4451GL_wr_01.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1230,30 +1242,55 @@
    },
    {
     "brand": "HP",
-    "title": "HP 410A Magenta LaserJet M452/MFP M477",
+    "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
     "spec": "Printers",
-    "price": "R2 947",
-    "price_n": 2947,
-    "sku": "CF413A",
-    "handle": "hp-410a-magenta-laserjet-m452-mfp-m477",
-    "url": "/products/hp-410a-magenta-laserjet-m452-mfp-m477",
+    "price": "R2 958",
+    "price_n": 2958,
+    "sku": "4A8D4A",
+    "handle": "hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
    },
    {
     "brand": "HP",
-    "title": "HP LaserJet Pro M501dn 5 15 Users Printer (J8H61A)",
+    "title": "HP OfficeJet Mobile 202 Wireless Printer (N4K99C)",
     "spec": "Printers",
-    "price": "R8 611",
-    "price_n": 8611,
-    "sku": "J8H61A",
-    "handle": "hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
-    "url": "/products/hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
-    "qty": 46,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/J8H61A_default.jpg"
+    "price": "R6 182",
+    "price_n": 6182,
+    "sku": "N4K99C",
+    "handle": "hp-officejet-mobile-202-wireless-printer-n4k99c",
+    "url": "/products/hp-officejet-mobile-202-wireless-printer-n4k99c",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/N4K99C_default.jpg"
    }
   ],
-  "photo": [],
+  "photo": [
+   {
+    "brand": "HP",
+    "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
+    "spec": "Printers",
+    "price": "R2 958",
+    "price_n": 2958,
+    "sku": "4A8D4A",
+    "handle": "hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
+   },
+   {
+    "brand": "HP",
+    "title": "HP Smart Tank 530 Wireless Wireless All-in-One Printer (4SB24A)",
+    "spec": "Printers",
+    "price": "R5 119",
+    "price_n": 5119,
+    "sku": "4SB24A",
+    "handle": "hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
+    "url": "/products/hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
+    "qty": 22,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/4SB24A_default.jpg"
+   }
+  ],
   "volume": [
    {
     "brand": "HP",
@@ -2099,28 +2136,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "ASRock",
-    "title": "ASRock DESKMINI Vesa Mount Kit",
-    "spec": "Accessories",
-    "price": "R131",
-    "price_n": 131,
-    "sku": "90-BXG2T0-A0XCR3W",
-    "handle": "asrock-deskmini-vesa-mount-kit",
-    "url": "/products/asrock-deskmini-vesa-mount-kit",
-    "qty": 5,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/90-BXG2T0-A0XCR3W_wr_01.jpg"
+    "brand": "Ugreen",
+    "title": "UGREEN HD104-10109 HDMI 4K Cable Male to Male Black 5m - Black",
+    "spec": "Cables And Adapters",
+    "price": "R130",
+    "price_n": 130,
+    "sku": "HD104-10109",
+    "handle": "ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "url": "/products/ugreen-hd104-10109-hdmi-4k-cable-male-to-male-black-5m-black",
+    "qty": 110,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port 45W Universal AC Adapter (900096B-EU)",
+    "brand": "Dell",
+    "title": "Dell 65W 4.5MM AC Adapter",
     "spec": "Cables And Adapters",
-    "price": "R414",
-    "price_n": 414,
-    "sku": "900096B-EU",
-    "handle": "port-45w-universal-ac-adapter-900096b-eu",
-    "url": "/products/port-45w-universal-ac-adapter-900096b-eu",
-    "qty": 90,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__2__35ed.png"
+    "price": "R411",
+    "price_n": 411,
+    "sku": "450-ALOF",
+    "handle": "dell-65w-4-5mm-ac-adapter",
+    "url": "/products/dell-65w-4-5mm-ac-adapter",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/450-ALOF_default.jpg"
    },
    {
     "brand": "HP",
@@ -3128,7 +3165,7 @@
      "sku": "5E900UI",
      "handle": "eaton-5e-900va-gen2-usb-iec-ups",
      "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-     "qty": 71,
+     "qty": 70,
      "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png",
      "role": "Backup power",
      "note": "Covers short power cuts. Not sized for load shedding",
@@ -3139,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-10T14:01:33Z",
+ "generated": "2026-12-10T15:01:19Z",
  "v": 3
 }
