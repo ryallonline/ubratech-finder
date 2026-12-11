@@ -136,16 +136,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
-    "spec": "1TB SSD",
-    "price": "R29 001",
-    "price_n": 29001,
-    "sku": "PV14255_KRK_501",
-    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 30,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
+    "brand": "HP",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 16GB · 512GB SSD (DS5H9ET)",
+    "spec": "Core 5 · 512GB SSD",
+    "price": "R29 364",
+    "price_n": 29364,
+    "sku": "DS5H9ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-16gb-512gb-ssd-ds5h9et",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5H9ET_default.png"
    },
    {
     "brand": "Dell",
@@ -251,15 +251,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R9 852",
-    "price_n": 9852,
-    "sku": "PCB_BASE_01",
-    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+    "title": "PCBuilder CUBE Intel i5-1235U 8GB DDR4 512GB Windows 11 Home Mini PC",
+    "spec": "8GB RAM",
+    "price": "R9 859",
+    "price_n": 9859,
+    "sku": "PCB_CUBE_I58G_HOME_V2",
+    "handle": "pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "url": "/products/pcbuilder-cube-intel-i5-1235u-8gb-ddr4-512gb-windows-11-home-mini-pc",
+    "qty": 26,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_CUBE_I58G_HOME_V2_PCBuilder-CUBE-Intel-i5-1235U-8GB-DDR4-512GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -382,8 +382,8 @@
     "brand": "PCBuilder",
     "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
     "spec": "Ryzen 5",
-    "price": "R9 852",
-    "price_n": 9852,
+    "price": "R10 842",
+    "price_n": 10842,
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
@@ -482,8 +482,8 @@
     "brand": "PCBuilder",
     "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
     "spec": "Ryzen 5",
-    "price": "R9 852",
-    "price_n": 9852,
+    "price": "R10 842",
+    "price_n": 10842,
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
@@ -1091,7 +1091,7 @@
     "sku": "DVB4484GL",
     "handle": "xiaomi-mesh-system-ac1200-3-pack",
     "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 66,
+    "qty": 63,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
@@ -1157,7 +1157,7 @@
     "sku": "DVB4484GL",
     "handle": "xiaomi-mesh-system-ac1200-3-pack",
     "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 66,
+    "qty": 63,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
@@ -1486,7 +1486,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 33,
+    "qty": 31,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1498,7 +1498,7 @@
     "sku": "CR113-20291",
     "handle": "ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
-    "qty": 156,
+    "qty": 148,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20291_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB-5Gbps-Data-Transfer-%E2%80%93-1m_wr_01.jpg"
    },
    {
@@ -2197,16 +2197,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon K617 FIZZ 60% Wired RGB Gaming Keyboard - Black",
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
     "spec": "Keyboards",
-    "price": "R375",
-    "price_n": 375,
-    "sku": "RD-K617-RGB",
-    "handle": "redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "qty": 100,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
+    "price": "R371",
+    "price_n": 371,
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 238,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2257,7 +2257,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 434,
+    "qty": 428,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -2705,7 +2705,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 591,
+    "qty": 590,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-11T13:02:21Z",
+ "generated": "2026-12-11T14:02:18Z",
  "v": 3
 }
