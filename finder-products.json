@@ -183,7 +183,7 @@
     "sku": "FX608JMI-I71610G0W",
     "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
     "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "qty": 13,
+    "qty": 12,
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
    },
    {
@@ -600,7 +600,7 @@
     "sku": "210-BVWB",
     "handle": "dell-alienware-27-qhd-monitor-210-bvwb",
     "url": "/products/dell-alienware-27-qhd-monitor-210-bvwb",
-    "qty": 9,
+    "qty": 8,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BVWB_default.jpg"
    },
    {
@@ -1312,7 +1312,7 @@
     "sku": "J8H61A",
     "handle": "hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
     "url": "/products/hp-laserjet-pro-m501dn-5-15-users-printer-j8h61a",
-    "qty": 46,
+    "qty": 47,
     "image": "https://s3.amazonaws.com/tarsus.co.za/J8H61A_default.jpg"
    },
    {
@@ -1595,26 +1595,15 @@
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link 8-Port Desktop Switch",
-    "spec": "More wired ports",
-    "price": "R146",
-    "handle": "tp-link-8-port-desktop-switch",
-    "url": "https://ubratech.co.za/products/tp-link-8-port-desktop-switch",
-    "qty": 21,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1008D_2687.jpg",
-    "sku": "TL-SF1008D"
-   },
-   {
-    "brand": "TP-Link",
-    "title": "TP-Link 5 Port Gigabit Smart Switch",
-    "spec": "5 ports",
-    "price": "R326",
-    "price_n": 326,
-    "sku": "TL-SG105E",
-    "handle": "tp-link-5-port-gigabit-smart-switch",
-    "url": "/products/tp-link-5-port-gigabit-smart-switch",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SG105E_ef37.jpg"
+    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
+    "spec": "16 ports",
+    "price": "R384",
+    "price_n": 384,
+    "sku": "TL-SF1016D",
+    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
+    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
+    "qty": 24,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
    },
    {
     "brand": "Huawei",
@@ -2148,16 +2137,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell 65W 4.5MM AC Adapter",
-    "spec": "Cables And Adapters",
-    "price": "R411",
-    "price_n": 411,
-    "sku": "450-ALOF",
-    "handle": "dell-65w-4-5mm-ac-adapter",
-    "url": "/products/dell-65w-4-5mm-ac-adapter",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/450-ALOF_default.jpg"
+    "brand": "Winx",
+    "title": "WINX POWER Max 65W GaN Wall Charger",
+    "spec": "Power Adapter",
+    "price": "R409",
+    "price_n": 409,
+    "sku": "WX-WC108",
+    "handle": "winx-power-max-65w-gan-wall-charger",
+    "url": "/products/winx-power-max-65w-gan-wall-charger",
+    "qty": 221,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/WX-WC108_WINX-POWER-Max-65W-GaN-Wall-Charger-Black_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2181,7 +2170,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 31,
+    "qty": 29,
     "sku": "920-008685"
    },
    {
@@ -3176,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-11T07:02:34Z",
+ "generated": "2026-12-11T08:02:21Z",
  "v": 3
 }
