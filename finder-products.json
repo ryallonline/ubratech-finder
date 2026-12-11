@@ -69,7 +69,7 @@
     "price": "R13 852",
     "handle": "lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
     "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg",
     "sku": "83GW006CZA"
    },
@@ -411,7 +411,7 @@
     "sku": "FA506NCG-78512B0W",
     "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
     "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
-    "qty": 12,
+    "qty": 14,
     "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
    },
    {
@@ -1235,7 +1235,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 55,
+    "qty": 54,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1310,7 +1310,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 55,
+    "qty": 54,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1828,7 +1828,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 80,
+    "qty": 74,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -2148,16 +2148,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/hd-104-10106-wr-01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX POWER Max 65W GaN Wall Charger",
-    "spec": "Power Adapter",
-    "price": "R409",
-    "price_n": 409,
-    "sku": "WX-WC108",
-    "handle": "winx-power-max-65w-gan-wall-charger",
-    "url": "/products/winx-power-max-65w-gan-wall-charger",
-    "qty": 221,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/WX-WC108_WINX-POWER-Max-65W-GaN-Wall-Charger-Black_wr_01.jpg"
+    "brand": "Dell",
+    "title": "Dell 65W 4.5MM AC Adapter",
+    "spec": "Cables And Adapters",
+    "price": "R411",
+    "price_n": 411,
+    "sku": "450-ALOF",
+    "handle": "dell-65w-4-5mm-ac-adapter",
+    "url": "/products/dell-65w-4-5mm-ac-adapter",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/450-ALOF_default.jpg"
    },
    {
     "brand": "HP",
@@ -2568,7 +2568,7 @@
     "sku": "DS-2CV2Q21G1-IDW-4",
     "handle": "hikvision-network-pt-security-camera-4mm-lens-2mp",
     "url": "/products/hikvision-network-pt-security-camera-4mm-lens-2mp",
-    "qty": 154,
+    "qty": 153,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2Q21G1-IDW-wr-01.jpg"
    },
    {
@@ -3176,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-11T11:02:32Z",
+ "generated": "2026-12-11T11:51:26Z",
  "v": 3
 }
