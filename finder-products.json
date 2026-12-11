@@ -33,7 +33,7 @@
     "sku": "HP.NBETB.004",
     "handle": "acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
     "url": "/products/acer-gadget-e10-etbook-15-6-laptop-laptop-ryzen-5-8gb-256gb-ssd",
-    "qty": 31,
+    "qty": 20,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/HP_NBETB_004_Acer_Gadget_E10_ETBook_R3_156_Laptop_Ryz_wr_01.png"
    },
    {
@@ -63,6 +63,17 @@
   ],
   "mid": [
    {
+    "brand": "Lenovo",
+    "title": "Lenovo V15 Laptop — Core i3 · 256GB SSD",
+    "spec": "Core i3 · 256GB SSD",
+    "price": "R13 852",
+    "handle": "lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
+    "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg",
+    "sku": "83GW006CZA"
+   },
+   {
     "brand": "Asus",
     "title": "Asus VivoBook 15 X1504VAP 15.6\" Core 5-120U 8GB 512GB Win 11 Home Notebook - Quiet Blue",
     "spec": "Core 5 · 15.6\" screen · 8GB RAM",
@@ -88,15 +99,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "title": "Dell Pro 15 Essential 15.6\" Core-i5 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Core i5 · 15.6\" screen · 16GB RAM",
+    "price": "R19 472",
+    "price_n": 19472,
+    "sku": "PV15250_RPLU_005_P8L",
+    "handle": "dell-pro-15-essential-15-6-core-i5-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/dell-pro-15-essential-15-6-core-i5-16gb-512gb-win-11-pro-notebook",
+    "qty": 128,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/P/V/PV15250_RPLU_005_P8L_5d6f.jpg"
    },
    {
     "brand": "HP",
@@ -388,7 +399,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 13,
+    "qty": 23,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -488,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 13,
+    "qty": 23,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -592,16 +603,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/PA248CNV_Asus-ProArt-Display-PA248CNV-24.1-inch-WUXGA-IPS-75Hz-Monitor-Black_wr_01.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 27 QHD Monitor (210-BVWB)",
-    "spec": "Monitors And Displays",
-    "price": "R8 897",
-    "price_n": 8897,
-    "sku": "210-BVWB",
-    "handle": "dell-alienware-27-qhd-monitor-210-bvwb",
-    "url": "/products/dell-alienware-27-qhd-monitor-210-bvwb",
-    "qty": 8,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BVWB_default.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi G Pro 27i 27\" 2K 1440p Mini LED IPS Gaming Monitor (180Hz, 1ms)",
+    "spec": "27\" screen",
+    "price": "R8 570",
+    "price_n": 8570,
+    "sku": "ELA5585EU",
+    "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "qty": 45,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
    },
    {
     "brand": "Dell",
@@ -624,7 +635,7 @@
     "sku": "PA32QCV",
     "handle": "asus-proart-ips-32-6k-60hz-monitor-with-usb-type-c-96w-pd",
     "url": "/products/asus-proart-ips-32-6k-60hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 9,
+    "qty": 8,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA32QCV_Asus_ProArt_IPS_32_6K_60Hz_Monitor_with__wr_02.jpg"
    }
   ],
@@ -661,7 +672,7 @@
     "sku": "ELA6556EU",
     "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
     "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 55,
+    "qty": 54,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
@@ -723,7 +734,7 @@
     "sku": "ELA5585EU",
     "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
     "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
-    "qty": 46,
+    "qty": 45,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
    }
   ]
@@ -1387,7 +1398,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 173,
+    "qty": 161,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1475,7 +1486,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 34,
+    "qty": 33,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1614,7 +1625,7 @@
     "sku": "98012201",
     "handle": "huawei-s310-24p4s-24-ports-poe-switch",
     "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
-    "qty": 169,
+    "qty": 165,
     "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
    },
    {
@@ -1626,7 +1637,7 @@
     "sku": "98012384",
     "handle": "huawei-s310-48p4s-ekit-48-port-poe-switch",
     "url": "/products/huawei-s310-48p4s-ekit-48-port-poe-switch",
-    "qty": 107,
+    "qty": 104,
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/8/98012383_1_12a1.png"
    },
    {
@@ -1757,7 +1768,7 @@
     "sku": "M461M2NVME500GB",
     "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
     "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 71,
+    "qty": 70,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
@@ -1821,16 +1832,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Hiker 8GB DDR5 4800MHz Desktop Memory",
+    "brand": "Patriot",
+    "title": "Patriot Vipersteel 16GB 3600MHz DDR4 Desktop Gaming Memory RGB",
     "spec": "Memory",
-    "price": "R2 788",
-    "price_n": 2788,
-    "sku": "HSC508U48Z1-8G",
-    "handle": "hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
-    "url": "/products/hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
-    "qty": 181,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
+    "price": "R2 769",
+    "price_n": 2769,
+    "sku": "PVSR416G360C0",
+    "handle": "patriot-vipersteel-16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "url": "/products/patriot-vipersteel-16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "qty": 112,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/PVSR416G360C0_wr_-3.jpg"
    },
    {
     "brand": "GeIL",
@@ -1908,27 +1919,27 @@
    },
    {
     "brand": "Antec",
-    "title": "Antec CSK 850W Pro PCle5.1 Gen5 80 Plus Bronze Semi-Modular Power Supply",
+    "title": "Antec Atom G750 Semi-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R1 301",
-    "price_n": 1301,
-    "sku": "CSK850 PRO",
-    "handle": "antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
-    "url": "/products/antec-csk-850w-pro-pcle5-1-gen5-80-plus-bronze-semi-modular-power-supply",
-    "qty": 41,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/CSK850-PRO_wr_11.jpg"
+    "price": "R1 114",
+    "price_n": 1114,
+    "sku": "ATOM G750",
+    "handle": "antec-atom-g750-semi-modular-power-supply",
+    "url": "/products/antec-atom-g750-semi-modular-power-supply",
+    "qty": 103,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
    },
    {
-    "brand": "FSP",
-    "title": "FSP Dagger Pro ATX3.0 (PCIe 5.0) 850w Fully Modular PSU",
+    "brand": "Asus",
+    "title": "ASUS TUF Gaming 1200W Gold PSU",
     "spec": "Power Supplies",
-    "price": "R3 532",
-    "price_n": 3532,
-    "sku": "SDA2-850GEN5",
-    "handle": "fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
-    "url": "/products/fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/03/SDA2-750GEN5_wr_01.jpg"
+    "price": "R3 537",
+    "price_n": 3537,
+    "sku": "TUF-GAMING-1200G",
+    "handle": "asus-tuf-gaming-1200w-gold-psu",
+    "url": "/products/asus-tuf-gaming-1200w-gold-psu",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/TUF-GAMING-1200G-WR-01.jpg"
    },
    {
     "brand": "Asus",
@@ -2026,7 +2037,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 155,
+    "qty": 154,
     "sku": "QBH4261GL"
    },
    {
@@ -2037,7 +2048,7 @@
     "handle": "winx-call-elite-ai-noise-cancelling-wireless-headset",
     "url": "https://ubratech.co.za/products/winx-call-elite-ai-noise-cancelling-wireless-headset",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/WX-HS114_WINX-CALL-Elite-AI-Noise-Cancelling-Wireless-Headset-Black_wr_01a.jpg",
-    "qty": 283,
+    "qty": 282,
     "sku": "WX-HS114"
    },
    {
@@ -2133,7 +2144,7 @@
     "sku": "GCPCDP18",
     "handle": "gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
     "url": "/products/gizzu-4k-type-c-to-displayport-cable-1-8m-poly",
-    "qty": 107,
+    "qty": 96,
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/GCPCDP18_wr_01.jpg"
    },
    {
@@ -2245,7 +2256,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 572,
+    "qty": 570,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2295,7 +2306,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 572,
+    "qty": 570,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2705,7 +2716,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 602,
+    "qty": 601,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3165,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-11T08:02:21Z",
+ "generated": "2026-12-11T09:03:04Z",
  "v": 3
 }
