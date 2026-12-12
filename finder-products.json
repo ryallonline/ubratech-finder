@@ -2125,16 +2125,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect Desktop Cable Manager for Mouse and Keyboard",
-    "spec": "Accessories",
-    "price": "R136",
-    "price_n": 136,
-    "sku": "901243",
-    "handle": "port-connect-desktop-cable-manager-for-mouse-and-keyboard",
-    "url": "/products/port-connect-desktop-cable-manager-for-mouse-and-keyboard",
-    "qty": 30,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/901243_Port-Connect-Desktop-Cable-Manager-Black_wr_01a.jpg"
+    "brand": "Ugreen",
+    "title": "UGREEN DisplayPort Male to VGA Female Converter",
+    "spec": "Cables And Adapters",
+    "price": "R139",
+    "price_n": 139,
+    "sku": "DP109-20415",
+    "handle": "ugreen-displayport-male-to-vga-female-converter",
+    "url": "/products/ugreen-displayport-male-to-vga-female-converter",
+    "qty": 153,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
    },
    {
     "brand": "Targus",
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-12T13:01:39Z",
+ "generated": "2026-12-12T14:01:22Z",
  "v": 3
 }
