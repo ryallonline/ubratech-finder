@@ -2054,15 +2054,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN HiTune Max 5C Hybrid ANC Headphones – Black",
+    "title": "UGREEN HiTune Max 5C Hybrid ANC Headphones–White",
     "spec": "Tv And Audio",
     "price": "R579",
     "price_n": 579,
-    "sku": "HP203-35757",
-    "handle": "ugreen-hitune-max-5c-hybrid-anc-headphones-black",
-    "url": "/products/ugreen-hitune-max-5c-hybrid-anc-headphones-black",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/6941876237579_HP203-35757.jpeg"
+    "sku": "HP203-35758",
+    "handle": "ugreen-hitune-max-5c-hybrid-anc-headphones-white",
+    "url": "/products/ugreen-hitune-max-5c-hybrid-anc-headphones-white",
+    "qty": 62,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/HP203-35758.jpg"
    },
    {
     "brand": "Dell",
@@ -2137,16 +2137,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C 4 Port Hub AL Case, Turn one USB-C Port into 4 USB-A…",
-    "spec": "4 ports",
-    "price": "R414",
-    "price_n": 414,
-    "sku": "ACH226EU",
-    "handle": "targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
-    "url": "/products/targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
-    "qty": 19,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/ACH226EU_default.jpg"
+    "brand": "Gizzu",
+    "title": "Gizzu USB3.0 Active Extension Cable 10m",
+    "spec": "Cables And Adapters",
+    "price": "R418",
+    "price_n": 418,
+    "sku": "GCPU3UE10A",
+    "handle": "gizzu-usb3-0-active-extension-cable-10m",
+    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
+    "qty": 51,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
    },
    {
     "brand": "HP",
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-13T12:01:34Z",
+ "generated": "2026-12-13T13:01:27Z",
  "v": 3
 }
