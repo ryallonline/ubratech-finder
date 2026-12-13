@@ -149,15 +149,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "title": "Dell Pro 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (BTO212_PB14250_EMEA-5G)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R39 945",
+    "price_n": 39945,
+    "sku": "BTO212_PB14250_EMEA-5G",
+    "handle": "dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
+    "url": "/products/dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
+    "qty": 39,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB14250_EMEA-5G_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-13T04:01:43Z",
+ "generated": "2026-12-13T06:02:28Z",
  "v": 3
 }
