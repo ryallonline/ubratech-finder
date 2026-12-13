@@ -2126,27 +2126,27 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN HDMI to VGA Converter, 1080p Video Adapter - Black",
+    "title": "UGREEN DisplayPort Male to VGA Female Converter",
     "spec": "Cables And Adapters",
     "price": "R139",
     "price_n": 139,
-    "sku": "MM105-40253",
-    "handle": "ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
-    "url": "/products/ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
-    "qty": 192,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm105-40253-wr-01.jpg"
+    "sku": "DP109-20415",
+    "handle": "ugreen-displayport-male-to-vga-female-converter",
+    "url": "/products/ugreen-displayport-male-to-vga-female-converter",
+    "qty": 153,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C 4 Port Hub AL Case, Turn one USB-C Port into 4 USB-A…",
-    "spec": "4 ports",
-    "price": "R414",
-    "price_n": 414,
-    "sku": "ACH226EU",
-    "handle": "targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
-    "url": "/products/targus-usb-c-4-port-hub-al-case-turn-one-usb-c-port-into-4-usb-a",
-    "qty": 19,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/ACH226EU_default.jpg"
+    "brand": "Gizzu",
+    "title": "Gizzu USB3.0 Active Extension Cable 10m",
+    "spec": "Cables And Adapters",
+    "price": "R418",
+    "price_n": 418,
+    "sku": "GCPU3UE10A",
+    "handle": "gizzu-usb3-0-active-extension-cable-10m",
+    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
+    "qty": 51,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
    },
    {
     "brand": "HP",
@@ -2197,28 +2197,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 400 Quiet Wireless Blue Mouse",
-    "spec": "Wired Mouse",
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
+    "spec": "Keyboards",
     "price": "R371",
     "price_n": 371,
-    "sku": "AZ7B4AA",
-    "handle": "hp-400-quiet-wireless-blue-mouse",
-    "url": "/products/hp-400-quiet-wireless-blue-mouse",
-    "qty": 13,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B4AA_ed00.jpg"
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 238,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
-    "brand": "Keychron",
-    "title": "Keychron CHERRY MX2A Speed Silver RGB Switch Set",
-    "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "G203",
-    "handle": "keychron-cherry-mx2a-speed-silver-rgb-switch-set",
-    "url": "/products/keychron-cherry-mx2a-speed-silver-rgb-switch-set",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/SILVER-7.jpg"
+    "brand": "Redragon",
+    "title": "Redragon M991 RGB PRO ENLIGHTENMENT 26000 DPI Wireless Gaming Mouse - Black",
+    "spec": "Mice",
+    "price": "R709",
+    "price_n": 709,
+    "sku": "RD-M991RGB-PRO",
+    "handle": "redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
+    "url": "/products/redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-M991RGB-PRO_Redragon-M991-RGB-PRO-ENLIGHTENMENT-26000-DPI-Wireless-Gaming-Mouse-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-13T15:01:20Z",
+ "generated": "2026-12-13T16:01:21Z",
  "v": 3
 }
