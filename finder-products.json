@@ -118,7 +118,7 @@
     "sku": "DS5L4ET",
     "handle": "hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
     "url": "/products/hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DS5L4ET_default.png"
    }
   ],
@@ -334,7 +334,7 @@
     "sku": "D6RQ1EA",
     "handle": "hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
     "url": "/products/hp-pro-tower-290-g9-e-pci-pc-desktop-pc-core-i7-8gb-512gb-ssd-d6rq1ea",
-    "qty": 12,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/D6RQ1EA_default.jpg"
    },
    {
@@ -647,7 +647,7 @@
     "price": "R2 014",
     "handle": "acer-24-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-24-ips-fhd-120hz-monitor-3yr",
-    "qty": 29,
+    "qty": 28,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.QE1EE.G08_default.png",
     "sku": "UM.QE1EE.G08"
    },
@@ -848,7 +848,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 11,
+    "qty": 10,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -1235,7 +1235,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 47,
+    "qty": 44,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1310,7 +1310,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 47,
+    "qty": 44,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1422,7 +1422,7 @@
     "sku": "DOCK570EUZ",
     "handle": "targus-usb-c-universal-quad-4k-docking-station-with-100w-power",
     "url": "/products/targus-usb-c-universal-quad-4k-docking-station-with-100w-power",
-    "qty": 8,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK570EUZ_default.jpg"
    }
   ],
@@ -1472,7 +1472,7 @@
     "sku": "DOCK570EUZ",
     "handle": "targus-usb-c-universal-quad-4k-docking-station-with-100w-power",
     "url": "/products/targus-usb-c-universal-quad-4k-docking-station-with-100w-power",
-    "qty": 8,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK570EUZ_default.jpg"
    }
   ],
@@ -1760,28 +1760,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "MSI",
-    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
+    "brand": "Crucial",
+    "title": "Crucial E100 480GB PCIe Gen4 2280 NVMe M.2 SSD",
     "spec": "Storage",
-    "price": "R2 229",
-    "price_n": 2229,
-    "sku": "M461M2NVME500GB",
-    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
-    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 70,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
+    "price": "R2 199",
+    "price_n": 2199,
+    "sku": "CT480E100SSD8",
+    "handle": "crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
+    "url": "/products/crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
+    "qty": 148,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/CT480E100SSD8_wr_01.jpg"
    },
    {
-    "brand": "Seagate",
-    "title": "Seagate Ironwolf Pro 4TB 256MB 7200 RPM 3.5″ SATA HDD",
-    "spec": "3.5\" screen",
-    "price": "R5 319",
-    "price_n": 5319,
-    "sku": "ST4000NT001",
-    "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "qty": 15,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
+    "brand": "Kingston",
+    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "spec": "Storage",
+    "price": "R5 159",
+    "price_n": 5159,
+    "sku": "SXS1000/1000G",
+    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2181,7 +2181,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 29,
+    "qty": 26,
     "sku": "920-008685"
    },
    {
@@ -2292,7 +2292,7 @@
     "sku": "DS-2CD2641G0-LIZSU-2.8MM-12MM",
     "handle": "hikvision-4mp-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-varifocal-bullet-ip-camera",
-    "qty": 20,
+    "qty": 17,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2641G0_LIZSU_2.8MM_12MM__0a67.png"
    }
   ],
@@ -2330,7 +2330,7 @@
     "sku": "DS-2CD2T46G2H-4I-4MM",
     "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
     "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
-    "qty": 164,
+    "qty": 163,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
    },
    {
@@ -2356,7 +2356,7 @@
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 68,
+    "qty": 66,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
@@ -2430,7 +2430,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 422,
+    "qty": 421,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2480,7 +2480,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 422,
+    "qty": 421,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -2530,7 +2530,7 @@
     "sku": "DS-2CE70KF0T-LPFS-2.8MM",
     "handle": "hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
     "url": "/products/hikvision-3k-5mp-colorvu-smart-hybrid-light-fixed-turret-analogue-camera",
-    "qty": 422,
+    "qty": 421,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE70KF0T_LPFS_2.8MM_0208.jpg"
    },
    {
@@ -3176,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T09:03:39Z",
+ "generated": "2026-12-14T10:20:35Z",
  "v": 3
 }
