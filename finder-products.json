@@ -1390,28 +1390,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX CONNECT Pro 6-in-1 Type-C Hub",
+    "brand": "Port",
+    "title": "Port Connect 5-in-1 USB Type-C 4K Docking Station",
     "spec": "Docking Station",
-    "price": "R491",
-    "price_n": 491,
-    "sku": "WX-HB111",
-    "handle": "winx-connect-pro-6-in-1-type-c-hub",
-    "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 158,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
+    "price": "R307",
+    "price_n": 307,
+    "sku": "900162",
+    "handle": "port-connect-5-in-1-usb-type-c-4k-docking-station",
+    "url": "/products/port-connect-5-in-1-usb-type-c-4k-docking-station",
+    "qty": 51,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
+    "brand": "Targus",
+    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
     "spec": "Docking Station",
-    "price": "R1 489",
-    "price_n": 1489,
-    "sku": "470-BGCG",
-    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 32,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
+    "price": "R2 267",
+    "price_n": 2267,
+    "sku": "DOCK430EUZ",
+    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "qty": 29,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
    {
     "brand": "Targus",
@@ -1440,16 +1440,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
+    "brand": "Targus",
+    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
     "spec": "Docking Station",
-    "price": "R1 489",
-    "price_n": 1489,
-    "sku": "470-BGCG",
-    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 32,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
+    "price": "R2 267",
+    "price_n": 2267,
+    "sku": "DOCK430EUZ",
+    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
+    "qty": 29,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
    },
    {
     "brand": "Port2",
@@ -1561,7 +1561,7 @@
     "sku": "RD-H889",
     "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
     "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 113,
+    "qty": 112,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
@@ -1737,6 +1737,17 @@
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
+    "brand": "Seagate",
+    "title": "Seagate IronWolf NAS 8TB 3.5\" SATA HDD",
+    "spec": "NAS-grade · always-on",
+    "price": "R7 125",
+    "handle": "seagate-ironwolf-nas-8tb-3-5-sata-internal-hdd",
+    "url": "https://ubratech.co.za/products/seagate-ironwolf-nas-8tb-3-5-sata-internal-hdd",
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/T/ST8000VN004_6faa.jpg",
+    "qty": 3,
+    "sku": "ST8000VN004"
+   },
+   {
     "brand": "Kingston",
     "title": "Kingston 64GB DataTraveler Kyson 220MB/s Metal USB 3.2 Gen 1",
     "spec": "Storage",
@@ -1769,7 +1780,7 @@
     "sku": "ST4000NT001",
     "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
     "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "qty": 18,
+    "qty": 15,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
    },
    {
@@ -2126,15 +2137,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN DisplayPort Male to VGA Female Converter",
+    "title": "UGREEN HDMI to VGA Converter, 1080p Video Adapter - Black",
     "spec": "Cables And Adapters",
     "price": "R139",
     "price_n": 139,
-    "sku": "DP109-20415",
-    "handle": "ugreen-displayport-male-to-vga-female-converter",
-    "url": "/products/ugreen-displayport-male-to-vga-female-converter",
-    "qty": 153,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
+    "sku": "MM105-40253",
+    "handle": "ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
+    "url": "/products/ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
+    "qty": 192,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm105-40253-wr-01.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2302,12 +2313,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 897",
-    "price_n": 2897,
+    "price": "R2 895",
+    "price_n": 2895,
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1052,
+    "qty": 1039,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2352,12 +2363,12 @@
     "brand": "Hikvision",
     "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 897",
-    "price_n": 2897,
+    "price": "R2 895",
+    "price_n": 2895,
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1052,
+    "qty": 1039,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2705,7 +2716,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 582,
+    "qty": 581,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3165,6 +3176,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T08:04:05Z",
+ "generated": "2026-12-14T09:03:39Z",
  "v": 3
 }
