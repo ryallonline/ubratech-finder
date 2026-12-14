@@ -698,7 +698,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 79,
+    "qty": 69,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -1017,16 +1017,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
    },
    {
-    "brand": "Mercusys",
-    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
-    "spec": "Networking And Wireless",
-    "price": "R1 637",
-    "price_n": 1637,
-    "sku": "HALO-H80X-2-PACK",
-    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 59,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
+    "brand": "Cudy",
+    "title": "Cudy BE3600 Gigabit Mesh Wi-Fi 7 System - 1 Pack",
+    "spec": "Wi-Fi 7",
+    "price": "R1 395",
+    "price_n": 1395,
+    "sku": "M3600 1PACK",
+    "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
+    "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
+    "qty": 204,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-1PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-1-Pack_wr_01a.jpg"
    },
    {
     "brand": "Cudy",
@@ -1071,28 +1071,28 @@
   ],
   "house": [
    {
-    "brand": "Mercusys",
-    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
-    "spec": "Networking And Wireless",
-    "price": "R1 637",
-    "price_n": 1637,
-    "sku": "HALO-H80X-2-PACK",
-    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 59,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
+    "brand": "Cudy",
+    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
+    "spec": "Router",
+    "price": "R1 641",
+    "price_n": 1641,
+    "sku": "M1200 3PACK -2",
+    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
-    "spec": "Router",
-    "price": "R2 517",
-    "price_n": 2517,
-    "sku": "DVB4484GL",
-    "handle": "xiaomi-mesh-system-ac1200-3-pack",
-    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 63,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
+    "brand": "Cudy",
+    "title": "Cudy BE6500 2.5G Mesh Wi-Fi 7 Router – 1 Pack",
+    "spec": "Wi-Fi 7",
+    "price": "R2 544",
+    "price_n": 2544,
+    "sku": "M6500 1PACK",
+    "handle": "cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
+    "url": "/products/cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/M6500-1PACK_Cudy-BE6500-Wi-Fi-7-Mesh-Route-1pack-White.jpg"
    },
    {
     "brand": "Cudy",
@@ -2381,7 +2381,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 301,
+    "qty": 300,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T06:03:17Z",
+ "generated": "2026-12-14T07:03:37Z",
  "v": 3
 }
