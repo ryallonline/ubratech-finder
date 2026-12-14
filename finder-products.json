@@ -118,7 +118,7 @@
     "sku": "DS5L4ET",
     "handle": "hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
     "url": "/products/hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
-    "qty": 6,
+    "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DS5L4ET_default.png"
    }
   ],
@@ -554,16 +554,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "brand": "Xiaomi",
+    "title": "Xiaomi G24i 2026 24″ 200Hz Full HD 1080p IPS Gaming Monitor",
     "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "price": "R2 954",
+    "price_n": 2954,
+    "sku": "ELA6364EU",
+    "handle": "xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
+    "url": "/products/xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
+    "qty": 202,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6364EU_Xiaomi-G24i-2026-24%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
    },
    {
     "brand": "Dell",
@@ -574,7 +574,7 @@
     "sku": "210-BRYJ",
     "handle": "dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
     "url": "/products/dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
-    "qty": 23,
+    "qty": 22,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRYJ_default.png"
    }
   ],
@@ -623,7 +623,7 @@
     "sku": "210-BRDS",
     "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
     "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 20,
+    "qty": 18,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
    },
    {
@@ -785,7 +785,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 119,
+    "qty": 9,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -837,7 +837,7 @@
     "price": "R910",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 119,
+    "qty": 9,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -848,7 +848,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 13,
+    "qty": 11,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -973,7 +973,7 @@
     "sku": "SMC3000RMI2U",
     "handle": "apc-smart-line-interactive-3000va-3kva-2100w-ups-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "/products/apc-smart-line-interactive-3000va-3kva-2100w-ups-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 5,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/SMC3000RMI2U_default.jpg"
    },
    {
@@ -1235,7 +1235,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 53,
+    "qty": 47,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1298,7 +1298,7 @@
     "sku": "4SB24A",
     "handle": "hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
     "url": "/products/hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
-    "qty": 21,
+    "qty": 14,
     "image": "https://s3.amazonaws.com/tarsus.co.za/4SB24A_default.jpg"
    }
   ],
@@ -1310,7 +1310,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 53,
+    "qty": 47,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -2126,27 +2126,27 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN HDMI to VGA Converter, 1080p Video Adapter - Black",
+    "title": "UGREEN DisplayPort Male to VGA Female Converter",
     "spec": "Cables And Adapters",
     "price": "R139",
     "price_n": 139,
-    "sku": "MM105-40253",
-    "handle": "ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
-    "url": "/products/ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
-    "qty": 192,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm105-40253-wr-01.jpg"
+    "sku": "DP109-20415",
+    "handle": "ugreen-displayport-male-to-vga-female-converter",
+    "url": "/products/ugreen-displayport-male-to-vga-female-converter",
+    "qty": 153,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu USB3.0 Active Extension Cable 10m",
-    "spec": "Cables And Adapters",
+    "brand": "Ugreen",
+    "title": "UGREEN 130W USB-C 3-port Car Charger",
+    "spec": "3 ports",
     "price": "R418",
     "price_n": 418,
-    "sku": "GCPU3UE10A",
-    "handle": "gizzu-usb3-0-active-extension-cable-10m",
-    "url": "/products/gizzu-usb3-0-active-extension-cable-10m",
-    "qty": 51,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GCPU3UE10A-0128-Edit1500x1500-96DPI.jpg"
+    "sku": "EC705-55511",
+    "handle": "ugreen-130w-usb-c-3-port-car-charger",
+    "url": "/products/ugreen-130w-usb-c-3-port-car-charger",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/EC705-55511_UGREEN_130W_USB-C_3-port_Car_Charger_wr_01.png"
    },
    {
     "brand": "HP",
@@ -2210,15 +2210,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon M991 RGB PRO ENLIGHTENMENT 26000 DPI Wireless Gaming Mouse - Black",
-    "spec": "Mice",
-    "price": "R709",
-    "price_n": 709,
-    "sku": "RD-M991RGB-PRO",
-    "handle": "redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
-    "url": "/products/redragon-m991-rgb-pro-enlightenment-26000-dpi-wireless-gaming-mouse-black",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/RD-M991RGB-PRO_Redragon-M991-RGB-PRO-ENLIGHTENMENT-26000-DPI-Wireless-Gaming-Mouse-Black_wr_01a.jpg"
+    "title": "Redragon K588 RGB Pro BROADSWORD TKL Mechanical Wired Gaming Keyboard - Black",
+    "spec": "Keyboards",
+    "price": "R708",
+    "price_n": 708,
+    "sku": "RD-K588RGB",
+    "handle": "redragon-k588-rgb-pro-broadsword-tkl-mechanical-wired-gaming-keyboard-black",
+    "url": "/products/redragon-k588-rgb-pro-broadsword-tkl-mechanical-wired-gaming-keyboard-black",
+    "qty": 6,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/RD-K588RGB_Redragon-K588-RGB-Pro-BROADSWORD-TKL-Mechanical-Wired-Gaming-Keyboard-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2369,7 +2369,7 @@
     "sku": "DS-2CD2546G2-IS2.8MM",
     "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 91,
+    "qty": 88,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T07:03:37Z",
+ "generated": "2026-12-14T08:04:05Z",
  "v": 3
 }
