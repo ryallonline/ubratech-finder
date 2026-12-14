@@ -137,15 +137,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 15S 15.6\" FHD UltraSlim Core 7-150U 16GB 512GB Win 11 Home Silver Notebook",
-    "spec": "Core 7 · 15.6\" screen · 16GB RAM",
-    "price": "R28 965",
-    "price_n": 28965,
-    "sku": "D6ZS9EA",
-    "handle": "hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
-    "url": "/products/hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
-    "qty": 27,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
+    "title": "HP Probook 4 G2a 16\" Ryzen-7-250 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 7 · 16\" screen · 16GB RAM",
+    "price": "R28 621",
+    "price_n": 28621,
+    "sku": "E40X3ET",
+    "handle": "hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
+    "qty": 11,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
    },
    {
     "brand": "Dell",
@@ -1025,7 +1025,7 @@
     "sku": "HALO-H80X-2-PACK",
     "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
     "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 57,
+    "qty": 59,
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
    },
    {
@@ -1079,7 +1079,7 @@
     "sku": "HALO-H80X-2-PACK",
     "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
     "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
-    "qty": 57,
+    "qty": 59,
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
    },
    {
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-13T20:01:20Z",
+ "generated": "2026-12-14T04:01:34Z",
  "v": 3
 }
