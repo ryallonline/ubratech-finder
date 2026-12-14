@@ -37,16 +37,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DFHEA.002_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer LITE 14 R3 5400U 8 512 14\" FHD IPS SLIM BEZEL Windows 11 Home",
-    "spec": "14\" screen",
-    "price": "R10 073",
-    "price_n": 10073,
-    "sku": "NX.DQNEA.001",
-    "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 50,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
+    "brand": "Asus",
+    "title": "Asus VivoBook Go 15\" Intel N150 8GB 256GB Win 11 Home Notebook - Mixed Black",
+    "spec": "Intel N150 · 15\" screen · 8GB RAM",
+    "price": "R9 065",
+    "price_n": 9065,
+    "sku": "E1504TA-N82B0W",
+    "handle": "asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
+    "url": "/products/asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
+    "qty": 379,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__42__340b.png"
    },
    {
     "brand": "Lenovo",
@@ -98,28 +98,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "brand": "Acer",
+    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R19 013",
+    "price_n": 19013,
+    "sku": "NX.EMBEA.004",
+    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP ProBook 4 G2i AI 16in Laptop — Core 5 · 8GB · 512GB SSD",
+    "title": "HP ProBook 4 G2i AI 14in Laptop — Core 5 · 8GB · 512GB SSD",
     "spec": "Core 5 · 512GB SSD",
-    "price": "R21 595",
-    "price_n": 21595,
-    "sku": "DS5L4ET",
-    "handle": "hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
-    "url": "/products/hp-probook-4-g2i-ai-16in-laptop-core-5-8gb-512gb-ssd",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5L4ET_default.png"
+    "price": "R21 419",
+    "price_n": 21419,
+    "sku": "DS5M0ET",
+    "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
+    "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
+    "qty": 43,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DS5M0ET_default.png"
    }
   ],
   "high": [
@@ -554,28 +554,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G24i 2026 24″ 200Hz Full HD 1080p IPS Gaming Monitor",
+    "brand": "HP",
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
     "spec": "24\" screen",
-    "price": "R2 954",
-    "price_n": 2954,
-    "sku": "ELA6364EU",
-    "handle": "xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
-    "url": "/products/xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
-    "qty": 202,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6364EU_Xiaomi-G24i-2026-24%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 25 FHD Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R5 143",
-    "price_n": 5143,
-    "sku": "210-BRYJ",
-    "handle": "dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
-    "url": "/products/dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
-    "qty": 22,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRYJ_default.png"
+    "brand": "Samsung",
+    "title": "Samsung Odyssey G55C Gaming 1000R 32\" QHD Monitor (LS32CG552EAXXA)",
+    "spec": "32\" screen",
+    "price": "R5 237",
+    "price_n": 5237,
+    "sku": "LS32CG552EAXXA",
+    "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
+    "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
+    "qty": 10,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
    }
   ],
   "creative": [
@@ -664,16 +664,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
-    "spec": "27\" screen",
-    "price": "R4 930",
-    "price_n": 4930,
-    "sku": "ELA6556EU",
-    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
-    "qty": 50,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
+    "brand": "Samsung",
+    "title": "Samsung Odyssey G55C Gaming 1000R 32\" QHD Monitor (LS32CG552EAXXA)",
+    "spec": "32\" screen",
+    "price": "R5 237",
+    "price_n": 5237,
+    "sku": "LS32CG552EAXXA",
+    "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
+    "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
+    "qty": 10,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
    },
    {
     "brand": "Asus",
@@ -785,7 +785,7 @@
     "sku": "DS-UPS1000-SA",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "/products/hikvision-1000va-1kva-ups",
-    "qty": 9,
+    "qty": 5,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png"
    },
    {
@@ -797,7 +797,7 @@
     "sku": "5E1600UI",
     "handle": "eaton-5e-1600va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-1600va-gen2-usb-iec-ups",
-    "qty": 21,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E1600UI_ed30.png"
    },
    {
@@ -837,7 +837,7 @@
     "price": "R910",
     "handle": "hikvision-1000va-1kva-ups",
     "url": "https://ubratech.co.za/products/hikvision-1000va-1kva-ups",
-    "qty": 9,
+    "qty": 5,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_UPS1000_SA_f2fc.png",
     "sku": "DS-UPS1000-SA"
    },
@@ -848,7 +848,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 10,
+    "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -885,8 +885,20 @@
     "sku": "5E1600UI",
     "handle": "eaton-5e-1600va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-1600va-gen2-usb-iec-ups",
-    "qty": 21,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E1600UI_ed30.png"
+   },
+   {
+    "brand": "Eaton",
+    "title": "Eaton 5E 2200VA GEN2 USB IEC UPS",
+    "spec": "Ups And Power",
+    "price": "R3 833",
+    "price_n": 3833,
+    "sku": "5E2200UI",
+    "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
+    "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    },
    {
     "brand": "UPS",
@@ -911,9 +923,21 @@
     "price": "R2 972",
     "handle": "eaton-5e-1600va-gen2-usb-iec-ups",
     "url": "https://ubratech.co.za/products/eaton-5e-1600va-gen2-usb-iec-ups",
-    "qty": 21,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E1600UI_ed30.png",
     "sku": "5E1600UI"
+   },
+   {
+    "brand": "Eaton",
+    "title": "Eaton 5E 2200VA GEN2 USB IEC UPS",
+    "spec": "Ups And Power",
+    "price": "R3 833",
+    "price_n": 3833,
+    "sku": "5E2200UI",
+    "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
+    "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    },
    {
     "brand": "APC",
@@ -1017,16 +1041,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M1200_2PACK_-2_CUDY_AC1200_Mesh_Wi-fi_system_-_2_Pack_wr_02.png"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE3600 Gigabit Mesh Wi-Fi 7 System - 1 Pack",
-    "spec": "Wi-Fi 7",
-    "price": "R1 395",
-    "price_n": 1395,
-    "sku": "M3600 1PACK",
-    "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
-    "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
-    "qty": 204,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-1PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-1-Pack_wr_01a.jpg"
+    "brand": "Mercusys",
+    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
+    "spec": "Networking And Wireless",
+    "price": "R1 637",
+    "price_n": 1637,
+    "sku": "HALO-H80X-2-PACK",
+    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "qty": 55,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
    },
    {
     "brand": "Cudy",
@@ -1071,28 +1095,28 @@
   ],
   "house": [
    {
-    "brand": "Cudy",
-    "title": "CUDY AC1200 Mesh Wi-Fi System 3 Pack",
-    "spec": "Router",
-    "price": "R1 641",
-    "price_n": 1641,
-    "sku": "M1200 3PACK -2",
-    "handle": "cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "url": "/products/cudy-ac1200-mesh-wi-fi-system-3-pack",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/09/M1200_3PACK_-2_CUDY_AC1200_Mesh_Wi-Fi_System_3_Pack_wr_01.png"
+    "brand": "Mercusys",
+    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
+    "spec": "Networking And Wireless",
+    "price": "R1 637",
+    "price_n": 1637,
+    "sku": "HALO-H80X-2-PACK",
+    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "qty": 55,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE6500 2.5G Mesh Wi-Fi 7 Router – 1 Pack",
-    "spec": "Wi-Fi 7",
-    "price": "R2 544",
-    "price_n": 2544,
-    "sku": "M6500 1PACK",
-    "handle": "cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
-    "url": "/products/cudy-be6500-2-5g-mesh-wi-fi-7-router-1-pack",
-    "qty": 17,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/M6500-1PACK_Cudy-BE6500-Wi-Fi-7-Mesh-Route-1pack-White.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
+    "spec": "Router",
+    "price": "R2 516",
+    "price_n": 2516,
+    "sku": "DVB4484GL",
+    "handle": "xiaomi-mesh-system-ac1200-3-pack",
+    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
+    "qty": 63,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
     "brand": "Cudy",
@@ -1919,16 +1943,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "ASUS TUF Gaming 1200W Gold PSU",
+    "brand": "FSP",
+    "title": "FSP Dagger Pro ATX3.0 (PCIe 5.0) 850w Fully Modular PSU",
     "spec": "Power Supplies",
-    "price": "R3 537",
-    "price_n": 3537,
-    "sku": "TUF-GAMING-1200G",
-    "handle": "asus-tuf-gaming-1200w-gold-psu",
-    "url": "/products/asus-tuf-gaming-1200w-gold-psu",
-    "qty": 23,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/TUF-GAMING-1200G-WR-01.jpg"
+    "price": "R3 532",
+    "price_n": 3532,
+    "sku": "SDA2-850GEN5",
+    "handle": "fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
+    "url": "/products/fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
+    "qty": 8,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/03/SDA2-750GEN5_wr_01.jpg"
    },
    {
     "brand": "Asus",
@@ -2138,15 +2162,15 @@
    },
    {
     "brand": "Port",
-    "title": "Port 65W Lenovo AC Adapter",
-    "spec": "Power Adapter",
-    "price": "R427",
-    "price_n": 427,
-    "sku": "900093-LE",
-    "handle": "port-65w-lenovo-ac-adapter",
-    "url": "/products/port-65w-lenovo-ac-adapter",
-    "qty": 204,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900093_LE___PORT___DEDICATED_65W_LENOVO___3D_PACK_012d.jpg"
+    "title": "Port Slim Keyed Cable Security Lock",
+    "spec": "Accessories",
+    "price": "R424",
+    "price_n": 424,
+    "sku": "901200",
+    "handle": "port-slim-keyed-cable-security-lock",
+    "url": "/products/port-slim-keyed-cable-security-lock",
+    "qty": 8,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/901200_67c8.jpg"
    },
    {
     "brand": "HP",
@@ -2197,16 +2221,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Expert Wireless Black Mouse (900720)",
-    "spec": "Wired Mouse",
-    "price": "R377",
-    "price_n": 377,
-    "sku": "900720",
-    "handle": "port-expert-wireless-black-mouse-900720",
-    "url": "/products/port-expert-wireless-black-mouse-900720",
-    "qty": 138,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
+    "spec": "Keyboards",
+    "price": "R371",
+    "price_n": 371,
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 238,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
     "brand": "Targus",
@@ -2257,7 +2281,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 407,
+    "qty": 406,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -3165,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T11:02:18Z",
+ "generated": "2026-12-14T12:01:49Z",
  "v": 3
 }
