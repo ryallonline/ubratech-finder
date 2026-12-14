@@ -149,15 +149,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 14 Plus Laptop — Core Ultra 5 · 16GB · 512GB SSD (BTO212_PB14250_EMEA-5G)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R39 945",
-    "price_n": 39945,
-    "sku": "BTO212_PB14250_EMEA-5G",
-    "handle": "dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
-    "url": "/products/dell-pro-14-plus-intel-core-ultra-5-236v-vpro-40-tops-npu-8-cores-up-to-4-7-ghz-16-gb-lpddr5x-8533-mt-s-onboard-512-gb-ssd-integrated-intel-arc-graphics-for-intel-core-ultra-5-236v-vpro-processor-16-gb-lpddr5x-bto212_pb14250_emea-5g",
-    "qty": 39,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB14250_EMEA-5G_default.jpg"
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -2126,15 +2126,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN DisplayPort Male to VGA Female Converter",
+    "title": "UGREEN HDMI to VGA Converter, 1080p Video Adapter - Black",
     "spec": "Cables And Adapters",
     "price": "R139",
     "price_n": 139,
-    "sku": "DP109-20415",
-    "handle": "ugreen-displayport-male-to-vga-female-converter",
-    "url": "/products/ugreen-displayport-male-to-vga-female-converter",
-    "qty": 153,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/DP109-20415-wr-02.jpg"
+    "sku": "MM105-40253",
+    "handle": "ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
+    "url": "/products/ugreen-hdmi-to-vga-converter-1080p-video-adapter-black",
+    "qty": 192,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm105-40253-wr-01.jpg"
    },
    {
     "brand": "Gizzu",
@@ -3165,6 +3165,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T04:01:34Z",
+ "generated": "2026-12-14T05:01:52Z",
  "v": 3
 }
