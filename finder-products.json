@@ -137,27 +137,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP Probook 4 G2a 16\" Ryzen-7-250 16GB 512GB Win 11 Pro Notebook",
-    "spec": "Ryzen 7 · 16\" screen · 16GB RAM",
+    "title": "HP Probook 4 14\" Ryzen-R7 16GB 512GB Win 11 Pro Notebook",
+    "spec": "14\" screen · 16GB RAM",
     "price": "R28 621",
     "price_n": 28621,
-    "sku": "E40X3ET",
-    "handle": "hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
-    "qty": 11,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
+    "sku": "E40XQET",
+    "handle": "hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__77__5e45.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 11,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -1030,28 +1030,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy BE3600 Gigabit Mesh Wi-Fi 7 System - 1 Pack",
-    "spec": "Wi-Fi 7",
-    "price": "R1 395",
-    "price_n": 1395,
-    "sku": "M3600 1PACK",
-    "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
-    "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-1-pack",
-    "qty": 204,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-1PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-1-Pack_wr_01a.jpg"
+    "brand": "Mercusys",
+    "title": "Mercusys AX3000 Dual-Band Wi-Fi Router (HALO-H80X-2-PACK)",
+    "spec": "Networking And Wireless",
+    "price": "R1 637",
+    "price_n": 1637,
+    "sku": "HALO-H80X-2-PACK",
+    "handle": "mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "url": "/products/mercusys-ax3000-dual-band-wi-fi-router-halo-h80x-2-pack",
+    "qty": 53,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/H/A/HALO_H80X_2_PACK_1_33db.png"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 2 Pack - White",
+    "brand": "Xiaomi",
+    "title": "Xiaomi Mesh System AX3000 NE Whole-Home Wi-Fi 6 Router (2-Pack) – White",
     "spec": "Wi-Fi 6",
-    "price": "R2 380",
-    "price_n": 2380,
-    "sku": "M3000W",
-    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-2-pack-white",
-    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-2-pack-white",
-    "qty": 202,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/M3000W_wr_01.jpg"
+    "price": "R2 420",
+    "price_n": 2420,
+    "sku": "DVB4458GL",
+    "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "qty": 10,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
     "brand": "TP-Link Deco",
@@ -1097,15 +1097,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
-    "spec": "Router",
-    "price": "R2 516",
-    "price_n": 2516,
-    "sku": "DVB4484GL",
-    "handle": "xiaomi-mesh-system-ac1200-3-pack",
-    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 63,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
+    "title": "Xiaomi Mesh System AX3000 NE Whole-Home Wi-Fi 6 Router (2-Pack) – White",
+    "spec": "Wi-Fi 6",
+    "price": "R2 420",
+    "price_n": 2420,
+    "sku": "DVB4458GL",
+    "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "qty": 10,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
     "brand": "Cudy",
@@ -1619,15 +1619,26 @@
    },
    {
     "brand": "TP-Link",
-    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
-    "spec": "16 ports",
-    "price": "R384",
-    "price_n": 384,
-    "sku": "TL-SF1016D",
-    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
-    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
+    "title": "TP-Link 8-Port Desktop Switch",
+    "spec": "More wired ports",
+    "price": "R146",
+    "handle": "tp-link-8-port-desktop-switch",
+    "url": "https://ubratech.co.za/products/tp-link-8-port-desktop-switch",
     "qty": 24,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1008D_2687.jpg",
+    "sku": "TL-SF1008D"
+   },
+   {
+    "brand": "TP-Link",
+    "title": "TP-Link 5 Port Gigabit Smart Switch",
+    "spec": "5 ports",
+    "price": "R326",
+    "price_n": 326,
+    "sku": "TL-SG105E",
+    "handle": "tp-link-5-port-gigabit-smart-switch",
+    "url": "/products/tp-link-5-port-gigabit-smart-switch",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SG105E_ef37.jpg"
    },
    {
     "brand": "Huawei",
@@ -1996,15 +2007,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Mijia Smart Evaporative Humidifier Pro",
+    "title": "Xiaomi Smart Pet Food Feeder 2",
     "spec": "Appliances",
-    "price": "R2 325",
-    "price_n": 2325,
-    "sku": "BHR082TEU",
-    "handle": "xiaomi-mijia-smart-evaporative-humidifier-pro",
-    "url": "/products/xiaomi-mijia-smart-evaporative-humidifier-pro",
-    "qty": 129,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR082TEU_Xiaomi-Mijia-Smart-Evaporative-Humidifier-Pro-White_wr_01a.jpg"
+    "price": "R2 142",
+    "price_n": 2142,
+    "sku": "BHR9030EU",
+    "handle": "xiaomi-smart-pet-food-feeder-2",
+    "url": "/products/xiaomi-smart-pet-food-feeder-2",
+    "qty": 120,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/BHR9030EU_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2138,28 +2149,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "brand": "Anycubic",
+    "title": "Anycubic Kobra 3 Max 0.4mm Stainless Steel Nozzle",
     "spec": "Accessories",
-    "price": "R142",
-    "price_n": 142,
-    "sku": "RD-P031",
-    "handle": "redragon-mousepad-flick-l-400x450-bk",
-    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
-    "qty": 176,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
+    "price": "R144",
+    "price_n": 144,
+    "sku": "S010364",
+    "handle": "anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
+    "url": "/products/anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/S010364_Anycubic_Kobra_3_Max_04mm_Stainless_Stee_wr_01.jpg"
    },
    {
-    "brand": "Hdcvt",
-    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
+    "brand": "HP",
+    "title": "HP 65W Smart AC Adapter (H6Y89AA-P)",
     "spec": "Cables And Adapters",
-    "price": "R438",
-    "price_n": 438,
-    "sku": "HDC-SP914CN",
-    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "qty": 176,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
+    "price": "R439",
+    "price_n": 439,
+    "sku": "H6Y89AA-P",
+    "handle": "hp-65w-smart-ac-adapter-h6y89aa-p",
+    "url": "/products/hp-65w-smart-ac-adapter-h6y89aa-p",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/H6Y89AA-P_default.png"
    },
    {
     "brand": "HP",
@@ -2661,18 +2672,6 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision Fixed Dome Outdoor Security Camera, 4mm Lens, 2MP",
-    "spec": "2MP",
-    "price": "R1 424",
-    "price_n": 1424,
-    "sku": "DS-2CV2121G2-IDW-4",
-    "handle": "hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
-    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
-    "qty": 15,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
-   },
-   {
-    "brand": "Hikvision",
     "title": "Hikvision Fixed Dome Outdoor Security Camera, 2.8mm Lens, 2MP",
     "spec": "2MP",
     "price": "R1 466",
@@ -2682,6 +2681,18 @@
     "url": "/products/hikvision-fixed-dome-outdoor-security-camera-2-8mm-lens-2mp",
     "qty": 18,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Outdoor Camera BW300",
+    "spec": "Smart Home",
+    "price": "R1 579",
+    "price_n": 1579,
+    "sku": "BHR8303GL",
+    "handle": "xiaomi-outdoor-camera-bw300",
+    "url": "/products/xiaomi-outdoor-camera-bw300",
+    "qty": 63,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/09/BHR8303GL_wr_01.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -3178,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T16:02:22Z",
+ "generated": "2026-12-14T17:02:01Z",
  "v": 3
 }
