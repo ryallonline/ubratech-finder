@@ -574,7 +574,7 @@
     "sku": "LS32CG552EAXXA",
     "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
     "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "qty": 8,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
    }
   ],
@@ -1854,7 +1854,7 @@
     "sku": "KCP432SD8/16",
     "handle": "kingston-16gb-ddr4-3200mhz-sodimm",
     "url": "/products/kingston-16gb-ddr4-3200mhz-sodimm",
-    "qty": 23,
+    "qty": 22,
     "image": "https://s3.amazonaws.com/tarsus.co.za/KCP432SD8/16_default.jpg"
    },
    {
@@ -2138,28 +2138,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi 3A USB-A to USB Type-C Cable 1M - White",
-    "spec": "Cables And Adapters",
-    "price": "R141",
-    "price_n": 141,
-    "sku": "BHR087GGL",
-    "handle": "xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "url": "/products/xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "qty": 152,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/BHR087GGL_Xiaomi-3A-USB-A-to-USB-Type-C-Cable-1M-White_wr_07a.jpg"
+    "brand": "Redragon",
+    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "spec": "Accessories",
+    "price": "R142",
+    "price_n": 142,
+    "sku": "RD-P031",
+    "handle": "redragon-mousepad-flick-l-400x450-bk",
+    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
+    "qty": 176,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
     "brand": "Hdcvt",
-    "title": "HDCVT SWITCH HDMI 2.0 5-1",
+    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
     "spec": "Cables And Adapters",
-    "price": "R437",
-    "price_n": 437,
-    "sku": "HDS-B51",
-    "handle": "hdcvt-switch-hdmi-2-0-5-1",
-    "url": "/products/hdcvt-switch-hdmi-2-0-5-1",
-    "qty": 150,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2020/11/AC0224000734_wr_01a.jpg"
+    "price": "R438",
+    "price_n": 438,
+    "sku": "HDC-SP914CN",
+    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "qty": 176,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2223,15 +2223,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon NOVA K709 65% Wired Gasket RGB Gaming Keyboard - Black",
+    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R743",
-    "price_n": 743,
-    "sku": "RD-K709-RGB",
-    "handle": "redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "qty": 53,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-K709-RGB-WR-02.jpg"
+    "price": "R782",
+    "price_n": 782,
+    "sku": "RD-K582RGB",
+    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "qty": 73,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -3178,6 +3178,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T15:01:53Z",
+ "generated": "2026-12-14T16:02:22Z",
  "v": 3
 }
