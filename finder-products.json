@@ -284,7 +284,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 26,
+    "qty": 28,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -338,16 +338,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB-AIO-FIB24-I5161TB-D5O_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-Pro-AiO-Desktop-PC_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R26 821",
-    "price_n": 26821,
-    "sku": "BY6U5ET",
-    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "qty": 11,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
+    "brand": "Lenovo",
+    "title": "Lenovo M70s G6 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (12YQ000ESA)",
+    "spec": "Core Ultra 7 · 512GB SSD",
+    "price": "R26 696",
+    "price_n": 26696,
+    "sku": "12YQ000ESA",
+    "handle": "lenovo-m70s-g6-desktop-pc-core-ultra-7-16gb-512gb-ssd-12yq000esa",
+    "url": "/products/lenovo-m70s-g6-desktop-pc-core-ultra-7-16gb-512gb-ssd-12yq000esa",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/12YQ000ESA_default.jpg"
    },
    {
     "brand": "Dell",
@@ -411,7 +411,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 19,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -511,7 +511,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 19,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -659,7 +659,7 @@
     "price": "R2 014",
     "handle": "acer-24-ips-fhd-120hz-monitor-3yr",
     "url": "https://ubratech.co.za/products/acer-24-ips-fhd-120hz-monitor-3yr",
-    "qty": 26,
+    "qty": 27,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.QE1EE.G08_default.png",
     "sku": "UM.QE1EE.G08"
    },
@@ -849,7 +849,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 9,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -1038,7 +1038,7 @@
     "sku": "DVB4423GL",
     "handle": "xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
     "url": "/products/xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
-    "qty": 41,
+    "qty": 40,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
@@ -1586,7 +1586,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 178,
+    "qty": 175,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1797,16 +1797,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Crucial",
-    "title": "Crucial E100 480GB PCIe Gen4 2280 NVMe M.2 SSD",
+    "brand": "MSI",
+    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
     "spec": "Storage",
-    "price": "R2 199",
-    "price_n": 2199,
-    "sku": "CT480E100SSD8",
-    "handle": "crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
-    "url": "/products/crucial-e100-480gb-pcie-gen4-2280-nvme-m-2-ssd",
-    "qty": 148,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/CT480E100SSD8_wr_01.jpg"
+    "price": "R2 229",
+    "price_n": 2229,
+    "sku": "M461M2NVME500GB",
+    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
+    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
+    "qty": 70,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
     "brand": "Kingston",
@@ -1917,7 +1917,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 13,
+    "qty": 12,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -2246,16 +2246,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
+    "brand": "Keychron",
+    "title": "Keychron B1 Pro Ultra-Slim 75% Wireless Keyboard - Ivory White",
     "spec": "Keyboards",
-    "price": "R782",
-    "price_n": 782,
-    "sku": "RD-K582RGB",
-    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "qty": 73,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
+    "price": "R786",
+    "price_n": 786,
+    "sku": "B1P-K8",
+    "handle": "keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "url": "/products/keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "qty": 20,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/B1P-K8_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2406,7 +2406,7 @@
     "sku": "DS-2CD2546G2-IS2.8MM",
     "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 83,
+    "qty": 86,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
@@ -2582,7 +2582,7 @@
     "sku": "BHR08NBGL",
     "handle": "xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
     "url": "/products/xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
-    "qty": 149,
+    "qty": 99,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
    },
    {
@@ -2730,7 +2730,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 178,
+    "qty": 158,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2742,7 +2742,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 400,
+    "qty": 340,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T13:02:09Z",
+ "generated": "2026-12-15T14:02:13Z",
  "v": 3
 }
