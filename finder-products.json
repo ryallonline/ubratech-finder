@@ -339,27 +339,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
+    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R27 047",
-    "price_n": 27047,
-    "sku": "9H7N7ET",
-    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
-    "qty": 23,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
+    "price": "R26 821",
+    "price_n": 26821,
+    "sku": "BY6U5ET",
+    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 AI Core U5-235 16GB 512GB Win 11 Pro Desktop",
-    "spec": "16GB RAM",
-    "price": "R31 937",
-    "price_n": 31937,
-    "sku": "BTO105_QCS1250",
-    "handle": "dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
-    "url": "/products/dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
-    "qty": 41,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO105_QCS1250_da7d.jpg"
+    "brand": "HP",
+    "title": "HP ProStudio 4 AiO G1i 24in Desktop PC — Core Ultra 5 · 24GB · 512GB SSD (D6PJ5ET)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R36 693",
+    "price_n": 36693,
+    "sku": "D6PJ5ET",
+    "handle": "hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
+    "url": "/products/hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/D6PJ5ET_default.png"
    },
    {
     "brand": "HP",
@@ -623,7 +623,7 @@
     "sku": "210-BRDS",
     "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
     "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 18,
+    "qty": 17,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
    },
    {
@@ -1649,7 +1649,7 @@
     "sku": "98012201",
     "handle": "huawei-s310-24p4s-24-ports-poe-switch",
     "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
-    "qty": 165,
+    "qty": 3,
     "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
    },
    {
@@ -2393,7 +2393,7 @@
     "sku": "DS-2CD2546G2-IS2.8MM",
     "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 88,
+    "qty": 83,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
@@ -3189,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T05:01:51Z",
+ "generated": "2026-12-15T06:03:03Z",
  "v": 3
 }
