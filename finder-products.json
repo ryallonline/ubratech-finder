@@ -82,7 +82,7 @@
     "sku": "X1504VAP-I58512BL4W",
     "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
     "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "qty": 87,
+    "qty": 75,
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
@@ -98,16 +98,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R19 013",
-    "price_n": 19013,
-    "sku": "NX.EMBEA.004",
-    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
-    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -761,7 +761,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 257,
+    "qty": 256,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1915,7 +1915,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 257,
+    "qty": 256,
     "sku": "GU30WPRO"
    },
    {
@@ -1931,28 +1931,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
-    "brand": "Antec",
-    "title": "Antec Atom G750 Semi-Modular Power Supply",
+    "brand": "DeepCool",
+    "title": "DeepCool PF650-X 650W 80 PLUS Bronze Non-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R1 114",
-    "price_n": 1114,
-    "sku": "ATOM G750",
-    "handle": "antec-atom-g750-semi-modular-power-supply",
-    "url": "/products/antec-atom-g750-semi-modular-power-supply",
-    "qty": 106,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
+    "price": "R902",
+    "price_n": 902,
+    "sku": "R-PF650X-HD0B-JGEU",
+    "handle": "deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
+    "url": "/products/deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/R-PF650X-HD0B-JGEU_DeepCool_PF650-X_650W_80_PLUS_Bronze_Non_wr_01.png"
    },
    {
-    "brand": "FSP",
-    "title": "FSP Dagger Pro ATX3.0 (PCIe 5.0) 850w Fully Modular PSU",
+    "brand": "Asus",
+    "title": "ASUS TUF Gaming 1200W Gold PSU",
     "spec": "Power Supplies",
-    "price": "R3 532",
-    "price_n": 3532,
-    "sku": "SDA2-850GEN5",
-    "handle": "fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
-    "url": "/products/fsp-dagger-pro-atx3-0-pcie-5-0-850w-fully-modular-psu",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/03/SDA2-750GEN5_wr_01.jpg"
+    "price": "R3 537",
+    "price_n": 3537,
+    "sku": "TUF-GAMING-1200G",
+    "handle": "asus-tuf-gaming-1200w-gold-psu",
+    "url": "/products/asus-tuf-gaming-1200w-gold-psu",
+    "qty": 23,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/TUF-GAMING-1200G-WR-01.jpg"
    },
    {
     "brand": "Asus",
@@ -2233,16 +2233,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
+    "brand": "Keychron",
+    "title": "Keychron B1 Pro Ultra-Slim 75% Wireless Keyboard - Ivory White",
     "spec": "Keyboards",
-    "price": "R782",
-    "price_n": 782,
-    "sku": "RD-K582RGB",
-    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "qty": 73,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
+    "price": "R786",
+    "price_n": 786,
+    "sku": "B1P-K8",
+    "handle": "keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "url": "/products/keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "qty": 20,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/B1P-K8_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -3189,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T08:03:18Z",
+ "generated": "2026-12-15T09:02:30Z",
  "v": 3
 }
