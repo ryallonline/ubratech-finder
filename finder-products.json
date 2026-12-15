@@ -296,7 +296,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 32,
+    "qty": 59,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -387,7 +387,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 24,
+    "qty": 22,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
@@ -399,7 +399,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 32,
+    "qty": 59,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -411,7 +411,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
+    "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -487,7 +487,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 24,
+    "qty": 22,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
@@ -499,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 32,
+    "qty": 59,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -511,7 +511,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 21,
+    "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    }
   ]
@@ -542,16 +542,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
+    "brand": "Dell",
+    "title": "Dell Pro 24 Monitor - E2426H, 1x HDMI, 1xDP, 1x VGA",
     "spec": "Monitors And Displays",
-    "price": "R2 263",
-    "price_n": 2263,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 126,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
+    "price": "R2 133",
+    "price_n": 2133,
+    "sku": "210-BWPJ",
+    "handle": "dell-pro-24-monitor-e2426h-1x-hdmi-1xdp-1x-vga",
+    "url": "/products/dell-pro-24-monitor-e2426h-1x-hdmi-1xdp-1x-vga",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPJ_default.jpg"
    },
    {
     "brand": "Asus",
@@ -1026,7 +1026,7 @@
     "sku": "M3000W 1PACK",
     "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
     "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "qty": 164,
+    "qty": 160,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
    },
    {
@@ -1182,7 +1182,7 @@
     "sku": "M3600 2PACK",
     "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
     "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
-    "qty": 124,
+    "qty": 122,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-2PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-2-Pack_wr_01a.jpg"
    },
    {
@@ -1562,7 +1562,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 183,
+    "qty": 178,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1579,15 +1579,15 @@
    },
    {
     "brand": "Logitech",
-    "title": "Logitech Z207 Bluetooth Speakers Black. Dual Bluetooth support,…",
+    "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
     "spec": "Headsets",
-    "price": "R1 500",
-    "price_n": 1500,
-    "sku": "980-001295",
-    "handle": "logitech-z207-bluetooth-speakers-black-dual-bluetooth-support",
-    "url": "/products/logitech-z207-bluetooth-speakers-black-dual-bluetooth-support",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/980-001295_default.jpg"
+    "price": "R1 423",
+    "price_n": 1423,
+    "sku": "981-001407",
+    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
+    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
+    "qty": 43,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
    {
     "brand": "HP",
@@ -2078,16 +2078,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Port",
-    "title": "Port 912001 Wired Headset",
+    "brand": "Dell",
+    "title": "Dell WH3024 Wired Headset",
     "spec": "Headsets",
-    "price": "R1 245",
-    "price_n": 1245,
-    "sku": "912001",
-    "handle": "port-912001-wired-headset",
-    "url": "/products/port-912001-wired-headset",
-    "qty": 51,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
+    "price": "R1 239",
+    "price_n": 1239,
+    "sku": "520-BBDH",
+    "handle": "dell-wh3024-wired-headset",
+    "url": "/products/dell-wh3024-wired-headset",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/5/2/520_BBDH_a863.png"
    },
    {
     "brand": "HP",
@@ -2122,7 +2122,7 @@
     "handle": "lenovo-dual-usb-c-65w-gan-charger",
     "url": "https://ubratech.co.za/products/lenovo-dual-usb-c-65w-gan-charger",
     "image": "https://s3.amazonaws.com/tarsus.co.za/40AW065BEU_default.jpg",
-    "qty": 17,
+    "qty": 14,
     "sku": "40AW065BEU"
    },
    {
@@ -2222,16 +2222,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
-    "brand": "Keychron",
-    "title": "Keychron B1 Pro Ultra-Slim 75% Wireless Keyboard - Ivory White",
+    "brand": "Redragon",
+    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R786",
-    "price_n": 786,
-    "sku": "B1P-K8",
-    "handle": "keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
-    "url": "/products/keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
-    "qty": 20,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/B1P-K8_wr_01a.jpg"
+    "price": "R782",
+    "price_n": 782,
+    "sku": "RD-K582RGB",
+    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "qty": 73,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2570,7 +2570,7 @@
     "sku": "BHR07VOGL",
     "handle": "xiaomi-smart-camera-c100",
     "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 6,
+    "qty": 4,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
    },
    {
@@ -2680,7 +2680,7 @@
     "sku": "BHR8303GL",
     "handle": "xiaomi-outdoor-camera-bw300",
     "url": "/products/xiaomi-outdoor-camera-bw300",
-    "qty": 63,
+    "qty": 47,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/09/BHR8303GL_wr_01.jpg"
    },
    {
@@ -2701,25 +2701,25 @@
     "brand": "SanDisk",
     "title": "Sandisk High Endurance 64GB Class 3 MicroSDXC Card with Adapter",
     "spec": "Storage",
-    "price": "R502",
-    "price_n": 502,
+    "price": "R454",
+    "price_n": 454,
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 199,
+    "qty": 208,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
     "brand": "SanDisk",
-    "title": "SanDisk MAX ENDURANCE microSDXC 128GB + SD Adapter",
+    "title": "Sandisk High Endurance 128GB Class 3 MicroSDXC Card with Adapter",
     "spec": "Storage",
-    "price": "R1 213",
-    "price_n": 1213,
-    "sku": "SDSQQVR-128G-GN6IA",
-    "handle": "sandisk-max-endurance-microsdxc-128gb-sd-adapter",
-    "url": "/products/sandisk-max-endurance-microsdxc-128gb-sd-adapter",
-    "qty": 24,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQVR_128G_GN6IA_77fc.jpg"
+    "price": "R632",
+    "price_n": 632,
+    "sku": "SDSQQNR-128G-GN6IA",
+    "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
+    "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
+    "qty": 400,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
  },
@@ -3178,6 +3178,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T11:02:21Z",
+ "generated": "2026-12-15T12:01:54Z",
  "v": 3
 }
