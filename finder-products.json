@@ -1649,7 +1649,7 @@
     "sku": "98012201",
     "handle": "huawei-s310-24p4s-24-ports-poe-switch",
     "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
-    "qty": 3,
+    "qty": 161,
     "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
    },
    {
@@ -2149,16 +2149,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Anycubic",
-    "title": "Anycubic Kobra 3 Max 0.4mm Stainless Steel Nozzle",
-    "spec": "Accessories",
-    "price": "R144",
-    "price_n": 144,
-    "sku": "S010364",
-    "handle": "anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
-    "url": "/products/anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
-    "qty": 17,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/S010364_Anycubic_Kobra_3_Max_04mm_Stainless_Stee_wr_01.jpg"
+    "brand": "Ugreen",
+    "title": "UGREEN Mini DP to 4K@30Hz HDMI Adapter, Thunderbolt 2.0",
+    "spec": "Cables And Adapters",
+    "price": "R142",
+    "price_n": 142,
+    "sku": "MD112-40360",
+    "handle": "ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
+    "url": "/products/ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
+    "qty": 86,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/MD112-wr-01.jpg"
    },
    {
     "brand": "HP",
@@ -3189,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T06:03:03Z",
+ "generated": "2026-12-15T07:02:57Z",
  "v": 3
 }
