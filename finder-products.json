@@ -338,16 +338,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB-AIO-FIB24-I5161TB-D5O_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-Pro-AiO-Desktop-PC_wr_01.jpg"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo M70s G6 Desktop PC — Core Ultra 7 · 16GB · 512GB SSD (12YQ000ESA)",
-    "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R26 696",
-    "price_n": 26696,
-    "sku": "12YQ000ESA",
-    "handle": "lenovo-m70s-g6-desktop-pc-core-ultra-7-16gb-512gb-ssd-12yq000esa",
-    "url": "/products/lenovo-m70s-g6-desktop-pc-core-ultra-7-16gb-512gb-ssd-12yq000esa",
-    "qty": 9,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/12YQ000ESA_default.jpg"
+    "brand": "HP",
+    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R26 821",
+    "price_n": 26821,
+    "sku": "BY6U5ET",
+    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
     "brand": "Dell",
@@ -1805,7 +1805,7 @@
     "sku": "M461M2NVME500GB",
     "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
     "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 70,
+    "qty": 20,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
@@ -1991,7 +1991,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 70,
+    "qty": 72,
     "sku": "BHR9664EU"
    },
    {
@@ -2008,15 +2008,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Camera C400",
-    "spec": "Smart Home",
-    "price": "R1 214",
-    "price_n": 1214,
-    "sku": "BHR6619GL",
-    "handle": "xiaomi-smart-camera-c400",
-    "url": "/products/xiaomi-smart-camera-c400",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
+    "title": "Xiaomi Smart Humidifier 2",
+    "spec": "Appliances",
+    "price": "R1 213",
+    "price_n": 1213,
+    "sku": "BHR6026EU",
+    "handle": "xiaomi-smart-humidifier-2",
+    "url": "/products/xiaomi-smart-humidifier-2",
+    "qty": 199,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/BHR6026EU_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2162,28 +2162,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN Mini DP to 4K@30Hz HDMI Adapter, Thunderbolt 2.0",
-    "spec": "Cables And Adapters",
+    "brand": "Redragon",
+    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "spec": "Accessories",
     "price": "R142",
     "price_n": 142,
-    "sku": "MD112-40360",
-    "handle": "ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
-    "url": "/products/ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
-    "qty": 86,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/MD112-wr-01.jpg"
+    "sku": "RD-P031",
+    "handle": "redragon-mousepad-flick-l-400x450-bk",
+    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
+    "qty": 173,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus DEFCON Ultimate Universal Resettable Combination Lock Wedge lock Kensington Nano",
-    "spec": "Accessories",
+    "brand": "HP",
+    "title": "HP 65W Smart AC Adapter (H6Y89AA-P)",
+    "spec": "Cables And Adapters",
     "price": "R439",
     "price_n": 439,
-    "sku": "ASP96RGLX",
-    "handle": "targus-defcon-ultimate-universal-resettable-combination-lock-wedge-lock-kensington-nano",
-    "url": "/products/targus-defcon-ultimate-universal-resettable-combination-lock-wedge-lock-kensington-nano",
+    "sku": "H6Y89AA-P",
+    "handle": "hp-65w-smart-ac-adapter-h6y89aa-p",
+    "url": "/products/hp-65w-smart-ac-adapter-h6y89aa-p",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/ASP96RGLX_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/H6Y89AA-P_default.png"
    },
    {
     "brand": "HP",
@@ -2611,15 +2611,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Camera C400",
+    "title": "Xiaomi Smart C301 2K Indoor Wi-Fi Security Camera-White",
     "spec": "Smart Home",
-    "price": "R1 214",
-    "price_n": 1214,
-    "sku": "BHR6619GL",
-    "handle": "xiaomi-smart-camera-c400",
-    "url": "/products/xiaomi-smart-camera-c400",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
+    "price": "R1 122",
+    "price_n": 1122,
+    "sku": "BHR8683GL",
+    "handle": "xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
+    "url": "/products/xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
+    "qty": 117,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR8683GL_Xiaomi-Smart-Camera-C301_03-1.jpeg"
    },
    {
     "brand": "Xiaomi",
@@ -2630,7 +2630,7 @@
     "sku": "BHR089AEU",
     "handle": "xiaomi-smart-camera-c500",
     "url": "/products/xiaomi-smart-camera-c500",
-    "qty": 44,
+    "qty": 37,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR089AEU_Xiaomi-Smart-Camera-C500_wr_01a.jpg"
    },
    {
@@ -2730,7 +2730,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 158,
+    "qty": 138,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2742,7 +2742,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 340,
+    "qty": 285,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T14:02:13Z",
+ "generated": "2026-12-15T15:02:03Z",
  "v": 3
 }
