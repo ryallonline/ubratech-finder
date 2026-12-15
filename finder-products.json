@@ -149,15 +149,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -296,7 +296,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 59,
+    "qty": 61,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -350,16 +350,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP ProStudio 4 AiO G1i 24in Desktop PC — Core Ultra 5 · 24GB · 512GB SSD (D6PJ5ET)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R36 693",
-    "price_n": 36693,
-    "sku": "D6PJ5ET",
-    "handle": "hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
-    "url": "/products/hp-prostudio-4-aio-g1i-24in-desktop-pc-core-ultra-5-24gb-512gb-ssd-d6pj5et",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/D6PJ5ET_default.png"
+    "brand": "Dell",
+    "title": "Dell Pro Slim QCS1250 AI Core U5-235 16GB 512GB Win 11 Pro Desktop",
+    "spec": "16GB RAM",
+    "price": "R31 937",
+    "price_n": 31937,
+    "sku": "BTO105_QCS1250",
+    "handle": "dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
+    "url": "/products/dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
+    "qty": 41,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO105_QCS1250_da7d.jpg"
    },
    {
     "brand": "HP",
@@ -391,16 +391,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5600GT DEFENDER Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R15 768",
-    "price_n": 15768,
-    "sku": "PCB_DEFENDER_05",
-    "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 59,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
+    "brand": "Asus",
+    "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
+    "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
+    "price": "R19 391",
+    "price_n": 19391,
+    "sku": "FA506NCG-78512B0W",
+    "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
+    "qty": 14,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
    },
    {
     "brand": "PCBuilder",
@@ -415,16 +415,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 5 · 16GB · 512GB SSD · RTX 5050",
-    "spec": "Ryzen 5 · 512GB SSD",
-    "price": "R22 668",
-    "price_n": 22668,
-    "sku": "NH.U3NEA.001",
-    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5600XT SENTINEL Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R23 651",
+    "price_n": 23651,
+    "sku": "PCB_SENTINEL_01",
+    "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ],
   "ultra": [
@@ -499,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 59,
+    "qty": 61,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -513,6 +513,18 @@
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "qty": 19,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+   },
+   {
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5600XT SENTINEL Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R23 651",
+    "price_n": 23651,
+    "sku": "PCB_SENTINEL_01",
+    "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ]
  },
@@ -761,7 +773,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 256,
+    "qty": 254,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1014,20 +1026,20 @@
     "sku": "WR1300",
     "handle": "cudy-ac1200-gigabit-wi-fi-mesh-router",
     "url": "/products/cudy-ac1200-gigabit-wi-fi-mesh-router",
-    "qty": 297,
+    "qty": 296,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/WR1300_wr_01.jpg"
    },
    {
-    "brand": "Cudy",
-    "title": "Cudy AX3000 Wi-Fi 6 Mesh Kit 1 Pack - White",
+    "brand": "Xiaomi",
+    "title": "Xiaomi AX3000T Wi-Fi 6 Dual-Band Gigabit Mesh Router- White",
     "spec": "Wi-Fi 6",
-    "price": "R1 193",
-    "price_n": 1193,
-    "sku": "M3000W 1PACK",
-    "handle": "cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "url": "/products/cudy-ax3000-wi-fi-6-mesh-kit-1-pack-white",
-    "qty": 160,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/Cudy_M3000W-1PACK_wr_01a.jpg"
+    "price": "R1 262",
+    "price_n": 1262,
+    "sku": "DVB4423GL",
+    "handle": "xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
+    "url": "/products/xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
+    "qty": 41,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
     "brand": "Mercusys",
@@ -1291,6 +1303,18 @@
   ],
   "photo": [
    {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Portable Photo Printer 1S- Silver",
+    "spec": "Printers",
+    "price": "R1 861",
+    "price_n": 1861,
+    "sku": "BHR9974GL",
+    "handle": "xiaomi-portable-photo-printer-1s-silver",
+    "url": "/products/xiaomi-portable-photo-printer-1s-silver",
+    "qty": 77,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9974GL_Xiaomi-Portable-Photo-Printer-S1_04.jpeg"
+   },
+   {
     "brand": "HP",
     "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
     "spec": "Printers",
@@ -1511,7 +1535,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 21,
+    "qty": 20,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1904,7 +1928,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 256,
+    "qty": 254,
     "sku": "GU30WPRO"
    },
    {
@@ -1984,39 +2008,39 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Humidifier 2",
-    "spec": "Appliances",
-    "price": "R1 213",
-    "price_n": 1213,
-    "sku": "BHR6026EU",
-    "handle": "xiaomi-smart-humidifier-2",
-    "url": "/products/xiaomi-smart-humidifier-2",
-    "qty": 199,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/BHR6026EU_wr_01a.jpg"
+    "title": "Xiaomi Smart Camera C400",
+    "spec": "Smart Home",
+    "price": "R1 214",
+    "price_n": 1214,
+    "sku": "BHR6619GL",
+    "handle": "xiaomi-smart-camera-c400",
+    "url": "/products/xiaomi-smart-camera-c400",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Pet Food Feeder 2",
-    "spec": "Appliances",
-    "price": "R2 142",
-    "price_n": 2142,
-    "sku": "BHR9030EU",
-    "handle": "xiaomi-smart-pet-food-feeder-2",
-    "url": "/products/xiaomi-smart-pet-food-feeder-2",
-    "qty": 120,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/BHR9030EU_wr_01a.jpg"
+    "title": "Xiaomi CW500 Dual Outdoor 2.5K Wi-Fi 6 Smart Security Camera – White",
+    "spec": "Wi-Fi 6",
+    "price": "R2 138",
+    "price_n": 2138,
+    "sku": "BHR9402EU",
+    "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
+    "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
+    "qty": 95,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Air Purifier 4 Pro",
+    "title": "Xiaomi Smart Steam Air Fryer 7L",
     "spec": "Appliances",
-    "price": "R6 979",
-    "price_n": 6979,
-    "sku": "BHR5056EU",
-    "handle": "xiaomi-smart-air-purifier-4-pro",
-    "url": "/products/xiaomi-smart-air-purifier-4-pro",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR5056EU_Xiaomi-Smart-Air-Purifier-4-Pro-White_wr_01a.jpg"
+    "price": "R5 121",
+    "price_n": 5121,
+    "sku": "BHR08U4EU",
+    "handle": "xiaomi-smart-steam-air-fryer-7l",
+    "url": "/products/xiaomi-smart-steam-air-fryer-7l",
+    "qty": 102,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR08U4EU-_Xiaomi-Smart-Steam-Air-Fryer-7L_wr01.jpeg"
    }
   ],
   "audio": [
@@ -2078,16 +2102,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell WH3024 Wired Headset",
+    "brand": "Port",
+    "title": "Port 912001 Wired Headset",
     "spec": "Headsets",
-    "price": "R1 239",
-    "price_n": 1239,
-    "sku": "520-BBDH",
-    "handle": "dell-wh3024-wired-headset",
-    "url": "/products/dell-wh3024-wired-headset",
-    "qty": 99,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/5/2/520_BBDH_a863.png"
+    "price": "R1 245",
+    "price_n": 1245,
+    "sku": "912001",
+    "handle": "port-912001-wired-headset",
+    "url": "/products/port-912001-wired-headset",
+    "qty": 51,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
    },
    {
     "brand": "HP",
@@ -2150,16 +2174,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/MD112-wr-01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 65W Smart AC Adapter (H6Y89AA-P)",
-    "spec": "Cables And Adapters",
+    "brand": "Targus",
+    "title": "Targus DEFCON Ultimate Universal Resettable Combination Lock Wedge lock Kensington Nano",
+    "spec": "Accessories",
     "price": "R439",
     "price_n": 439,
-    "sku": "H6Y89AA-P",
-    "handle": "hp-65w-smart-ac-adapter-h6y89aa-p",
-    "url": "/products/hp-65w-smart-ac-adapter-h6y89aa-p",
+    "sku": "ASP96RGLX",
+    "handle": "targus-defcon-ultimate-universal-resettable-combination-lock-wedge-lock-kensington-nano",
+    "url": "/products/targus-defcon-ultimate-universal-resettable-combination-lock-wedge-lock-kensington-nano",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/H6Y89AA-P_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/ASP96RGLX_default.png"
    },
    {
     "brand": "HP",
@@ -2570,7 +2594,7 @@
     "sku": "BHR07VOGL",
     "handle": "xiaomi-smart-camera-c100",
     "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 4,
+    "qty": 94,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
    },
    {
@@ -2606,7 +2630,7 @@
     "sku": "BHR089AEU",
     "handle": "xiaomi-smart-camera-c500",
     "url": "/products/xiaomi-smart-camera-c500",
-    "qty": 9,
+    "qty": 44,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR089AEU_Xiaomi-Smart-Camera-C500_wr_01a.jpg"
    },
    {
@@ -2618,7 +2642,7 @@
     "sku": "BHR8755EU",
     "handle": "xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
     "url": "/products/xiaomi-smart-camera-c500-dual-4mp-360deg-ptz-ai-detection-night-vision",
-    "qty": 19,
+    "qty": 105,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/Xiaomi-Smart-Camera-C500-Dual-Front.jpg"
    }
   ],
@@ -2637,18 +2661,6 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 2MP",
-    "spec": "2MP",
-    "price": "R1 098",
-    "price_n": 1098,
-    "sku": "DS-2CV2021G2-IDW-2.8",
-    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
-    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-2mp",
-    "qty": 44,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
-   },
-   {
-    "brand": "Hikvision",
     "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
     "spec": "4MP",
     "price": "R1 174",
@@ -2658,6 +2670,18 @@
     "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
     "qty": 4,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Outdoor Camera CW100 Dual",
+    "spec": "Smart Home",
+    "price": "R1 391",
+    "price_n": 1391,
+    "sku": "BHR07UIEU",
+    "handle": "xiaomi-outdoor-camera-cw100-dual",
+    "url": "/products/xiaomi-outdoor-camera-cw100-dual",
+    "qty": 71,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07UIEU_Xiaomi-Outdoor-Camera-CW100-Dual-White_wr_01a.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2685,15 +2709,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Outdoor Camera CW300",
-    "spec": "Smart Home",
-    "price": "R1 579",
-    "price_n": 1579,
-    "sku": "BHR8097EU",
-    "handle": "xiaomi-outdoor-camera-cw300",
-    "url": "/products/xiaomi-outdoor-camera-cw300",
-    "qty": 154,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/BHR8097EU_wr_01.jpg"
+    "title": "Xiaomi CW500 Dual Outdoor 2.5K Wi-Fi 6 Smart Security Camera – White",
+    "spec": "Wi-Fi 6",
+    "price": "R2 138",
+    "price_n": 2138,
+    "sku": "BHR9402EU",
+    "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
+    "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
+    "qty": 95,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
   "wifi_card": [
@@ -2706,7 +2730,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 208,
+    "qty": 178,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -3178,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-15T12:01:54Z",
+ "generated": "2026-12-15T13:02:09Z",
  "v": 3
 }
