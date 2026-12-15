@@ -714,16 +714,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6416EU_Xiaomi-A24i-2026-24-inch-144Hz-Full-HD-1080P-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 23.8\" FHD IPS Monitor",
+    "brand": "Dell",
+    "title": "Dell Pro P24 23.8\" FHD IPS Monitor",
     "spec": "23.8\" screen",
-    "price": "R3 361",
-    "price_n": 3361,
-    "sku": "9U5J5UT",
-    "handle": "hp-series-3-pro-23-8-fhd-ips-monitor",
-    "url": "/products/hp-series-3-pro-23-8-fhd-ips-monitor",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5J5UT_61c4.jpg"
+    "price": "R3 455",
+    "price_n": 3455,
+    "sku": "210-BVKM",
+    "handle": "dell-pro-p24-23-8-fhd-ips-monitor",
+    "url": "/products/dell-pro-p24-23-8-fhd-ips-monitor",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BVKM_290f.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1266,27 +1266,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
+    "title": "HP 410A Magenta LaserJet M452/MFP M477",
     "spec": "Printers",
-    "price": "R2 958",
-    "price_n": 2958,
-    "sku": "4A8D4A",
-    "handle": "hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
-    "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "price": "R2 947",
+    "price_n": 2947,
+    "sku": "CF413A",
+    "handle": "hp-410a-magenta-laserjet-m452-mfp-m477",
+    "url": "/products/hp-410a-magenta-laserjet-m452-mfp-m477",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP OfficeJet Pro 9730 Wide Format Printer. Fun All-in-One Printer (537P5C)",
+    "title": "HP OfficeJet Mobile 202 Wireless Printer (N4K99C)",
     "spec": "Printers",
-    "price": "R5 606",
-    "price_n": 5606,
-    "sku": "537P5C",
-    "handle": "hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
-    "url": "/products/hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/537P5C_default.png"
+    "price": "R6 182",
+    "price_n": 6182,
+    "sku": "N4K99C",
+    "handle": "hp-officejet-mobile-202-wireless-printer-n4k99c",
+    "url": "/products/hp-officejet-mobile-202-wireless-printer-n4k99c",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/N4K99C_default.jpg"
    }
   ],
   "photo": [
@@ -2097,7 +2097,7 @@
     "sku": "912001",
     "handle": "port-912001-wired-headset",
     "url": "/products/port-912001-wired-headset",
-    "qty": 50,
+    "qty": 51,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
    },
    {
@@ -2221,16 +2221,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
-    "spec": "Keyboards",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "WX-CO101",
-    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "qty": 238,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
+    "brand": "Port",
+    "title": "Port Expert Wireless Black Mouse (900720)",
+    "spec": "Wired Mouse",
+    "price": "R377",
+    "price_n": 377,
+    "sku": "900720",
+    "handle": "port-expert-wireless-black-mouse-900720",
+    "url": "/products/port-expert-wireless-black-mouse-900720",
+    "qty": 138,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
     "brand": "Redragon",
@@ -2717,7 +2717,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 8,
+    "qty": 9,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2729,7 +2729,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 399,
+    "qty": 400,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3189,6 +3189,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-14T20:01:34Z",
+ "generated": "2026-12-15T04:01:42Z",
  "v": 3
 }
