@@ -554,16 +554,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R2 263",
-    "price_n": 2263,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 126,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
+    "brand": "Xiaomi",
+    "title": "Xiaomi A24i 2026 24″ 144Hz Full HD 1080P IPS Office Monitor",
+    "spec": "24\" screen",
+    "price": "R2 269",
+    "price_n": 2269,
+    "sku": "ELA6416EU",
+    "handle": "xiaomi-a24i-2026-24-144hz-full-hd-1080p-ips-office-monitor",
+    "url": "/products/xiaomi-a24i-2026-24-144hz-full-hd-1080p-ips-office-monitor",
+    "qty": 209,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6416EU_Xiaomi-A24i-2026-24-inch-144Hz-Full-HD-1080P-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -714,16 +714,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "LG",
-    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
+    "brand": "Dell",
+    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 364",
-    "price_n": 2364,
-    "sku": "27BF410B-B.AFBQ",
-    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
-    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
-    "qty": 36,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
+    "price": "R2 384",
+    "price_n": 2384,
+    "sku": "210-BWPH",
+    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
+    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
+    "qty": 69,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
    },
    {
     "brand": "Dell",
@@ -760,7 +760,7 @@
     "price": "R442",
     "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
     "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
-    "qty": 48,
+    "qty": 43,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
     "sku": "LAL-R1818"
    },
@@ -1940,7 +1940,7 @@
     "sku": "ATOM V350",
     "handle": "antec-atom-v350-non-modular-power-supply",
     "url": "/products/antec-atom-v350-non-modular-power-supply",
-    "qty": 220,
+    "qty": 218,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-16T13:02:18Z",
+ "generated": "2026-12-16T14:02:19Z",
  "v": 3
 }
