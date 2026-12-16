@@ -574,7 +574,7 @@
     "sku": "ELA6364EU",
     "handle": "xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
     "url": "/products/xiaomi-g24i-2026-24-200hz-full-hd-1080p-ips-gaming-monitor",
-    "qty": 104,
+    "qty": 132,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/ELA6364EU_Xiaomi-G24i-2026-24%E2%80%B3-Full-HD-1080p-IPS-Gaming-Monitor_wr_01c.jpg"
    },
    {
@@ -2098,7 +2098,7 @@
     "sku": "RD-H894",
     "handle": "redragon-h894-titan-wireless-gaming-headset-black",
     "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 149,
+    "qty": 146,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
@@ -2170,7 +2170,7 @@
     "sku": "RD-P031",
     "handle": "redragon-mousepad-flick-l-400x450-bk",
     "url": "/products/redragon-mousepad-flick-l-400x450-bk",
-    "qty": 173,
+    "qty": 121,
     "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
@@ -2234,16 +2234,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Expert Wireless Black Mouse (900720)",
-    "spec": "Wired Mouse",
-    "price": "R377",
-    "price_n": 377,
-    "sku": "900720",
-    "handle": "port-expert-wireless-black-mouse-900720",
-    "url": "/products/port-expert-wireless-black-mouse-900720",
-    "qty": 138,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
+    "spec": "Keyboards",
+    "price": "R371",
+    "price_n": 371,
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 236,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-16T10:01:59Z",
+ "generated": "2026-12-16T11:02:11Z",
  "v": 3
 }
