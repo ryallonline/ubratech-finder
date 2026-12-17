@@ -182,7 +182,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 52,
+    "qty": 51,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -1182,7 +1182,7 @@
     "sku": "DVB4484GL",
     "handle": "xiaomi-mesh-system-ac1200-3-pack",
     "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 63,
+    "qty": 60,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
    },
    {
@@ -1447,7 +1447,7 @@
     "sku": "470-BGCG",
     "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
     "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 30,
+    "qty": 29,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
@@ -1485,7 +1485,7 @@
     "sku": "470-BGCG",
     "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
     "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 30,
+    "qty": 29,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
@@ -1523,7 +1523,7 @@
     "sku": "CR113-20291",
     "handle": "ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
-    "qty": 144,
+    "qty": 139,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20291_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB-5Gbps-Data-Transfer-%E2%80%93-1m_wr_01.jpg"
    },
    {
@@ -1586,7 +1586,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 171,
+    "qty": 251,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1797,16 +1797,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
+    "brand": "MSI",
+    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
     "spec": "Storage",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PVP301TB28UDG",
-    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "qty": 17,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
+    "price": "R2 229",
+    "price_n": 2229,
+    "sku": "M461M2NVME500GB",
+    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
+    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
+    "qty": 20,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
     "brand": "Seagate",
@@ -2294,7 +2294,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 396,
+    "qty": 381,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T11:02:23Z",
+ "generated": "2026-12-17T12:01:48Z",
  "v": 3
 }
