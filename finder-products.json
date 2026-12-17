@@ -37,16 +37,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DFHEA.002_default.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus VivoBook Go 15\" Intel N150 8GB 256GB Win 11 Home Notebook - Mixed Black",
-    "spec": "Intel N150 · 15\" screen · 8GB RAM",
-    "price": "R9 065",
-    "price_n": 9065,
-    "sku": "E1504TA-N82B0W",
-    "handle": "asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
-    "url": "/products/asus-vivobook-go-15-intel-n150-8gb-256gb-win-11-home-notebook-mixed-black",
-    "qty": 376,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__42__340b.png"
+    "brand": "Acer",
+    "title": "Acer LITE 14 R3 5400U 8 512 14\" FHD IPS SLIM BEZEL Windows 11 Home",
+    "spec": "14\" screen",
+    "price": "R10 073",
+    "price_n": 10073,
+    "sku": "NX.DQNEA.001",
+    "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
+    "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
+    "qty": 49,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -98,16 +98,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R19 013",
-    "price_n": 19013,
-    "sku": "NX.EMBEA.004",
-    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
-    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -149,15 +149,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 11,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R40 402",
+    "price_n": 40402,
+    "sku": "BTO212_PB13250_EMEA",
+    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -567,15 +567,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "title": "HP Series 3 Pro 22\" FHD Monitor",
+    "spec": "22\" screen",
+    "price": "R3 109",
+    "price_n": 3109,
+    "sku": "9U5A2AA",
+    "handle": "hp-series-3-pro-22-fhd-monitor",
+    "url": "/products/hp-series-3-pro-22-fhd-monitor",
+    "qty": 26,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
    },
    {
     "brand": "Samsung",
@@ -598,7 +598,7 @@
     "price": "R6 260",
     "handle": "dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
     "url": "https://ubratech.co.za/products/dell-ultrasharp-24-usb-c-hub-monitor-u2424he-60-47cm-23-8",
-    "qty": 45,
+    "qty": 42,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKJF_default.png",
     "sku": "210-BKJF"
    },
@@ -628,15 +628,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 27 Plus 4K USB-C Hub Monitor - P2725QE, 68.6cm (27.0\")",
-    "spec": "27.0\" screen",
-    "price": "R9 812",
-    "price_n": 9812,
-    "sku": "210-BRDS",
-    "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 16,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
+    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
+    "spec": "27\" screen",
+    "price": "R10 423",
+    "price_n": 10423,
+    "sku": "210-BKTV",
+    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "qty": 24,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
    },
    {
     "brand": "Asus",
@@ -676,28 +676,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Odyssey G55C Gaming 1000R 32\" QHD Monitor (LS32CG552EAXXA)",
-    "spec": "32\" screen",
-    "price": "R5 237",
-    "price_n": 5237,
-    "sku": "LS32CG552EAXXA",
-    "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
+    "brand": "LG",
+    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
+    "spec": "34\" screen",
+    "price": "R6 673",
+    "price_n": 6673,
+    "sku": "34U601B-B.AFBQ",
+    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ProArt 27\" QHD 1440p IPS 144Hz Monitor with USB Type-C 96W PD",
-    "spec": "27\" screen",
-    "price": "R9 108",
-    "price_n": 9108,
-    "sku": "PA278CGRV",
-    "handle": "asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "url": "/products/asus-proart-27-qhd-1440p-ips-144hz-monitor-with-usb-type-c-96w-pd",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PA278CGRV_Asus_ProArt_27_QHD_1440p_IPS_144Hz_Monit_wr_01.png"
+    "brand": "Dell",
+    "title": "Dell Alienware 27 4K QD-OLED 240Hz Gaming Monitor (210-BQWV)",
+    "spec": "Monitors And Displays",
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "210-BQWV",
+    "handle": "dell-alienware-27-4k-qd-oled-240hz-gaming-monitor-210-bqwv",
+    "url": "/products/dell-alienware-27-4k-qd-oled-240hz-gaming-monitor-210-bqwv",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQWV_default.png"
    }
   ],
   "multi": [
@@ -714,28 +714,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
+    "brand": "LG",
+    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 384",
-    "price_n": 2384,
-    "sku": "210-BWPH",
-    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "qty": 68,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
+    "price": "R2 364",
+    "price_n": 2364,
+    "sku": "27BF410B-B.AFBQ",
+    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
+    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
+    "qty": 28,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 27\" FHD IPS 5ms Monitor",
+    "brand": "Xiaomi",
+    "title": "Xiaomi A27Qi 2026 27\" inch 120Hz 2K IPS Office Monitor",
     "spec": "27\" screen",
-    "price": "R3 877",
-    "price_n": 3877,
-    "sku": "B0CG8AS",
-    "handle": "hp-series-3-pro-27-fhd-ips-5ms-monitor",
-    "url": "/products/hp-series-3-pro-27-fhd-ips-5ms-monitor",
-    "qty": 10,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/0/B0CG8AS_da71.jpg"
+    "price": "R3 943",
+    "price_n": 3943,
+    "sku": "ELA6568EU",
+    "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
+    "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
+    "qty": 104,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -849,7 +849,7 @@
     "price": "R2 569",
     "handle": "apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "https://ubratech.co.za/products/apc-backup-ups-1200va-1-2kva-650w-ups-tower-rack-mount-included-no-rack-type-n-a-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 11,
+    "qty": 7,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BX1200MI_default.jpg",
     "sku": "BX1200MI"
    },
@@ -961,7 +961,7 @@
     "sku": "SMC2000I-2U",
     "handle": "apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "/products/apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 5,
+    "qty": 4,
     "image": "https://s3.amazonaws.com/tarsus.co.za/SMC2000I-2U_default.jpg"
    }
   ],
@@ -1038,7 +1038,7 @@
     "sku": "DVB4423GL",
     "handle": "xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
     "url": "/products/xiaomi-ax3000t-wi-fi-6-dual-band-gigabit-mesh-router-white",
-    "qty": 40,
+    "qty": 39,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4423GL_-Xiaomi-AX3000T-Wi-Fi-6-Dual-Band-Gigabit-Mesh-Router_wr_01.jpeg"
    },
    {
@@ -1311,7 +1311,7 @@
     "sku": "BHR9974GL",
     "handle": "xiaomi-portable-photo-printer-1s-silver",
     "url": "/products/xiaomi-portable-photo-printer-1s-silver",
-    "qty": 77,
+    "qty": 76,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9974GL_Xiaomi-Portable-Photo-Printer-S1_04.jpeg"
    },
    {
@@ -1523,7 +1523,7 @@
     "sku": "CR113-20291",
     "handle": "ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
-    "qty": 139,
+    "qty": 137,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20291_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB-5Gbps-Data-Transfer-%E2%80%93-1m_wr_01.jpg"
    },
    {
@@ -1535,7 +1535,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 20,
+    "qty": 18,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1586,7 +1586,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 251,
+    "qty": 250,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1952,7 +1952,7 @@
     "sku": "R-PF650X-HD0B-JGEU",
     "handle": "deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
     "url": "/products/deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
-    "qty": 5,
+    "qty": 3,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/R-PF650X-HD0B-JGEU_DeepCool_PF650-X_650W_80_PLUS_Bronze_Non_wr_01.png"
    },
    {
@@ -2027,7 +2027,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 67,
+    "qty": 56,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    },
    {
@@ -2091,27 +2091,27 @@
    },
    {
     "brand": "Redragon",
-    "title": "REDRAGON Over-Ear AURORA Gaming Headset - Black",
+    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
     "spec": "Headsets",
     "price": "R655",
     "price_n": 655,
-    "sku": "RD-H376BR",
-    "handle": "redragon-over-ear-aurora-gaming-headset-black",
-    "url": "/products/redragon-over-ear-aurora-gaming-headset-black",
-    "qty": 202,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-H376BR_wr_01.jpg"
+    "sku": "RD-H894",
+    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
+    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
+    "qty": 146,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell WH3024 Wired Headset",
+    "brand": "Port",
+    "title": "Port 912001 Wired Headset",
     "spec": "Headsets",
-    "price": "R1 239",
-    "price_n": 1239,
-    "sku": "520-BBDH",
-    "handle": "dell-wh3024-wired-headset",
-    "url": "/products/dell-wh3024-wired-headset",
-    "qty": 99,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/5/2/520_BBDH_a863.png"
+    "price": "R1 245",
+    "price_n": 1245,
+    "sku": "912001",
+    "handle": "port-912001-wired-headset",
+    "url": "/products/port-912001-wired-headset",
+    "qty": 51,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
    },
    {
     "brand": "HP",
@@ -2235,15 +2235,15 @@
    },
    {
     "brand": "Port",
-    "title": "Port Connect Ergo Shape Bluetooth Rechargeable Mouse",
-    "spec": "Mice",
-    "price": "R384",
-    "price_n": 384,
-    "sku": "910007",
-    "handle": "port-connect-ergo-shape-bluetooth-rechargeable-mouse",
-    "url": "/products/port-connect-ergo-shape-bluetooth-rechargeable-mouse",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/910007_.PORT-MOUSE-ERGO-RECHARGEABLE-BT-RIGHT_wr_08.jpg"
+    "title": "Port Expert Wireless Black Mouse (900720)",
+    "spec": "Wired Mouse",
+    "price": "R377",
+    "price_n": 377,
+    "sku": "900720",
+    "handle": "port-expert-wireless-black-mouse-900720",
+    "url": "/products/port-expert-wireless-black-mouse-900720",
+    "qty": 138,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
     "brand": "Targus",
@@ -2630,7 +2630,7 @@
     "sku": "BHR089AEU",
     "handle": "xiaomi-smart-camera-c500",
     "url": "/products/xiaomi-smart-camera-c500",
-    "qty": 37,
+    "qty": 33,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR089AEU_Xiaomi-Smart-Camera-C500_wr_01a.jpg"
    },
    {
@@ -2692,7 +2692,7 @@
     "sku": "BHR07UIEU",
     "handle": "xiaomi-outdoor-camera-cw100-dual",
     "url": "/products/xiaomi-outdoor-camera-cw100-dual",
-    "qty": 61,
+    "qty": 49,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07UIEU_Xiaomi-Outdoor-Camera-CW100-Dual-White_wr_01a.jpg"
    },
    {
@@ -2716,7 +2716,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 67,
+    "qty": 56,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T12:01:48Z",
+ "generated": "2026-12-17T13:02:14Z",
  "v": 3
 }
