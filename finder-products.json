@@ -144,20 +144,20 @@
     "sku": "E40X3ET",
     "handle": "hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
     "url": "/products/hp-probook-4-g2a-16-ryzen-7-250-16gb-512gb-win-11-pro-notebook",
-    "qty": 11,
+    "qty": 10,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__81__3cd2.png"
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 13 Plus Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO212_PB13250_EMEA)",
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R40 402",
-    "price_n": 40402,
-    "sku": "BTO212_PB13250_EMEA",
-    "handle": "dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "url": "/products/dell-pro-13-plus-laptop-core-ultra-7-bto212_pb13250_emea",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO212_PB13250_EMEA_default.jpg"
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -284,7 +284,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 25,
+    "qty": 27,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -346,7 +346,7 @@
     "sku": "BY6U5ET",
     "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
     "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "qty": 11,
+    "qty": 8,
     "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
    },
    {
@@ -567,15 +567,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP Series 3 Pro 22\" FHD Monitor",
-    "spec": "22\" screen",
-    "price": "R3 109",
-    "price_n": 3109,
-    "sku": "9U5A2AA",
-    "handle": "hp-series-3-pro-22-fhd-monitor",
-    "url": "/products/hp-series-3-pro-22-fhd-monitor",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "Samsung",
@@ -726,16 +726,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi A27Qi 2026 27\" inch 120Hz 2K IPS Office Monitor",
-    "spec": "27\" screen",
-    "price": "R3 943",
-    "price_n": 3943,
-    "sku": "ELA6568EU",
-    "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 104,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro 24 Plus Monitor - P2425D, 60.5cm (23.8\")",
+    "spec": "23.8\" screen",
+    "price": "R4 888",
+    "price_n": 4888,
+    "sku": "210-BQMX",
+    "handle": "dell-pro-24-plus-qhd-monitor-p2425d",
+    "url": "/products/dell-pro-24-plus-qhd-monitor-p2425d",
+    "qty": 3,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQMX_default.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1026,7 +1026,7 @@
     "sku": "WR1300",
     "handle": "cudy-ac1200-gigabit-wi-fi-mesh-router",
     "url": "/products/cudy-ac1200-gigabit-wi-fi-mesh-router",
-    "qty": 296,
+    "qty": 293,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/WR1300_wr_01.jpg"
    },
    {
@@ -1260,7 +1260,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 43,
+    "qty": 39,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1347,7 +1347,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 43,
+    "qty": 39,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1423,7 +1423,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 21,
+    "qty": 17,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1797,28 +1797,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "MSI",
-    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
+    "brand": "Patriot",
+    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
     "spec": "Storage",
-    "price": "R2 229",
-    "price_n": 2229,
-    "sku": "M461M2NVME500GB",
-    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
-    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 20,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
+    "price": "R2 265",
+    "price_n": 2265,
+    "sku": "PVP301TB28UDG",
+    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "Seagate",
-    "title": "Seagate Ironwolf Pro 4TB 256MB 7200 RPM 3.5″ SATA HDD",
-    "spec": "3.5\" screen",
-    "price": "R5 319",
-    "price_n": 5319,
-    "sku": "ST4000NT001",
-    "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "qty": 15,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
+    "brand": "Proline",
+    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
+    "spec": "Storage",
+    "price": "R5 344",
+    "price_n": 5344,
+    "sku": "SNV3SM3-1T0",
+    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "qty": 11,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1917,7 +1917,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 11,
+    "qty": 10,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -1940,7 +1940,7 @@
     "sku": "ATOM V350",
     "handle": "antec-atom-v350-non-modular-power-supply",
     "url": "/products/antec-atom-v350-non-modular-power-supply",
-    "qty": 218,
+    "qty": 217,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
@@ -2174,16 +2174,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/BHR087GGL_Xiaomi-3A-USB-A-to-USB-Type-C-Cable-1M-White_wr_07a.jpg"
    },
    {
-    "brand": "Hdcvt",
-    "title": "HDCVT SWITCH HDMI 2.0 5-1",
+    "brand": "Redragon",
+    "title": "Redragon GCP06 24-Pin ARGB Extension Power Cable",
     "spec": "Cables And Adapters",
-    "price": "R437",
-    "price_n": 437,
-    "sku": "HDS-B51",
-    "handle": "hdcvt-switch-hdmi-2-0-5-1",
-    "url": "/products/hdcvt-switch-hdmi-2-0-5-1",
-    "qty": 150,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2020/11/AC0224000734_wr_01a.jpg"
+    "price": "R428",
+    "price_n": 428,
+    "sku": "RD-GCP06",
+    "handle": "redragon-gcp06-24-pin-argb-extension-power-cable",
+    "url": "/products/redragon-gcp06-24-pin-argb-extension-power-cable",
+    "qty": 57,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/RD-GCP06_Redragon-GCP06-24-Pin-ARGB-Extension-Power-Cable-%E2%80%93-Black_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -2294,7 +2294,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 381,
+    "qty": 376,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -2344,7 +2344,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1008,
+    "qty": 1007,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2394,7 +2394,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1008,
+    "qty": 1007,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T14:02:04Z",
+ "generated": "2026-12-17T15:02:25Z",
  "v": 3
 }
