@@ -453,16 +453,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
-    "spec": "Ryzen 9 · 1TB SSD",
-    "price": "R50 621",
-    "price_n": 50621,
-    "sku": "G614PP-91610GR0W",
-    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
+    "brand": "Acer",
+    "title": "Acer Predator HELIOS NEO 16 Gaming Laptop 16″ Laptop — Core Ultra 9 · 1024GB SSD",
+    "spec": "Core Ultra 9 · 16\" screen · 1024GB SSD",
+    "price": "R50 255",
+    "price_n": 50255,
+    "sku": "NH.U42EA.005",
+    "handle": "acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
+    "url": "/products/acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/NH_U42EA_005_Acer_Predator_HELIOS_NEO_16_Gaming_Lapto_wr_01.png"
    },
    {
     "brand": "Dell",
@@ -2294,7 +2294,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 406,
+    "qty": 403,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -2344,7 +2344,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1039,
+    "qty": 1024,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2394,7 +2394,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1039,
+    "qty": 1024,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T07:03:00Z",
+ "generated": "2026-12-17T08:02:39Z",
  "v": 3
 }
