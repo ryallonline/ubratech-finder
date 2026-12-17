@@ -1917,7 +1917,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 10,
+    "qty": 11,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -2174,16 +2174,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/BHR087GGL_Xiaomi-3A-USB-A-to-USB-Type-C-Cable-1M-White_wr_07a.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon GCP06 24-Pin ARGB Extension Power Cable",
-    "spec": "Cables And Adapters",
-    "price": "R428",
-    "price_n": 428,
-    "sku": "RD-GCP06",
-    "handle": "redragon-gcp06-24-pin-argb-extension-power-cable",
-    "url": "/products/redragon-gcp06-24-pin-argb-extension-power-cable",
-    "qty": 57,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/RD-GCP06_Redragon-GCP06-24-Pin-ARGB-Extension-Power-Cable-%E2%80%93-Black_wr_01a.jpg"
+    "brand": "Targus",
+    "title": "Targus Wireless Presenter With Laser Pointer, lear & intuitive… (AMP13EU)",
+    "spec": "Accessories",
+    "price": "R427",
+    "price_n": 427,
+    "sku": "AMP13EU",
+    "handle": "targus-wireless-presenter-with-laser-pointer-lear-intuitive-amp13eu",
+    "url": "/products/targus-wireless-presenter-with-laser-pointer-lear-intuitive-amp13eu",
+    "qty": 64,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/AMP13EU_default.jpg"
    },
    {
     "brand": "HP",
@@ -2730,7 +2730,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 138,
+    "qty": 133,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2742,7 +2742,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 285,
+    "qty": 281,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T15:02:25Z",
+ "generated": "2026-12-17T16:01:46Z",
  "v": 3
 }
