@@ -1427,28 +1427,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect 5-in-1 USB Type-C 4K Docking Station",
+    "brand": "Winx",
+    "title": "WINX CONNECT Pro 6-in-1 Type-C Hub",
     "spec": "Docking Station",
-    "price": "R307",
-    "price_n": 307,
-    "sku": "900162",
-    "handle": "port-connect-5-in-1-usb-type-c-4k-docking-station",
-    "url": "/products/port-connect-5-in-1-usb-type-c-4k-docking-station",
-    "qty": 51,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900162_Port-Connect-5-in-1-USB-Type-C-4K-Docking-Station-Grey_wr_01a.jpg"
+    "price": "R491",
+    "price_n": 491,
+    "sku": "WX-HB111",
+    "handle": "winx-connect-pro-6-in-1-type-c-hub",
+    "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
+    "qty": 251,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
+    "brand": "Dell",
+    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
     "spec": "Docking Station",
-    "price": "R2 267",
-    "price_n": 2267,
-    "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "qty": 29,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
+    "price": "R1 489",
+    "price_n": 1489,
+    "sku": "470-BGCG",
+    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
     "brand": "Targus",
@@ -1477,16 +1477,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
-    "brand": "Targus",
-    "title": "Targus - USB-C Multi-Function DisplayPort Alt Triple Video with 85W… (DOCK430EUZ)",
+    "brand": "Dell",
+    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
     "spec": "Docking Station",
-    "price": "R2 267",
-    "price_n": 2267,
-    "sku": "DOCK430EUZ",
-    "handle": "targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "url": "/products/targus-usb-c-multi-function-displayport-alt-triple-video-with-85w-dock430euz",
-    "qty": 29,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK430EUZ_default.jpg"
+    "price": "R1 489",
+    "price_n": 1489,
+    "sku": "470-BGCG",
+    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
     "brand": "Port2",
@@ -2246,16 +2246,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
+    "brand": "Keychron",
+    "title": "Keychron B1 Pro Ultra-Slim 75% Wireless Keyboard - Ivory White",
     "spec": "Keyboards",
-    "price": "R782",
-    "price_n": 782,
-    "sku": "RD-K582RGB",
-    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
-    "qty": 111,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
+    "price": "R786",
+    "price_n": 786,
+    "sku": "B1P-K8",
+    "handle": "keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "url": "/products/keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
+    "qty": 20,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/B1P-K8_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-16T20:01:23Z",
+ "generated": "2026-12-17T02:56:10Z",
  "v": 3
 }
