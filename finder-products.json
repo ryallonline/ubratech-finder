@@ -234,7 +234,7 @@
     "sku": "PCB_CUBE_N100_4G_HOME",
     "handle": "pcbuilder-cube-n100-4gb-ddr4-128gb-windows-11-home-mini-pc",
     "url": "/products/pcbuilder-cube-n100-4gb-ddr4-128gb-windows-11-home-mini-pc",
-    "qty": 30,
+    "qty": 48,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/PCB_CUBE_N100_4G_HOME_PCBuilder-CUBE-N100-4GB-DDR4-128GB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
@@ -284,7 +284,7 @@
     "sku": "PCB_HOME_I516G",
     "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
     "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 28,
+    "qty": 27,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
    },
    {
@@ -334,7 +334,7 @@
     "sku": "PCB-AIO-FIB24-I5161TB-D5O",
     "handle": "pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-pro-aio-desktop-pc",
     "url": "/products/pcbuilder-fusion-24-intel-core-i5-12400-16gb-ddr5-1tb-windows-11-pro-aio-desktop-pc",
-    "qty": 11,
+    "qty": 10,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB-AIO-FIB24-I5161TB-D5O_PCBuilder-FUSION-24-inch-Intel-Core-i5-12400-16GB-DDR5-1TB-Windows-11-Pro-AiO-Desktop-PC_wr_01.jpg"
    },
    {
@@ -550,7 +550,7 @@
     "sku": "20U401A-B.AFB",
     "handle": "lg-essential-20-wsxga-tn-75hz-monitor",
     "url": "/products/lg-essential-20-wsxga-tn-75hz-monitor",
-    "qty": 47,
+    "qty": 43,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
@@ -664,28 +664,28 @@
     "sku": "UM.QE1EE.G08"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 322pv 21.45\" FHD 100Hz 5ms LED VA Monitor",
-    "spec": "45\" screen",
-    "price": "R2 580",
-    "price_n": 2580,
-    "sku": "HP-9U5A2AA",
-    "handle": "hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "url": "/products/hp-series-3-pro-322pv-21-45-fhd-100hz-5ms-led-va-monitor",
-    "qty": 50,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
+    "brand": "LG",
+    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
+    "spec": "Monitors And Displays",
+    "price": "R2 364",
+    "price_n": 2364,
+    "sku": "27BF410B-B.AFBQ",
+    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
+    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
+    "qty": 28,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Odyssey G55C Gaming 1000R 32\" QHD Monitor (LS32CG552EAXXA)",
-    "spec": "32\" screen",
-    "price": "R5 237",
-    "price_n": 5237,
-    "sku": "LS32CG552EAXXA",
-    "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
+    "brand": "LG",
+    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
+    "spec": "34\" screen",
+    "price": "R6 673",
+    "price_n": 6673,
+    "sku": "34U601B-B.AFBQ",
+    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
     "brand": "Asus",
@@ -714,28 +714,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
+    "brand": "LG",
+    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 384",
-    "price_n": 2384,
-    "sku": "210-BWPH",
-    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
-    "qty": 69,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
+    "price": "R2 364",
+    "price_n": 2364,
+    "sku": "27BF410B-B.AFBQ",
+    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
+    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
+    "qty": 28,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro P24 23.8\" FHD IPS Monitor",
-    "spec": "23.8\" screen",
-    "price": "R3 455",
-    "price_n": 3455,
-    "sku": "210-BVKM",
-    "handle": "dell-pro-p24-23-8-fhd-ips-monitor",
-    "url": "/products/dell-pro-p24-23-8-fhd-ips-monitor",
-    "qty": 99,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BVKM_290f.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 27\" FHD IPS 5ms Monitor",
+    "spec": "27\" screen",
+    "price": "R3 877",
+    "price_n": 3877,
+    "sku": "B0CG8AS",
+    "handle": "hp-series-3-pro-27-fhd-ips-5ms-monitor",
+    "url": "/products/hp-series-3-pro-27-fhd-ips-5ms-monitor",
+    "qty": 10,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/0/B0CG8AS_da71.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1062,7 +1062,7 @@
     "sku": "DVB4458GL",
     "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
     "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
-    "qty": 10,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
@@ -1116,7 +1116,7 @@
     "sku": "DVB4458GL",
     "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
     "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
-    "qty": 10,
+    "qty": 7,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
@@ -1423,7 +1423,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 23,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1435,7 +1435,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 249,
+    "qty": 248,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1447,7 +1447,7 @@
     "sku": "470-BGCG",
     "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
     "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
@@ -1485,7 +1485,7 @@
     "sku": "470-BGCG",
     "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
     "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 31,
+    "qty": 30,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
    },
    {
@@ -1523,7 +1523,7 @@
     "sku": "CR113-20291",
     "handle": "ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-with-micro-usb-5gbps-data-transfer-1m",
-    "qty": 146,
+    "qty": 144,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20291_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB-5Gbps-Data-Transfer-%E2%80%93-1m_wr_01.jpg"
    },
    {
@@ -1854,7 +1854,7 @@
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
-    "qty": 52,
+    "qty": 51,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
@@ -1917,7 +1917,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 12,
+    "qty": 11,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -1991,7 +1991,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 71,
+    "qty": 75,
     "sku": "BHR9664EU"
    },
    {
@@ -2007,16 +2007,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/BHR9479GL_Xiaomi-Smart-Scent-Diffuser-Refill-Rose-and-Lychee_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Smart Humidifier 2",
-    "spec": "Appliances",
-    "price": "R1 213",
-    "price_n": 1213,
-    "sku": "BHR6026EU",
-    "handle": "xiaomi-smart-humidifier-2",
-    "url": "/products/xiaomi-smart-humidifier-2",
-    "qty": 199,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2022/08/BHR6026EU_wr_01a.jpg"
+    "brand": "Hikvision",
+    "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
+    "spec": "4MP",
+    "price": "R1 174",
+    "price_n": 1174,
+    "sku": "DS-2CV2041G2-IDW-2.8",
+    "handle": "hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2027,7 +2027,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 95,
+    "qty": 93,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    },
    {
@@ -2170,20 +2170,20 @@
     "sku": "RD-P031",
     "handle": "redragon-mousepad-flick-l-400x450-bk",
     "url": "/products/redragon-mousepad-flick-l-400x450-bk",
-    "qty": 121,
+    "qty": 165,
     "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
     "brand": "Hdcvt",
-    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
+    "title": "HDCVT SWITCH HDMI 2.0 5-1",
     "spec": "Cables And Adapters",
-    "price": "R438",
-    "price_n": 438,
-    "sku": "HDC-SP914CN",
-    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "qty": 176,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
+    "price": "R437",
+    "price_n": 437,
+    "sku": "HDS-B51",
+    "handle": "hdcvt-switch-hdmi-2-0-5-1",
+    "url": "/products/hdcvt-switch-hdmi-2-0-5-1",
+    "qty": 150,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/11/AC0224000734_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -2246,16 +2246,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
-    "brand": "Keychron",
-    "title": "Keychron B1 Pro Ultra-Slim 75% Wireless Keyboard - Ivory White",
+    "brand": "Redragon",
+    "title": "Redragon SURARA MECHANICAL RGB Gaming Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R786",
-    "price_n": 786,
-    "sku": "B1P-K8",
-    "handle": "keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
-    "url": "/products/keychron-b1-pro-ultra-slim-75-wireless-keyboard-ivory-white",
-    "qty": 20,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/B1P-K8_wr_01a.jpg"
+    "price": "R782",
+    "price_n": 782,
+    "sku": "RD-K582RGB",
+    "handle": "redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "url": "/products/redragon-surara-mechanical-rgb-gaming-keyboard-black",
+    "qty": 73,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/08/RD-K582RGB_Redragon-SURARA-MECHANICAL-RGB-Gaming-Keyboard-%E2%80%93-Black_wr_01a.jpg"
    },
    {
     "brand": "Keychron",
@@ -2594,7 +2594,7 @@
     "sku": "BHR07VOGL",
     "handle": "xiaomi-smart-camera-c100",
     "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 94,
+    "qty": 82,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
    },
    {
@@ -2661,6 +2661,18 @@
    },
    {
     "brand": "Hikvision",
+    "title": "Hikvision Fixed Dome Outdoor Security Camera, 4mm Lens, 2MP",
+    "spec": "2MP",
+    "price": "R1 119",
+    "price_n": 1119,
+    "sku": "DS-2CV2121G2-IDW-4",
+    "handle": "hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
+    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
+    "qty": 15,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
+   },
+   {
+    "brand": "Hikvision",
     "title": "Hikvision Bullet Wireless Outdoor Security Camera, 2.8mm Lens, 4MP",
     "spec": "4MP",
     "price": "R1 174",
@@ -2670,18 +2682,6 @@
     "url": "/products/hikvision-bullet-wireless-outdoor-security-camera-2-8mm-lens-4mp",
     "qty": 4,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2021G2-IDW-wr-01.jpg"
-   },
-   {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Outdoor Camera CW100 Dual",
-    "spec": "Smart Home",
-    "price": "R1 391",
-    "price_n": 1391,
-    "sku": "BHR07UIEU",
-    "handle": "xiaomi-outdoor-camera-cw100-dual",
-    "url": "/products/xiaomi-outdoor-camera-cw100-dual",
-    "qty": 71,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07UIEU_Xiaomi-Outdoor-Camera-CW100-Dual-White_wr_01a.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2716,7 +2716,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 95,
+    "qty": 93,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T09:02:29Z",
+ "generated": "2026-12-17T10:02:24Z",
  "v": 3
 }
