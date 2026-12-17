@@ -98,16 +98,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "brand": "Acer",
+    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R19 013",
+    "price_n": 19013,
+    "sku": "NX.EMBEA.004",
+    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
    },
    {
     "brand": "HP",
@@ -710,20 +710,20 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 68,
+    "qty": 67,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "LG",
-    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
+    "brand": "Dell",
+    "title": "Dell Pro 22 Adjustable Stand E2226HS Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 364",
-    "price_n": 2364,
-    "sku": "27BF410B-B.AFBQ",
-    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
-    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
-    "qty": 36,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
+    "price": "R2 384",
+    "price_n": 2384,
+    "sku": "210-BWPH",
+    "handle": "dell-pro-22-adjustable-stand-e2226hs-monitor",
+    "url": "/products/dell-pro-22-adjustable-stand-e2226hs-monitor",
+    "qty": 69,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWPH_default.jpg"
    },
    {
     "brand": "Dell",
@@ -1435,7 +1435,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 251,
+    "qty": 249,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1559,7 +1559,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 74,
+    "qty": 73,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1586,7 +1586,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 175,
+    "qty": 171,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1797,28 +1797,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "MSI",
-    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
+    "brand": "Patriot",
+    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
     "spec": "Storage",
-    "price": "R2 229",
-    "price_n": 2229,
-    "sku": "M461M2NVME500GB",
-    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
-    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
-    "qty": 20,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
+    "price": "R2 265",
+    "price_n": 2265,
+    "sku": "PVP301TB28UDG",
+    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Optimus GX 7100 1TB NVMe SSD",
-    "spec": "1TB NVMe SSD",
-    "price": "R5 275",
-    "price_n": 5275,
-    "sku": "SDSP71100TAN-000E0",
-    "handle": "sandisk-optimus-gx-7100-1tb-nvme-ssd",
-    "url": "/products/sandisk-optimus-gx-7100-1tb-nvme-ssd",
-    "qty": 113,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSP71100TAN_000E0_d4e8.jpg"
+    "brand": "Seagate",
+    "title": "Seagate Ironwolf Pro 4TB 256MB 7200 RPM 3.5″ SATA HDD",
+    "spec": "3.5\" screen",
+    "price": "R5 319",
+    "price_n": 5319,
+    "sku": "ST4000NT001",
+    "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
+    "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
+    "qty": 15,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2063,7 +2063,7 @@
     "handle": "xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "url": "https://ubratech.co.za/products/xiaomi-sound-outdoor-30w-portable-bluetooth-speaker-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/QBH4261GL_wr_01a.jpg",
-    "qty": 160,
+    "qty": 162,
     "sku": "QBH4261GL"
    },
    {
@@ -2162,28 +2162,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi 3A USB-A to USB Type-C Cable 1M - White",
-    "spec": "Cables And Adapters",
-    "price": "R141",
-    "price_n": 141,
-    "sku": "BHR087GGL",
-    "handle": "xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "url": "/products/xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "qty": 152,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/BHR087GGL_Xiaomi-3A-USB-A-to-USB-Type-C-Cable-1M-White_wr_07a.jpg"
+    "brand": "Redragon",
+    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "spec": "Accessories",
+    "price": "R142",
+    "price_n": 142,
+    "sku": "RD-P031",
+    "handle": "redragon-mousepad-flick-l-400x450-bk",
+    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
+    "qty": 121,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 65W Smart AC Adapter (H6Y89AA-P)",
+    "brand": "Hdcvt",
+    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
     "spec": "Cables And Adapters",
-    "price": "R439",
-    "price_n": 439,
-    "sku": "H6Y89AA-P",
-    "handle": "hp-65w-smart-ac-adapter-h6y89aa-p",
-    "url": "/products/hp-65w-smart-ac-adapter-h6y89aa-p",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/H6Y89AA-P_default.png"
+    "price": "R438",
+    "price_n": 438,
+    "sku": "HDC-SP914CN",
+    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "qty": 176,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2207,7 +2207,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 26,
+    "qty": 22,
     "sku": "920-008685"
    },
    {
@@ -2282,7 +2282,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 563,
+    "qty": 555,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2294,7 +2294,7 @@
     "sku": "DS-2CD2047G2H-LI-2.8MM",
     "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 403,
+    "qty": 396,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
@@ -2332,7 +2332,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 563,
+    "qty": 555,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2418,7 +2418,7 @@
     "sku": "DS-2SE4C425MWG-E_14F0",
     "handle": "hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
     "url": "/products/hikvision-4-4mp-25x-colorvu-ir-network-speed-dome",
-    "qty": 293,
+    "qty": 292,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2SE4C425MWG_E_14F0_09e8.png"
    }
   ],
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T08:02:39Z",
+ "generated": "2026-12-17T09:02:29Z",
  "v": 3
 }
