@@ -33,7 +33,7 @@
     "sku": "NX.DFHEA.002",
     "handle": "acer-lite-14-laptop-celeron",
     "url": "/products/acer-lite-14-laptop-celeron",
-    "qty": 47,
+    "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DFHEA.002_default.png"
    },
    {
@@ -45,7 +45,7 @@
     "sku": "NX.DQNEA.001",
     "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
     "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 49,
+    "qty": 9,
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
    },
    {
@@ -156,7 +156,7 @@
     "sku": "21WT001TZA",
     "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
     "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "qty": 13,
+    "qty": 12,
     "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
@@ -554,16 +554,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
+    "brand": "Samsung",
+    "title": "Samsung Value G3 Flat 24in Monitor 144Hz 3Y warranty",
     "spec": "Monitors And Displays",
-    "price": "R2 263",
-    "price_n": 2263,
-    "sku": "PCB-OM-24",
-    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
-    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
-    "qty": 126,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
+    "price": "R2 014",
+    "price_n": 2014,
+    "sku": "LS24HG314EAXXA",
+    "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
+    "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
    },
    {
     "brand": "HP",
@@ -628,15 +628,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
-    "spec": "27\" screen",
-    "price": "R10 423",
-    "price_n": 10423,
-    "sku": "210-BKTV",
-    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
-    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
-    "qty": 23,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
+    "title": "Dell Pro 27 Plus 4K USB-C Hub Monitor - P2725QE, 68.6cm (27.0\")",
+    "spec": "27.0\" screen",
+    "price": "R9 812",
+    "price_n": 9812,
+    "sku": "210-BRDS",
+    "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
+    "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
+    "qty": 14,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
    },
    {
     "brand": "Asus",
@@ -676,16 +676,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Curved Gaming Monitor G34WQi 2026",
-    "spec": "Monitors And Displays",
-    "price": "R7 885",
-    "price_n": 7885,
-    "sku": "ELA6562EU",
-    "handle": "xiaomi-curved-gaming-monitor-g34wqi-2026",
-    "url": "/products/xiaomi-curved-gaming-monitor-g34wqi-2026",
-    "qty": 104,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/ELA6562EU_Xiaomi_Curved_Gaming_Monitor_G34WQi_2026_wr_03.png"
+    "brand": "LG",
+    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
+    "spec": "34\" screen",
+    "price": "R6 673",
+    "price_n": 6673,
+    "sku": "34U601B-B.AFBQ",
+    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
+    "qty": 24,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
     "brand": "Asus",
@@ -722,7 +722,7 @@
     "sku": "27BF410B-B.AFBQ",
     "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
     "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
-    "qty": 28,
+    "qty": 26,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
@@ -773,7 +773,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 254,
+    "qty": 251,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1048,7 +1048,7 @@
     "sku": "DVB4458GL",
     "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
     "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
-    "qty": 7,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
@@ -1102,7 +1102,7 @@
     "sku": "DVB4458GL",
     "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
     "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
-    "qty": 7,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
@@ -1392,7 +1392,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 17,
+    "qty": 14,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1528,7 +1528,7 @@
     "sku": "DOCK427GL",
     "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
     "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
-    "qty": 70,
+    "qty": 35,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
@@ -1815,28 +1815,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
-    "brand": "GeIL",
-    "title": "GeIL Pristine V 8GB DDR5 5600MHz AMD EXPO Desktop Memory",
+    "brand": "Hiksemi",
+    "title": "Hiksemi Hiker 8GB DDR5 4800MHz Desktop Memory",
     "spec": "Memory",
-    "price": "R2 884",
-    "price_n": 2884,
-    "sku": "GAP58GB5600C46SC",
-    "handle": "geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
-    "url": "/products/geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
-    "qty": 27,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/GAP58GB5600C46SC_GeIL_Pristine_V_8GB_DDR5_5600MHz_AMD_EXP_wr_01.png"
+    "price": "R2 788",
+    "price_n": 2788,
+    "sku": "HSC508U48Z1-8G",
+    "handle": "hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
+    "url": "/products/hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
+    "qty": 162,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
+    "brand": "GeIL",
+    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
     "spec": "Memory",
-    "price": "R5 036",
-    "price_n": 5036,
-    "sku": "PVSR432G360C8K",
-    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 154,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
+    "price": "R4 784",
+    "price_n": 4784,
+    "sku": "GP432GB3200C22SC",
+    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "qty": 48,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1885,7 +1885,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 254,
+    "qty": 251,
     "sku": "GU30WPRO"
    },
    {
@@ -1948,7 +1948,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 75,
+    "qty": 73,
     "sku": "BHR9664EU"
    },
    {
@@ -1989,15 +1989,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Steam Air Fryer 7L",
+    "title": "Xiaomi Smart Double Stack Air Fryer 12L",
     "spec": "Appliances",
-    "price": "R5 121",
-    "price_n": 5121,
-    "sku": "BHR08U4EU",
-    "handle": "xiaomi-smart-steam-air-fryer-7l",
-    "url": "/products/xiaomi-smart-steam-air-fryer-7l",
-    "qty": 102,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR08U4EU-_Xiaomi-Smart-Steam-Air-Fryer-7L_wr01.jpeg"
+    "price": "R5 123",
+    "price_n": 5123,
+    "sku": "BHR0883EU",
+    "handle": "xiaomi-smart-double-stack-air-fryer-12l",
+    "url": "/products/xiaomi-smart-double-stack-air-fryer-12l",
+    "qty": 58,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/BHR0883EU_Xiaomi-Smart-Double-Stack-Air-Fryer-12L_wr_01a.jpg"
    }
   ],
   "audio": [
@@ -2119,28 +2119,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "brand": "Anycubic",
+    "title": "Anycubic Kobra 3 Max 0.4mm Stainless Steel Nozzle",
     "spec": "Accessories",
-    "price": "R142",
-    "price_n": 142,
-    "sku": "RD-P031",
-    "handle": "redragon-mousepad-flick-l-400x450-bk",
-    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
-    "qty": 130,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
+    "price": "R144",
+    "price_n": 144,
+    "sku": "S010364",
+    "handle": "anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
+    "url": "/products/anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
+    "qty": 17,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/S010364_Anycubic_Kobra_3_Max_04mm_Stainless_Stee_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon GCP06 24-Pin ARGB Extension Power Cable",
+    "brand": "Hdcvt",
+    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
     "spec": "Cables And Adapters",
-    "price": "R428",
-    "price_n": 428,
-    "sku": "RD-GCP06",
-    "handle": "redragon-gcp06-24-pin-argb-extension-power-cable",
-    "url": "/products/redragon-gcp06-24-pin-argb-extension-power-cable",
-    "qty": 57,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/RD-GCP06_Redragon-GCP06-24-Pin-ARGB-Extension-Power-Cable-%E2%80%93-Black_wr_01a.jpg"
+    "price": "R438",
+    "price_n": 438,
+    "sku": "HDC-SP914CN",
+    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "qty": 176,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2175,7 +2175,7 @@
     "handle": "logitech-c920s-pro-full-hd-usb-webcam",
     "url": "https://ubratech.co.za/products/logitech-c920s-pro-full-hd-usb-webcam",
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/6/960_001252_9ebb.jpg",
-    "qty": 8,
+    "qty": 16,
     "sku": "960-001252"
    },
    {
@@ -2191,28 +2191,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Expert Wireless Black Mouse (900720)",
+    "brand": "HP",
+    "title": "HP 400 Quiet Wireless Blue Mouse",
     "spec": "Wired Mouse",
-    "price": "R377",
-    "price_n": 377,
-    "sku": "900720",
-    "handle": "port-expert-wireless-black-mouse-900720",
-    "url": "/products/port-expert-wireless-black-mouse-900720",
-    "qty": 138,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
+    "price": "R371",
+    "price_n": 371,
+    "sku": "AZ7B4AA",
+    "handle": "hp-400-quiet-wireless-blue-mouse",
+    "url": "/products/hp-400-quiet-wireless-blue-mouse",
+    "qty": 11,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B4AA_ed00.jpg"
    },
    {
     "brand": "Redragon",
-    "title": "Redragon NOVA K709 65% Wired Gasket RGB Gaming Keyboard - Black",
+    "title": "REDRAGON MECHANICAL Pollux Wired Gaming Keyboard",
     "spec": "Keyboards",
-    "price": "R743",
-    "price_n": 743,
-    "sku": "RD-K709-RGB",
-    "handle": "redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "qty": 52,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-K709-RGB-WR-02.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K628WG-RGB",
+    "handle": "redragon-mechanical-pollux-wired-gaming-keyboard",
+    "url": "/products/redragon-mechanical-pollux-wired-gaming-keyboard",
+    "qty": 7,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-K628WG-RGB_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2389,7 +2389,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 7997,
+    "qty": 2996,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2439,7 +2439,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 7997,
+    "qty": 2996,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2489,7 +2489,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 7997,
+    "qty": 2996,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2539,7 +2539,7 @@
     "sku": "BHR08NBGL",
     "handle": "xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
     "url": "/products/xiaomi-smart-c201-1080p-indoor-wi-fi-security-camera-white",
-    "qty": 99,
+    "qty": 129,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
    },
    {
@@ -2551,7 +2551,7 @@
     "sku": "BHR07VOGL",
     "handle": "xiaomi-smart-camera-c100",
     "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 82,
+    "qty": 84,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
    },
    {
@@ -2687,7 +2687,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 130,
+    "qty": 67,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -2720,17 +2720,17 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link AX3000 Wall-Plate Dual-Band Access Point",
-   "spec": "2x GB RJ45 port, 574Mbps (2.4GHz), 2402Mbps (5GHz), 802.3at/af PoE, Wi",
-   "price": "R1 275",
-   "price_n": 1275,
-   "uid": "UT-59631BD0",
-   "pn": "EAP650-Wall",
-   "handle": "tp-link-ax3000-wall-plate-dual-band-access-point",
-   "url": "/pages/tp-link-ax3000-wall-plate-dual-band-access-point",
+   "brand": "Teltonika",
+   "title": "Teltonika Wi-Fi 4 Industrial Wireless Access Point",
+   "spec": "Wi-Fi Mesh, Fast Roaming, 2x RJ45 ports (10/100), Integrated Din Rail ",
+   "price": "R1 389",
+   "price_n": 1389,
+   "uid": "UT-6C8D50BD",
+   "pn": "DAP140000000",
+   "handle": "teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
+   "url": "/pages/teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/ed/ed27600c9547ba6076365c31df3feec9564b3cbf.jpg",
+   "image": "https://www.miro.co.za/storage/media/images/72/725be88cfb3a387e5b98eca12595621afb7e2f80.webp",
    "enquiry": true
   },
   {
@@ -2748,17 +2748,17 @@
    "enquiry": true
   },
   {
-   "brand": "Ubiquiti",
-   "title": "Ubiquiti UniFi WiFi 7 Lite",
-   "spec": "No PoE Injector included, 4 Spatial Streams, 200+ connections, 2.5GbE ",
-   "price": "R2 510",
-   "price_n": 2510,
-   "uid": "UT-5477E212",
-   "pn": "U7-Lite",
-   "handle": "ubiquiti-unifi-wifi-7-lite-u7-lite",
-   "url": "/pages/ubiquiti-unifi-wifi-7-lite-u7-lite",
+   "brand": "HPE Networking Instant On",
+   "title": "HPE Networking Instant On WiFi 6 Indoor Access Point",
+   "spec": "Dual band, 802.11ax, 1774Mbps, PoE excl, GbE uplink port, 2X2:2 MU-MIM",
+   "price": "R2 522",
+   "price_n": 2522,
+   "uid": "UT-A00C11C3",
+   "pn": "R4W02A",
+   "handle": "hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
+   "url": "/pages/hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/be/be3f99d78403ea05c9faaa16f02a47d42e62d1ad.webp",
+   "image": "https://www.miro.co.za/storage/media/images/f9/f90366506081287b0479ed57ac03d19f7b5dafec.webp",
    "enquiry": true
   },
   {
@@ -2881,31 +2881,31 @@
   ],
   "wifi": [
    {
-    "brand": "TP-Link Omada",
-    "title": "TP-Link AX1800 Ceiling Mount Dual-Band Access Point",
-    "spec": "1 Gb RJ45 Port, Ultra-Slim Design, Omada Mesh, 574Mbps at 2.4 GHz + 12",
-    "price": "R1 530",
-    "price_n": 1530,
-    "uid": "UT-9E5BA4FE",
-    "pn": "EAP613",
-    "handle": "tp-link-ax1800-ceiling-mount-dual-band-access-point-tp-eap613",
-    "url": "/pages/tp-link-ax1800-ceiling-mount-dual-band-access-point-tp-eap613",
+    "brand": "Grandstream",
+    "title": "Grandstream Enterprise WiFi 5 Wave 2 Indoor Access Point",
+    "spec": "2Gbps, 5GHz 4x4 MU-MIMO, 2.4GHz 2x2 MIMO, 200+ connections, Integrated",
+    "price": "R1 421",
+    "price_n": 1421,
+    "uid": "UT-4DDA7897",
+    "pn": "GWN7625",
+    "handle": "grandstream-enterprise-wifi-5-wave-2-indoor-access-point-7897",
+    "url": "/pages/grandstream-enterprise-wifi-5-wave-2-indoor-access-point-7897",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/3d/3d2edaf4f4742c03bde67f29d45135ea61274e0a.webp",
+    "image": "https://www.miro.co.za/storage/media/images/4c/4cb492d9fa8146139a3783e798c9b4adb771bbbb.jpg",
     "enquiry": true
    },
    {
-    "brand": "TP-Link Omada",
-    "title": "TP-Link AX5400 Ceiling Mount Dual-Band Access Point",
-    "spec": "1×2.5 Gigabit RJ45 Port, 574Mbps at 2.4 GHz + 4804 Mbps at 5 GHz, 802.",
-    "price": "R2 385",
-    "price_n": 2385,
-    "uid": "UT-9107FCF8",
-    "pn": "EAP670",
-    "handle": "tp-link-ax5400-ceiling-mount-dual-band-access-point",
-    "url": "/pages/tp-link-ax5400-ceiling-mount-dual-band-access-point",
+    "brand": "Grandstream",
+    "title": "Grandstream Enterprise WiFi 6 Indoor Access Point",
+    "spec": "5.40Gbps,2×2 2.4G,4×4 5G,1x GbE,1x 2,5G,PoE, 175m coverage,256 clients",
+    "price": "R2 371",
+    "price_n": 2371,
+    "uid": "UT-ACBB16B3",
+    "pn": "GWN7662",
+    "handle": "grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
+    "url": "/pages/grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/31/310393361d4fa66e7ee6f0935235ceddcad2dbb6.jpg",
+    "image": "https://www.miro.co.za/storage/media/images/76/76a8c7dfc3cc9820d7fd5c0b83d965ef60141dab.png",
     "enquiry": true
    },
    {
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T11:02:14Z",
+ "generated": "2026-12-18T12:02:17Z",
  "v": 3
 }
