@@ -391,16 +391,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus TUF A15 15.6\" Ryzen-7 8GB 512GB Win 11 Home Notebook",
-    "spec": "Ryzen 7 · 15.6\" screen · 8GB RAM",
-    "price": "R19 391",
-    "price_n": 19391,
-    "sku": "FA506NCG-78512B0W",
-    "handle": "asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
-    "url": "/products/asus-tuf-a15-15-6-ryzen-7-8gb-512gb-win-11-home-notebook",
-    "qty": 23,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/F/A/FA506NCG_78512B0W__1__1ce1.png"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 8600G WARDEN Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R17 739",
+    "price_n": 17739,
+    "sku": "PCB_WARDEN_02",
+    "handle": "pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -1559,6 +1559,18 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
+    "brand": "Redragon",
+    "title": "Redragon H889 SPECTRA PRO Over-Ear Wireless Headphones - Black",
+    "spec": "Headsets",
+    "price": "R824",
+    "price_n": 824,
+    "sku": "RD-H889",
+    "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
+    "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
+    "qty": 103,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
+   },
+   {
     "brand": "Logitech",
     "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
     "spec": "Headsets",
@@ -2059,18 +2071,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/PCB-HS-ZENITH_PCBuilder-ZENITH-Wireless-Gaming-Headset-Black_wr_01a.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port 912001 Wired Headset",
-    "spec": "Headsets",
-    "price": "R1 245",
-    "price_n": 1245,
-    "sku": "912001",
-    "handle": "port-912001-wired-headset",
-    "url": "/products/port-912001-wired-headset",
-    "qty": 51,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
-   },
-   {
     "brand": "HP",
     "title": "Poly Sync 60 Microsoft Teams Certified Speakerphone",
     "spec": "Headsets",
@@ -2132,15 +2132,15 @@
    },
    {
     "brand": "Hdcvt",
-    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
+    "title": "HDCVT SWITCH HDMI 2.0 5-1",
     "spec": "Cables And Adapters",
-    "price": "R438",
-    "price_n": 438,
-    "sku": "HDC-SP914CN",
-    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
-    "qty": 176,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
+    "price": "R437",
+    "price_n": 437,
+    "sku": "HDS-B51",
+    "handle": "hdcvt-switch-hdmi-2-0-5-1",
+    "url": "/products/hdcvt-switch-hdmi-2-0-5-1",
+    "qty": 150,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/11/AC0224000734_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -2192,15 +2192,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Blue Mouse",
+    "title": "HP 400 Quiet Wireless Black Mouse",
     "spec": "Wired Mouse",
     "price": "R371",
     "price_n": 371,
-    "sku": "AZ7B4AA",
-    "handle": "hp-400-quiet-wireless-blue-mouse",
-    "url": "/products/hp-400-quiet-wireless-blue-mouse",
-    "qty": 11,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B4AA_ed00.jpg"
+    "sku": "AZ7B2AA",
+    "handle": "hp-400-quiet-wireless-black-mouse",
+    "url": "/products/hp-400-quiet-wireless-black-mouse",
+    "qty": 84,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B2AA_dac7.jpg"
    },
    {
     "brand": "Redragon",
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T12:02:17Z",
+ "generated": "2026-12-18T13:02:10Z",
  "v": 3
 }
