@@ -947,7 +947,7 @@
     "sku": "SMC2000I-2U",
     "handle": "apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
     "url": "/products/apc-smart-line-interative-2000va-2kva-1300w-ups-rack-rack-mount-included-yes-rack-type-2u-network-card-no-battery-yes-battery-type-vrla-warranty-2-years-repair-or-replace-notes-line-interactive",
-    "qty": 4,
+    "qty": 3,
     "image": "https://s3.amazonaws.com/tarsus.co.za/SMC2000I-2U_default.jpg"
    }
   ],
@@ -1236,15 +1236,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 410A Magenta LaserJet M452/MFP M477",
+    "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
     "spec": "Printers",
-    "price": "R2 947",
-    "price_n": 2947,
-    "sku": "CF413A",
-    "handle": "hp-410a-magenta-laserjet-m452-mfp-m477",
-    "url": "/products/hp-410a-magenta-laserjet-m452-mfp-m477",
+    "price": "R2 958",
+    "price_n": 2958,
+    "sku": "4A8D4A",
+    "handle": "hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
    },
    {
     "brand": "HP",
@@ -1864,6 +1864,18 @@
    }
   ],
   "graphics": [
+   {
+    "brand": "MSI",
+    "title": "MSI Nvidia GeForce RTX 3060 VENTUS 2X 12G OC 192-Bit Graphics Card",
+    "spec": "Graphics Cards",
+    "price": "R12 266",
+    "price_n": 12266,
+    "sku": "RTX3060VENTUS2X12GOC",
+    "handle": "msi-nvidia-geforce-rtx-3060-ventus-2x-12g-oc-192-bit-graphics-card",
+    "url": "/products/msi-nvidia-geforce-rtx-3060-ventus-2x-12g-oc-192-bit-graphics-card",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/02/GF-RTX3060-VENTUS-2X-12G_wr_01.jpg"
+   },
    {
     "brand": "Asus",
     "title": "ASUS UGen Intel Arc Pro B70 32GB GDDR6 Graphics Card",
@@ -3159,6 +3171,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T15:02:08Z",
+ "generated": "2026-12-18T16:02:19Z",
  "v": 3
 }
