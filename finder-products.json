@@ -567,27 +567,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "title": "HP Series 3 Pro 22\" FHD Monitor",
+    "spec": "22\" screen",
+    "price": "R3 109",
+    "price_n": 3109,
+    "sku": "9U5A2AA",
+    "handle": "hp-series-3-pro-22-fhd-monitor",
+    "url": "/products/hp-series-3-pro-22-fhd-monitor",
+    "qty": 26,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Odyssey G55C Gaming 1000R 32\" QHD Monitor (LS32CG552EAXXA)",
-    "spec": "32\" screen",
-    "price": "R5 237",
-    "price_n": 5237,
-    "sku": "LS32CG552EAXXA",
-    "handle": "samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "url": "/products/samsung-odyssey-g55c-gaming-1000r-32-qhd-monitor-ls32cg552eaxxa",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS32CG552EAXXA_default.png"
+    "brand": "Dell",
+    "title": "Dell Alienware 25 FHD Monitor",
+    "spec": "Monitors And Displays",
+    "price": "R5 143",
+    "price_n": 5143,
+    "sku": "210-BRYJ",
+    "handle": "dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
+    "url": "/products/dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
+    "qty": 21,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRYJ_default.png"
    }
   ],
   "creative": [
@@ -3202,6 +3202,6 @@
    "total": "R30 664"
   }
  ],
- "generated": "2026-12-17T20:01:28Z",
+ "generated": "2026-12-18T01:51:54Z",
  "v": 3
 }
