@@ -69,7 +69,7 @@
     "price": "R13 852",
     "handle": "lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
     "url": "https://ubratech.co.za/products/lenovo-v15-iru-laptop-core-i3-256gb-ssd-83gw006cza",
-    "qty": 3,
+    "qty": 8,
     "image": "https://s3.amazonaws.com/tarsus.co.za/83GW006CZA_default.jpg",
     "sku": "83GW006CZA"
    },
@@ -339,15 +339,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP ProDesk 4 Mini G1i AI Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (BY6U5ET)",
+    "title": "HP ProDesk 4 SFF G1i AI PC Desktop PC — Core Ultra 5 · 16GB · 512GB SSD (9H7N7ET)",
     "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R26 821",
-    "price_n": 26821,
-    "sku": "BY6U5ET",
-    "handle": "hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "url": "/products/hp-prodesk-4-mini-g1i-ai-desktop-pc-core-ultra-5-16gb-512gb-ssd-by6u5et",
-    "qty": 7,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BY6U5ET_default.jpg"
+    "price": "R27 047",
+    "price_n": 27047,
+    "sku": "9H7N7ET",
+    "handle": "hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "url": "/products/hp-prodesk-4-sff-g1i-ai-pc-desktop-pc-core-ultra-5-16gb-512gb-ssd-9h7n7et",
+    "qty": 23,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/9H7N7ET_default.png"
    },
    {
     "brand": "Dell",
@@ -635,7 +635,7 @@
     "sku": "210-BRDS",
     "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
     "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 14,
+    "qty": 12,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
    },
    {
@@ -898,7 +898,7 @@
     "sku": "5E2200UI",
     "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
-    "qty": 5,
+    "qty": 4,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    }
   ],
@@ -923,7 +923,7 @@
     "sku": "5E2200UI",
     "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
-    "qty": 5,
+    "qty": 4,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    },
    {
@@ -1835,7 +1835,7 @@
     "sku": "HSC508U48Z1-8G",
     "handle": "hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
     "url": "/products/hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
-    "qty": 162,
+    "qty": 161,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
@@ -2339,7 +2339,7 @@
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 66,
+    "qty": 65,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
@@ -2687,7 +2687,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 67,
+    "qty": 35,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T13:02:10Z",
+ "generated": "2026-12-18T14:02:09Z",
  "v": 3
 }
