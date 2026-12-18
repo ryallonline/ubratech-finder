@@ -453,16 +453,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
-    "spec": "Ryzen 9 · 1TB SSD",
-    "price": "R50 621",
-    "price_n": 50621,
-    "sku": "G614PP-91610GR0W",
-    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
+    "brand": "Acer",
+    "title": "Acer Predator HELIOS NEO 16 Gaming Laptop 16″ Laptop — Core Ultra 9 · 1024GB SSD",
+    "spec": "Core Ultra 9 · 16\" screen · 1024GB SSD",
+    "price": "R50 255",
+    "price_n": 50255,
+    "sku": "NH.U42EA.005",
+    "handle": "acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
+    "url": "/products/acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/NH_U42EA_005_Acer_Predator_HELIOS_NEO_16_Gaming_Lapto_wr_01.png"
    },
    {
     "brand": "Dell",
@@ -554,40 +554,40 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Value G3 Flat 24in Monitor 144Hz 3Y warranty",
+    "brand": "PCBuilder",
+    "title": "PCBuilder CORE 24 FHD 1080P Office Monitor",
     "spec": "Monitors And Displays",
-    "price": "R2 014",
-    "price_n": 2014,
-    "sku": "LS24HG314EAXXA",
-    "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
+    "price": "R2 263",
+    "price_n": 2263,
+    "sku": "PCB-OM-24",
+    "handle": "pcbuilder-core-24-fhd-1080p-office-monitor",
+    "url": "/products/pcbuilder-core-24-fhd-1080p-office-monitor",
+    "qty": 126,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/PCB-OM-24_PCBuilder_CORE_24_FHD_1080P_Office_Monit_wr_01.png"
    },
    {
     "brand": "HP",
-    "title": "HP Series 3 Pro 22\" FHD Monitor",
-    "spec": "22\" screen",
-    "price": "R3 109",
-    "price_n": 3109,
-    "sku": "9U5A2AA",
-    "handle": "hp-series-3-pro-22-fhd-monitor",
-    "url": "/products/hp-series-3-pro-22-fhd-monitor",
-    "qty": 26,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5A2AA__1__b014.jpg"
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 25 FHD Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R5 143",
-    "price_n": 5143,
-    "sku": "210-BRYJ",
-    "handle": "dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
-    "url": "/products/dell-alienware-25-320hz-gaming-monitor-resolution-refresh-rate-1920-x-1080-320-hz-stand-adjustments-tilt-pivot-height-swivel-3-year-advance-exchange",
-    "qty": 21,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRYJ_default.png"
+    "brand": "LG",
+    "title": "LG UltraFine 27\" 4K UHD IPS Monitor",
+    "spec": "27\" screen",
+    "price": "R5 465",
+    "price_n": 5465,
+    "sku": "27U710B-B.AFB",
+    "handle": "lg-ultrafine-27-4k-uhd-ips-monitor",
+    "url": "/products/lg-ultrafine-27-4k-uhd-ips-monitor",
+    "qty": 49,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/27U710B-B_AFB_LG_UltraFine_27_4K_UHD_IPS_Monitor_wr_01.png"
    }
   ],
   "creative": [
@@ -628,15 +628,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 27 Plus 4K USB-C Hub Monitor - P2725QE, 68.6cm (27.0\")",
-    "spec": "27.0\" screen",
-    "price": "R9 812",
-    "price_n": 9812,
-    "sku": "210-BRDS",
-    "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
+    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
+    "spec": "27\" screen",
+    "price": "R10 423",
+    "price_n": 10423,
+    "sku": "210-BKTV",
+    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "qty": 23,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
    },
    {
     "brand": "Asus",
@@ -676,28 +676,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/P/HP_9U5A2AA_9a08.jpg"
    },
    {
-    "brand": "LG",
-    "title": "LG 34 Inch UltraWide, WQHD 1800R Curved 120Hz Monitor",
-    "spec": "34\" screen",
-    "price": "R6 673",
-    "price_n": 6673,
-    "sku": "34U601B-B.AFBQ",
-    "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "qty": 24,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
+    "brand": "Xiaomi",
+    "title": "Xiaomi Curved Gaming Monitor G34WQi 2026",
+    "spec": "Monitors And Displays",
+    "price": "R7 885",
+    "price_n": 7885,
+    "sku": "ELA6562EU",
+    "handle": "xiaomi-curved-gaming-monitor-g34wqi-2026",
+    "url": "/products/xiaomi-curved-gaming-monitor-g34wqi-2026",
+    "qty": 104,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/ELA6562EU_Xiaomi_Curved_Gaming_Monitor_G34WQi_2026_wr_03.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 27 4K QD-OLED 240Hz Gaming Monitor (210-BQWV)",
-    "spec": "Monitors And Displays",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "210-BQWV",
-    "handle": "dell-alienware-27-4k-qd-oled-240hz-gaming-monitor-210-bqwv",
-    "url": "/products/dell-alienware-27-4k-qd-oled-240hz-gaming-monitor-210-bqwv",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQWV_default.png"
+    "brand": "Asus",
+    "title": "Asus ROG Strix 27\" QHD OLED 280Hz Gaming Monitor",
+    "spec": "27\" screen",
+    "price": "R19 826",
+    "price_n": 19826,
+    "sku": "XG27ACDMS",
+    "handle": "asus-rog-strix-27-qhd-oled-280hz-gaming-monitor",
+    "url": "/products/asus-rog-strix-27-qhd-oled-280hz-gaming-monitor",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_d81d.png"
    }
   ],
   "multi": [
@@ -726,16 +726,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 24 Plus Monitor - P2425D, 60.5cm (23.8\")",
-    "spec": "23.8\" screen",
-    "price": "R4 888",
-    "price_n": 4888,
-    "sku": "210-BQMX",
-    "handle": "dell-pro-24-plus-qhd-monitor-p2425d",
-    "url": "/products/dell-pro-24-plus-qhd-monitor-p2425d",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQMX_default.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi G27Qi 2026 27″ 2K QHD 200Hz Fast IPS Gaming Monitor",
+    "spec": "27\" screen",
+    "price": "R4 930",
+    "price_n": 4930,
+    "sku": "ELA6556EU",
+    "handle": "xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "url": "/products/xiaomi-g27qi-2026-27-2k-qhd-200hz-fast-ips-gaming-monitor",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6556EU_Xiaomi-G27Qi-2026-27-inch-2K-QHD-200Hz-IPS-Gaming-Monitor_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1261,6 +1261,17 @@
   ],
   "photo": [
    {
+    "brand": "Canon",
+    "title": "Canon GX2040 MegaTank All-in-One",
+    "spec": "Refillable ink · cheap colour",
+    "price": "R4 854",
+    "handle": "canon-gx2040-megatank-maxify-business-range-wireless-all-in-one-printer-6171c021aa",
+    "url": "https://ubratech.co.za/products/canon-gx2040-megatank-maxify-business-range-wireless-all-in-one-printer-6171c021aa",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/6171C021AA_default.png",
+    "sku": "6171C021AA"
+   },
+   {
     "brand": "Xiaomi",
     "title": "Xiaomi Portable Photo Printer 1S- Silver",
     "spec": "Printers",
@@ -1546,18 +1557,6 @@
     "url": "/products/winx-call-clear-usb-headset",
     "qty": 250,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
-   },
-   {
-    "brand": "Redragon",
-    "title": "Redragon H889 SPECTRA PRO Over-Ear Wireless Headphones - Black",
-    "spec": "Headsets",
-    "price": "R824",
-    "price_n": 824,
-    "sku": "RD-H889",
-    "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 109,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
     "brand": "Logitech",
@@ -2048,16 +2047,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/BHR8930GL_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
+    "brand": "PCBuilder",
+    "title": "PCBuilder ZENITH 7.1 Surround Sound Wireless Gaming Headset",
     "spec": "Headsets",
     "price": "R655",
     "price_n": 655,
-    "sku": "RD-H894",
-    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
-    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 145,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
+    "sku": "PCB-HS-ZENITH",
+    "handle": "pcbuilder-zenith-7-1-surround-sound-wireless-gaming-headset",
+    "url": "/products/pcbuilder-zenith-7-1-surround-sound-wireless-gaming-headset",
+    "qty": 199,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/PCB-HS-ZENITH_PCBuilder-ZENITH-Wireless-Gaming-Headset-Black_wr_01a.jpg"
+   },
+   {
+    "brand": "Port",
+    "title": "Port 912001 Wired Headset",
+    "spec": "Headsets",
+    "price": "R1 245",
+    "price_n": 1245,
+    "sku": "912001",
+    "handle": "port-912001-wired-headset",
+    "url": "/products/port-912001-wired-headset",
+    "qty": 51,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
    },
    {
     "brand": "HP",
@@ -2108,16 +2119,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi 3A USB-A to USB Type-C Cable 1M - White",
-    "spec": "Cables And Adapters",
-    "price": "R141",
-    "price_n": 141,
-    "sku": "BHR087GGL",
-    "handle": "xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "url": "/products/xiaomi-3a-usb-a-to-usb-type-c-cable-1m-white",
-    "qty": 152,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/BHR087GGL_Xiaomi-3A-USB-A-to-USB-Type-C-Cable-1M-White_wr_07a.jpg"
+    "brand": "Redragon",
+    "title": "REDRAGON MOUSEPAD FLICK L 400X450 BK",
+    "spec": "Accessories",
+    "price": "R142",
+    "price_n": 142,
+    "sku": "RD-P031",
+    "handle": "redragon-mousepad-flick-l-400x450-bk",
+    "url": "/products/redragon-mousepad-flick-l-400x450-bk",
+    "qty": 130,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2020/07/RD-P031_wr_01.jpg"
    },
    {
     "brand": "Redragon",
@@ -2180,16 +2191,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/06/RD-BM-4049_wr_01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
-    "spec": "Keyboards",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "WX-CO101",
-    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
-    "qty": 236,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
+    "brand": "Port",
+    "title": "Port Expert Wireless Black Mouse (900720)",
+    "spec": "Wired Mouse",
+    "price": "R377",
+    "price_n": 377,
+    "sku": "900720",
+    "handle": "port-expert-wireless-black-mouse-900720",
+    "url": "/products/port-expert-wireless-black-mouse-900720",
+    "qty": 138,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1_7f2f.png"
    },
    {
     "brand": "Redragon",
@@ -2340,7 +2351,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 1003,
+    "qty": 994,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2676,7 +2687,7 @@
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 133,
+    "qty": 130,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -3148,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T10:02:13Z",
+ "generated": "2026-12-18T11:02:14Z",
  "v": 3
 }
