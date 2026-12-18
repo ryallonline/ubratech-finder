@@ -1960,7 +1960,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 73,
+    "qty": 72,
     "sku": "BHR9664EU"
    },
    {
@@ -2263,7 +2263,7 @@
     "sku": "DS-2CD2T46G2H-2I-4MM",
     "handle": "hikvision-4mp-fixed-mini-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-mini-bullet-network-camera",
-    "qty": 5,
+    "qty": 4,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_4MM_1_306c.png"
    },
    {
@@ -2389,7 +2389,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2996,
+    "qty": 916,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2439,7 +2439,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2996,
+    "qty": 916,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2489,7 +2489,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2996,
+    "qty": 916,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2748,17 +2748,17 @@
    "enquiry": true
   },
   {
-   "brand": "HPE Networking Instant On",
-   "title": "HPE Networking Instant On WiFi 6 Indoor Access Point",
-   "spec": "Dual band, 802.11ax, 1774Mbps, PoE excl, GbE uplink port, 2X2:2 MU-MIM",
-   "price": "R2 522",
-   "price_n": 2522,
-   "uid": "UT-A00C11C3",
-   "pn": "R4W02A",
-   "handle": "hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
-   "url": "/pages/hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
+   "brand": "TP-Link Omada",
+   "title": "TP-Link Omada BE3600 Wi-Fi 7 Wall Plate AP",
+   "spec": "2× 2.5G Ports + 2× Gigabit Ports, 688Mbps at 2.4 GHz + 2882 Mbps at 5 ",
+   "price": "R2 550",
+   "price_n": 2550,
+   "uid": "UT-84ABEEBD",
+   "pn": "EAP725-Wall",
+   "handle": "tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
+   "url": "/pages/tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/f9/f90366506081287b0479ed57ac03d19f7b5dafec.webp",
+   "image": "https://www.miro.co.za/storage/media/images/cb/cbd4a503e02a09fd09045dec10be508aaef8875e.webp",
    "enquiry": true
   },
   {
@@ -2851,17 +2851,17 @@
     "enquiry": true
    },
    {
-    "brand": "Grandstream",
-    "title": "Grandstream Enterprise L2 24 port Managed GbE PoE+ Switch 370W",
-    "spec": "24x Ethernet RJ45 + 4x SFP, 360W PoE Power, GWN Cloud/Manager",
-    "price": "R4 391",
-    "price_n": 4391,
-    "uid": "UT-0CF8E937",
-    "pn": "GWN7803P",
-    "handle": "grandstream-enterprise-l2-24-port-managed-gbe-poe-switch-370w-gwn7803p",
-    "url": "/pages/grandstream-enterprise-l2-24-port-managed-gbe-poe-switch-370w-gwn7803p",
+    "brand": "Ubiquiti",
+    "title": "Ubiquiti UniFi Lite 16 Port Gigabit 8PoE 45W Switch",
+    "spec": "Managed Layer 2 switch, 8 auto-sensing 802.3at PoE+ports, 45W PoE watt",
+    "price": "R5 089",
+    "price_n": 5089,
+    "uid": "UT-798D4747",
+    "pn": "USW-Lite-16-POE",
+    "handle": "ubiquiti-unifi-lite-16-port-gigabit-8poe-45w-switch-usw-lite-16-poe",
+    "url": "/pages/ubiquiti-unifi-lite-16-port-gigabit-8poe-45w-switch-usw-lite-16-poe",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/23/23bd85134411e8d9e1ef09f22e5d71a97add67fb.jpg",
+    "image": "https://www.miro.co.za/storage/media/images/1d/1d4ad2a8b0e0f8504075e14b256293be90fab2b1.webp",
     "enquiry": true
    },
    {
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T14:02:09Z",
+ "generated": "2026-12-18T15:02:08Z",
  "v": 3
 }
