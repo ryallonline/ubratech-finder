@@ -566,16 +566,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/64B5KAT1SA_default.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect 15.6\" Full HD Touchscreen Portable Monitor",
-    "spec": "15.6\" screen",
-    "price": "R3 280",
-    "price_n": 3280,
-    "sku": "902101T",
-    "handle": "port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "url": "/products/port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/902101T-WR-01b.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "LG",
@@ -628,15 +628,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro 27 Plus 4K USB-C Hub Monitor - P2725QE, 68.6cm (27.0\")",
-    "spec": "27.0\" screen",
-    "price": "R9 812",
-    "price_n": 9812,
-    "sku": "210-BRDS",
-    "handle": "dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "url": "/products/dell-pro-27-plus-4k-usb-c-hub-monitor-p2725qe-68-6cm-27-0",
-    "qty": 12,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BRDS_default.jpg"
+    "title": "Dell UltraSharp 27 Thunderbolt Hub U2724DE 27\" Monitor",
+    "spec": "27\" screen",
+    "price": "R10 423",
+    "price_n": 10423,
+    "sku": "210-BKTV",
+    "handle": "dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "url": "/products/dell-ultrasharp-27-thunderbolt-hub-monitor-u2724de",
+    "qty": 21,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BKTV_default.png"
    },
    {
     "brand": "Asus",
@@ -714,28 +714,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
-    "brand": "LG",
-    "title": "LG 27-inch IPS Full HD 120Hz Monitor",
-    "spec": "Monitors And Displays",
-    "price": "R2 364",
-    "price_n": 2364,
-    "sku": "27BF410B-B.AFBQ",
-    "handle": "lg-27-inch-ips-full-hd-120hz-monitor",
-    "url": "/products/lg-27-inch-ips-full-hd-120hz-monitor",
-    "qty": 26,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/27BF410B-B_AFBQ_LG_27-inch_IPS_Full_HD_120Hz_Monitor_wr_06.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi A24i 2026 24″ 144Hz Full HD 1080P IPS Office Monitor",
+    "spec": "24\" screen",
+    "price": "R2 269",
+    "price_n": 2269,
+    "sku": "ELA6416EU",
+    "handle": "xiaomi-a24i-2026-24-144hz-full-hd-1080p-ips-office-monitor",
+    "url": "/products/xiaomi-a24i-2026-24-144hz-full-hd-1080p-ips-office-monitor",
+    "qty": 209,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6416EU_Xiaomi-A24i-2026-24-inch-144Hz-Full-HD-1080P-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 24 Plus Monitor - P2425D, 60.5cm (23.8\")",
-    "spec": "23.8\" screen",
-    "price": "R4 888",
-    "price_n": 4888,
-    "sku": "210-BQMX",
-    "handle": "dell-pro-24-plus-qhd-monitor-p2425d",
-    "url": "/products/dell-pro-24-plus-qhd-monitor-p2425d",
-    "qty": 3,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BQMX_default.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi A27Qi 2026 27\" inch 120Hz 2K IPS Office Monitor",
+    "spec": "27\" screen",
+    "price": "R3 943",
+    "price_n": 3943,
+    "sku": "ELA6568EU",
+    "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
+    "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
+    "qty": 108,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -1236,27 +1236,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP Smart Tank 581 Printer.Enjoy everyday relia All-in-One Printer (4A8D4A)",
+    "title": "HP 410A Magenta LaserJet M452/MFP M477",
     "spec": "Printers",
-    "price": "R2 958",
-    "price_n": 2958,
-    "sku": "4A8D4A",
-    "handle": "hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
-    "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
+    "price": "R2 947",
+    "price_n": 2947,
+    "sku": "CF413A",
+    "handle": "hp-410a-magenta-laserjet-m452-mfp-m477",
+    "url": "/products/hp-410a-magenta-laserjet-m452-mfp-m477",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
    },
    {
     "brand": "HP",
-    "title": "HP Smart Tank 530 Wireless Wireless All-in-One Printer (4SB24A)",
+    "title": "HP OfficeJet Pro 9730 Wide Format Printer. Fun All-in-One Printer (537P5C)",
     "spec": "Printers",
-    "price": "R5 119",
-    "price_n": 5119,
-    "sku": "4SB24A",
-    "handle": "hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
-    "url": "/products/hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/4SB24A_default.jpg"
+    "price": "R5 606",
+    "price_n": 5606,
+    "sku": "537P5C",
+    "handle": "hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
+    "url": "/products/hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
+    "qty": 44,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/537P5C_default.png"
    }
   ],
   "photo": [
@@ -1294,18 +1294,6 @@
     "url": "/products/hp-smart-tank-581-printer-enjoy-everyday-relia-desktop-pc-4a8d4a",
     "qty": 99,
     "image": "https://s3.amazonaws.com/tarsus.co.za/4A8D4A_default.png"
-   },
-   {
-    "brand": "HP",
-    "title": "HP Smart Tank 530 Wireless Wireless All-in-One Printer (4SB24A)",
-    "spec": "Printers",
-    "price": "R5 119",
-    "price_n": 5119,
-    "sku": "4SB24A",
-    "handle": "hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
-    "url": "/products/hp-smart-tank-530-wireless-wireless-all-in-one-printer-4sb24a",
-    "qty": 14,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/4SB24A_default.jpg"
    }
   ],
   "volume": [
@@ -1766,16 +1754,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/DTKNG2/64GB_default.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot PVP30 1TB Duo Compact External Portable SSD",
+    "brand": "Kingston",
+    "title": "Kingston 480GB A400 SATA3 2.5 SSD",
     "spec": "Storage",
-    "price": "R2 265",
-    "price_n": 2265,
-    "sku": "PVP301TB28UDG",
-    "handle": "patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "url": "/products/patriot-pvp30-1tb-duo-compact-external-portable-ssd",
-    "qty": 17,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PVP301TB28UDG_Patriot-PVP30-1TB-Duo-Compact-External-Portable-SSD_wr_01.jpg"
+    "price": "R2 716",
+    "price_n": 2716,
+    "sku": "SA400S37/480G",
+    "handle": "kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
+    "url": "/products/kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
+    "qty": 49,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SA400S37/480G_default.jpg"
    },
    {
     "brand": "Proline",
@@ -1818,8 +1806,8 @@
     "brand": "Hiksemi",
     "title": "Hiksemi Future 8GB 1600MHz 8GB X 1 SO-DIMM Memory Module",
     "spec": "Memory",
-    "price": "R452",
-    "price_n": 452,
+    "price": "R467",
+    "price_n": 467,
     "sku": "HSC308S16Z1-8G",
     "handle": "hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
     "url": "/products/hiksemi-future-8gb-1600mhz-8gb-x-1-so-dimm-memory-module",
@@ -1839,16 +1827,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
+    "brand": "GeIL",
+    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
     "spec": "Memory",
-    "price": "R5 036",
-    "price_n": 5036,
-    "sku": "PVSR432G360C8K",
-    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
-    "qty": 154,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
+    "price": "R4 784",
+    "price_n": 4784,
+    "sku": "GP432GB3200C22SC",
+    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
+    "qty": 48,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2143,16 +2131,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/S010364_Anycubic_Kobra_3_Max_04mm_Stainless_Stee_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 65W Smart AC Adapter (H6Y89AA-P)",
+    "brand": "Hdcvt",
+    "title": "HDCVT 1x4 HDMI 1.4 Splitter 4K with EDID Management",
     "spec": "Cables And Adapters",
-    "price": "R439",
-    "price_n": 439,
-    "sku": "H6Y89AA-P",
-    "handle": "hp-65w-smart-ac-adapter-h6y89aa-p",
-    "url": "/products/hp-65w-smart-ac-adapter-h6y89aa-p",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/H6Y89AA-P_default.png"
+    "price": "R438",
+    "price_n": 438,
+    "sku": "HDC-SP914CN",
+    "handle": "hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "url": "/products/hdcvt-1x4-hdmi-1-4-splitter-4k-with-edid-management",
+    "qty": 176,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/HDC-SP914CN_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2204,15 +2192,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Black Mouse",
+    "title": "HP 400 Quiet Wireless Purple Mouse",
     "spec": "Wired Mouse",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "AZ7B2AA",
-    "handle": "hp-400-quiet-wireless-black-mouse",
-    "url": "/products/hp-400-quiet-wireless-black-mouse",
-    "qty": 84,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B2AA_dac7.jpg"
+    "price": "R368",
+    "price_n": 368,
+    "sku": "AZ7B7AA",
+    "handle": "hp-400-quiet-wireless-purple-mouse",
+    "url": "/products/hp-400-quiet-wireless-purple-mouse",
+    "qty": 6,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
     "brand": "Redragon",
@@ -3171,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-18T20:01:20Z",
+ "generated": "2026-12-19T01:46:49Z",
  "v": 3
 }
