@@ -710,7 +710,7 @@
     "sku": "DS-D5019S0-1P0",
     "handle": "hikvision-18-5-borderless-fhd-monitor",
     "url": "/products/hikvision-18-5-borderless-fhd-monitor",
-    "qty": 67,
+    "qty": 68,
     "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__e8a1.png"
    },
    {
@@ -2203,16 +2203,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON MECHANICAL Pollux Wired Gaming Keyboard",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K628WG-RGB",
-    "handle": "redragon-mechanical-pollux-wired-gaming-keyboard",
-    "url": "/products/redragon-mechanical-pollux-wired-gaming-keyboard",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-K628WG-RGB_wr_01.jpg"
+    "price": "R729",
+    "price_n": 729,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2239,7 +2239,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 555,
+    "qty": 563,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -2289,7 +2289,7 @@
     "sku": "DS-2CD2121G0-LIU-4MM",
     "handle": "hikvision-2mp-fixed-dome-network-camera",
     "url": "/products/hikvision-2mp-fixed-dome-network-camera",
-    "qty": 555,
+    "qty": 563,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
    },
    {
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-19T20:01:33Z",
+ "generated": "2026-12-20T01:31:56Z",
  "v": 3
 }
