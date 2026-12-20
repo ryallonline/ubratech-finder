@@ -2720,17 +2720,17 @@
    "enquiry": true
   },
   {
-   "brand": "Teltonika",
-   "title": "Teltonika Wi-Fi 4 Industrial Wireless Access Point",
-   "spec": "Wi-Fi Mesh, Fast Roaming, 2x RJ45 ports (10/100), Integrated Din Rail ",
-   "price": "R1 389",
-   "price_n": 1389,
-   "uid": "UT-6C8D50BD",
-   "pn": "DAP140000000",
-   "handle": "teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
-   "url": "/pages/teltonika-wi-fi-4-industrial-wireless-access-point-dap140",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise in-Wall WiFi 5 Wave 2 Indoor Access Point",
+   "spec": "2.03Gbps, 5GHz 4x4 MU-MIMO,2GHz 2x2 MIMO,Embedded control",
+   "price": "R1 408",
+   "price_n": 1408,
+   "uid": "UT-75A223AE",
+   "pn": "GWN7624",
+   "handle": "grandstream-enterprise-in-wall-wifi-5-wave-2-indoor-access-point-gwn7624",
+   "url": "/pages/grandstream-enterprise-in-wall-wifi-5-wave-2-indoor-access-point-gwn7624",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/72/725be88cfb3a387e5b98eca12595621afb7e2f80.webp",
+   "image": "https://www.miro.co.za/storage/media/images/c4/c4f8f75ba1be2961df6af54f13d39d4e31697cd0.webp",
    "enquiry": true
   },
   {
@@ -2748,17 +2748,17 @@
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada BE3600 Wi-Fi 7 Wall Plate AP",
-   "spec": "2× 2.5G Ports + 2× Gigabit Ports, 688Mbps at 2.4 GHz + 2882 Mbps at 5 ",
-   "price": "R2 550",
-   "price_n": 2550,
-   "uid": "UT-84ABEEBD",
-   "pn": "EAP725-Wall",
-   "handle": "tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
-   "url": "/pages/tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
+   "brand": "Grandstream",
+   "title": "Grandstream Enterprise WiFi 6 4x4:4 MU-MIMO Indoor Access Point",
+   "spec": "6Gbps, 4x4:4 2.4/5G, 2x 2.5GbE, 512 client devices, Embedded Controlle",
+   "price": "R2 797",
+   "price_n": 2797,
+   "uid": "UT-1FB5433E",
+   "pn": "GWN7664E",
+   "handle": "grandstream-enterprise-wifi-6-4x4-4-mu-mimo-indoor-access-point",
+   "url": "/pages/grandstream-enterprise-wifi-6-4x4-4-mu-mimo-indoor-access-point",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/cb/cbd4a503e02a09fd09045dec10be508aaef8875e.webp",
+   "image": "https://www.miro.co.za/storage/media/images/06/06ece2d1cd26e25facd4559f47709618ac9f64a5.jpg",
    "enquiry": true
   },
   {
@@ -2776,17 +2776,17 @@
    "enquiry": true
   },
   {
-   "brand": "Ubiquiti",
-   "title": "Ubiquiti UniFi6 Dual Band WiFi 6 In-Wall Enterprise Indoor Access Point",
-   "spec": "No PoE injector included, Wall-mounted WiFi 6 access point with a buil",
-   "price": "R8 207",
-   "price_n": 8207,
-   "uid": "UT-34DDA39A",
-   "pn": "U6-Enterprise-IW",
-   "handle": "ubiquiti-unifi6-dual-band-wifi-6-in-wall-enterprise-indoor-access-point-u6-enterprise-iw",
-   "url": "/pages/ubiquiti-unifi6-dual-band-wifi-6-in-wall-enterprise-indoor-access-point-u6-enterprise-iw",
+   "brand": "Cambium",
+   "title": "Cambium cnPilot Enterprise WiFi 6 120° Outdoor AP",
+   "spec": "2x2 Dual Band 802.11ax, 30W PoE out, 1 x 2.5 Gb Port, 1 x Gb Port, PoE",
+   "price": "R15 530",
+   "price_n": 15530,
+   "uid": "UT-F53F19CD",
+   "pn": "XV2-2T1XA10-RW",
+   "handle": "cambium-cnpilot-enterprise-wifi-6-120-outdoor-ap-cnp-xv-2t1",
+   "url": "/pages/cambium-cnpilot-enterprise-wifi-6-120-outdoor-ap-cnp-xv-2t1",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/04/04f1ea989d80fe3fec841e54df8a897c5d8d5ca5.png",
+   "image": "https://www.miro.co.za/storage/media/images/13/1315b61ffb38fb0bbe7d81e6ac866cc53547fb3d.jpg",
    "enquiry": true
   }
  ],
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-20T09:01:30Z",
+ "generated": "2026-12-20T10:01:45Z",
  "v": 3
 }
