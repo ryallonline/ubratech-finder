@@ -566,28 +566,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/64B5KAT1SA_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Series 3 Pro 24\" FHD Monitor",
-    "spec": "24\" screen",
-    "price": "R3 235",
-    "price_n": 3235,
-    "sku": "9U5C1AA",
-    "handle": "hp-series-3-pro-24-fhd-monitor",
-    "url": "/products/hp-series-3-pro-24-fhd-monitor",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
+    "brand": "Port",
+    "title": "Port Connect 15.6\" Full HD Touchscreen Portable Monitor",
+    "spec": "15.6\" screen",
+    "price": "R3 280",
+    "price_n": 3280,
+    "sku": "902101T",
+    "handle": "port-connect-15-6-full-hd-touchscreen-portable-monitor",
+    "url": "/products/port-connect-15-6-full-hd-touchscreen-portable-monitor",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/902101T-WR-01b.jpg"
    },
    {
-    "brand": "LG",
-    "title": "LG UltraFine 27\" 4K UHD IPS Monitor",
-    "spec": "27\" screen",
-    "price": "R5 465",
-    "price_n": 5465,
-    "sku": "27U710B-B.AFB",
-    "handle": "lg-ultrafine-27-4k-uhd-ips-monitor",
-    "url": "/products/lg-ultrafine-27-4k-uhd-ips-monitor",
-    "qty": 49,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/27U710B-B_AFB_LG_UltraFine_27_4K_UHD_IPS_Monitor_wr_01.png"
+    "brand": "Dell",
+    "title": "Dell 34 QHD Monitor (210-BXCB)",
+    "spec": "Monitors And Displays",
+    "price": "R5 950",
+    "price_n": 5950,
+    "sku": "210-BXCB",
+    "handle": "dell-34-qhd-monitor-210-bxcb",
+    "url": "/products/dell-34-qhd-monitor-210-bxcb",
+    "qty": 23,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BXCB_default.jpg"
    }
   ],
   "creative": [
@@ -773,7 +773,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 247,
+    "qty": 245,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1755,15 +1755,15 @@
    },
    {
     "brand": "Hiksemi",
-    "title": "Hiksemi Future Lite 512GB M.2 NVME Solid State Drive",
+    "title": "Hiksemi Wave Series 1TB 3D NAND SATA Internal SSD",
     "spec": "Storage",
-    "price": "R2 308",
-    "price_n": 2308,
-    "sku": "HS-SSD-FUTURE-L-512G",
-    "handle": "hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "url": "/products/hiksemi-future-lite-512gb-m-2-nvme-solid-state-drive",
-    "qty": 23,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/HS-SSD-FUTURE-L-512G_HIKSEMI-Future-Lite-512GB-M.2-NVME-Solid-State-Drive_wr_01.jpg"
+    "price": "R2 321",
+    "price_n": 2321,
+    "sku": "HS-SSD-WAVE-S-1024G",
+    "handle": "hiksemi-wave-series-1tb-3d-nand-sata-internal-ssd",
+    "url": "/products/hiksemi-wave-series-1tb-3d-nand-sata-internal-ssd",
+    "qty": 271,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_S_1024G__2__5b16.png"
    },
    {
     "brand": "Seagate",
@@ -1908,7 +1908,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 247,
+    "qty": 245,
     "sku": "GU30WPRO"
    },
    {
@@ -2082,18 +2082,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/PCB-HS-ZENITH_PCBuilder-ZENITH-Wireless-Gaming-Headset-Black_wr_01a.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port 912001 Wired Headset",
-    "spec": "Headsets",
-    "price": "R1 245",
-    "price_n": 1245,
-    "sku": "912001",
-    "handle": "port-912001-wired-headset",
-    "url": "/products/port-912001-wired-headset",
-    "qty": 51,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
-   },
-   {
     "brand": "HP",
     "title": "Poly Sync 60 Microsoft Teams Certified Speakerphone",
     "spec": "Headsets",
@@ -2142,16 +2130,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON METEOR L Gaming WristPad 435x73x20mm",
-    "spec": "Accessories",
-    "price": "R121",
-    "price_n": 121,
-    "sku": "RD-P037",
-    "handle": "redragon-meteor-l-gaming-wristpad-435x73x20mm",
-    "url": "/products/redragon-meteor-l-gaming-wristpad-435x73x20mm",
-    "qty": 68,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/RD-P037_wr_01.jpg"
+    "brand": "Gizzu",
+    "title": "Gizzu 4-in-1 Type-C to HDMI/VGA/USB3.0 Hub",
+    "spec": "Cables And Adapters",
+    "price": "R120",
+    "price_n": 120,
+    "sku": "GAPCHVUPD",
+    "handle": "gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
+    "url": "/products/gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
+    "qty": 112,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GAPCHVUPD_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2733,7 +2721,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 281,
+    "qty": 278,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3193,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-21T10:02:12Z",
+ "generated": "2026-12-21T11:02:26Z",
  "v": 3
 }
