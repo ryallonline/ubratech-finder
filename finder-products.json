@@ -21,7 +21,7 @@
     "sku": "ZL.OTH11.055",
     "handle": "acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
     "url": "/products/acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
-    "qty": 18,
+    "qty": 96,
     "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.055_default.png"
    },
    {
@@ -118,7 +118,7 @@
     "sku": "DS5M0ET",
     "handle": "hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
     "url": "/products/hp-probook-4-g2i-ai-14in-laptop-core-5-8gb-512gb-ssd",
-    "qty": 42,
+    "qty": 40,
     "image": "https://s3.amazonaws.com/tarsus.co.za/DS5M0ET_default.png"
    }
   ],
@@ -499,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 69,
+    "qty": 73,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -550,7 +550,7 @@
     "sku": "20U401A-B.AFB",
     "handle": "lg-essential-20-wsxga-tn-75hz-monitor",
     "url": "/products/lg-essential-20-wsxga-tn-75hz-monitor",
-    "qty": 37,
+    "qty": 41,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
@@ -785,7 +785,7 @@
     "sku": "GU18W",
     "handle": "gizzu-surf-simple-18w-55wh-lifepo4-mini-dc-ups-black",
     "url": "/products/gizzu-surf-simple-18w-55wh-lifepo4-mini-dc-ups-black",
-    "qty": 248,
+    "qty": 247,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/01/GU18W_Gizzu-SURF-Simple-18W-55Wh-LiFePO4-MINI-DC-UPS-Black_wr_01.jpg"
    },
    {
@@ -1385,15 +1385,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN CM512 6-in-1 USB Type-C Docking Station",
+    "title": "UGREEN 6-in-1 Type-C Hub with 4K HDMI, 100W PD and 10Gbps USB Ports – Grey",
     "spec": "Docking Station",
-    "price": "R451",
-    "price_n": 451,
-    "sku": "CM512-45000",
-    "handle": "ugreen-cm512-6-in-1-usb-type-c-docking-station",
-    "url": "/products/ugreen-cm512-6-in-1-usb-type-c-docking-station",
+    "price": "R421",
+    "price_n": 421,
+    "sku": "CM888-35998",
+    "handle": "ugreen-6-in-1-type-c-hub-with-4k-hdmi-100w-pd-and-10gbps-usb-ports-grey",
+    "url": "/products/ugreen-6-in-1-type-c-hub-with-4k-hdmi-100w-pd-and-10gbps-usb-ports-grey",
     "qty": 99,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/CM512-45000_UGREEN-CM512-6-in-1-USB-Type-C-Docking-Station-Grey_wr_01b.jpg"
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/6941876239986_CM888-35998.jpg"
    },
    {
     "brand": "Ugreen",
@@ -1434,16 +1434,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 7-in-1 USB-C Mobile Docking Station",
+    "brand": "Ugreen",
+    "title": "UGREEN Mac mini M4 11-in-1 Dock with SSD Enclosure",
     "spec": "Docking Station",
-    "price": "R1 489",
-    "price_n": 1489,
-    "sku": "470-BGCG",
-    "handle": "dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "url": "/products/dell-pro-7-in-1-usb-c-travel-hub-da326-cable-length-248mm-screen-470-bgcg",
-    "qty": 28,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__23__d7c1.png"
+    "price": "R1 031",
+    "price_n": 1031,
+    "sku": "CM841-65487",
+    "handle": "ugreen-mac-mini-m4-11-in-1-dock-with-ssd-enclosure",
+    "url": "/products/ugreen-mac-mini-m4-11-in-1-dock-with-ssd-enclosure",
+    "qty": 94,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM841-65487_UGREEN-Mac-Mini-M4-11-in-1-Dock-with-SSD-Enclosure-Silver_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -1480,7 +1480,7 @@
     "sku": "CM219-25851",
     "handle": "ugreen-4-in-1-usb-3-0-hub-high-speed-5gbps-data-transfer-grey",
     "url": "/products/ugreen-4-in-1-usb-3-0-hub-high-speed-5gbps-data-transfer-grey",
-    "qty": 99,
+    "qty": 100,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CM219-25851-WR-01.jpg"
    },
    {
@@ -1567,7 +1567,7 @@
     "sku": "981-001407",
     "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
     "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "qty": 42,
+    "qty": 41,
     "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
    {
@@ -2225,16 +2225,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B6AA_e2c9.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
-    "spec": "Keyboards",
+    "brand": "Port",
+    "title": "Port Connect Bluetooth Wireless and Rechargeable Executive Mouse - Black",
+    "spec": "Mice",
     "price": "R729",
     "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "sku": "900716",
+    "handle": "port-executive-wireless-black-mouse",
+    "url": "/products/port-executive-wireless-black-mouse",
+    "qty": 97,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/900716_Port-Connect-Wireless-Rechargeable-Executive-Bluetooth-Mouse_wr_05.jpg"
    },
    {
     "brand": "Keychron",
@@ -2335,7 +2335,7 @@
     "sku": "DS-2CD2546G2-IS2.8MM",
     "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 67,
+    "qty": 49,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
@@ -2385,7 +2385,7 @@
     "sku": "DS-2CD2546G2-IS2.8MM",
     "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 67,
+    "qty": 49,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-21T11:02:26Z",
+ "generated": "2026-12-21T12:02:27Z",
  "v": 3
 }
