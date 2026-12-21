@@ -187,15 +187,15 @@
    },
    {
     "brand": "Asus",
-    "title": "Asus TUF Gaming F16 FX608JMI Laptop — Core i7 · 8GB · 1TB SSD · RTX 5060",
-    "spec": "Core i7 · 1TB SSD",
-    "price": "R36 517",
-    "price_n": 36517,
-    "sku": "FX608JMI-I71610G0W",
-    "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
+    "title": "Asus Zenbook 14 UX3405CA 14\" 3K OLED 120Hz Core U9-285H 16GB 1TB Win 11 Pro Notebook",
+    "spec": "14\" screen · 16GB RAM",
+    "price": "R37 776",
+    "price_n": 37776,
+    "sku": "UX3405CA-OU91610BL1X",
+    "handle": "asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
+    "url": "/products/asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
+    "qty": 49,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/Z/e/Zenbook_14_UX3405CA_Product_photo_3B_Ponder_Blue_03_62bf.jpg"
    },
    {
     "brand": "HP",
@@ -277,27 +277,27 @@
   "mid": [
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Intel i5-12400 HOME MASTER Windows 11 Desktop PC",
-    "spec": "Desktops",
-    "price": "R12 814",
-    "price_n": 12814,
-    "sku": "PCB_HOME_I516G",
-    "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
-    "qty": 27,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
+    "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
+    "spec": "Ryzen 5 · 16GB RAM",
+    "price": "R12 813",
+    "price_n": 12813,
+    "sku": "PCB_CUBE_3500U16GB_OFFICE",
+    "handle": "pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
+    "url": "/products/pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/PCB_CUBE_3500U16GB_OFFICE_PCBuilder-CUBE-Ryzen-5-3500U-16GB-DDR4-512GB-Windows-11-Pro-Mini-PC_wr_01.jpg"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5600GT DEFENDER Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R15 768",
-    "price_n": 15768,
-    "sku": "PCB_DEFENDER_05",
-    "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 60,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
+    "title": "PCBuilder CUBE Intel i5-1235U 16GB DDR4 1TB Windows 11 Home Mini PC",
+    "spec": "16GB RAM",
+    "price": "R13 796",
+    "price_n": 13796,
+    "sku": "PCB_CUBE_I516G_HOME",
+    "handle": "pcbuilder-cube-intel-i5-1235u-16gb-ddr4-1tb-windows-11-home-mini-pc",
+    "url": "/products/pcbuilder-cube-intel-i5-1235u-16gb-ddr4-1tb-windows-11-home-mini-pc",
+    "qty": 8,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/PCB_CUBE_I516G_HOME_PCBuilder-CUBE-i5-1235U-16GB-DDR4-1TB-Windows-11-Home-Mini-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -399,7 +399,7 @@
     "sku": "PCB_WARDEN_02",
     "handle": "pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
-    "qty": 4,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
    },
    {
@@ -411,7 +411,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 9,
+    "qty": 10,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -423,7 +423,7 @@
     "sku": "PCB_SENTINEL_01",
     "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
-    "qty": 4,
+    "qty": 11,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ],
@@ -442,27 +442,27 @@
    },
    {
     "brand": "Asus",
-    "title": "Asus TUF Gaming F16 FX608JMI Laptop — Core i7 · 8GB · 1TB SSD · RTX 5060",
-    "spec": "Core i7 · 1TB SSD",
-    "price": "R36 517",
-    "price_n": 36517,
-    "sku": "FX608JMI-I71610G0W",
-    "handle": "asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-f16-fx608jmi-laptop-core-i7-8gb-1tb-ssd-rtx-5060",
-    "qty": 12,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__d0c6.jpg"
+    "title": "Asus TUF Gaming F16 16\" Core-i7 16GB 512GB Win 11 Home Notebook",
+    "spec": "Core i7 · 16\" screen · 16GB RAM",
+    "price": "R35 887",
+    "price_n": 35887,
+    "sku": "FX608JHI-I716512G0W",
+    "handle": "asus-tuf-gaming-f16-16-core-i7-16gb-512gb-win-11-home-notebook",
+    "url": "/products/asus-tuf-gaming-f16-16-core-i7-16gb-512gb-win-11-home-notebook",
+    "qty": 18,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__48__bbef.png"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Predator HELIOS NEO 16 Gaming Laptop 16″ Laptop — Core Ultra 9 · 1024GB SSD",
-    "spec": "Core Ultra 9 · 16\" screen · 1024GB SSD",
-    "price": "R50 255",
-    "price_n": 50255,
-    "sku": "NH.U42EA.005",
-    "handle": "acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
-    "url": "/products/acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/NH_U42EA_005_Acer_Predator_HELIOS_NEO_16_Gaming_Lapto_wr_01.png"
+    "brand": "Asus",
+    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
+    "spec": "Ryzen 9 · 1TB SSD",
+    "price": "R50 621",
+    "price_n": 50621,
+    "sku": "G614PP-91610GR0W",
+    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
    },
    {
     "brand": "Dell",
@@ -499,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 60,
+    "qty": 69,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -511,7 +511,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 9,
+    "qty": 10,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -523,7 +523,7 @@
     "sku": "PCB_SENTINEL_01",
     "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
-    "qty": 4,
+    "qty": 11,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ]
@@ -684,7 +684,7 @@
     "sku": "34U601B-B.AFBQ",
     "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
     "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "qty": 24,
+    "qty": 23,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
@@ -734,7 +734,7 @@
     "sku": "ELA6568EU",
     "handle": "xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
     "url": "/products/xiaomi-a27qi-2026-27-inch-120hz-2k-ips-office-monitor",
-    "qty": 108,
+    "qty": 107,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ELA6568EU_Xiaomi-A27Qi-2026-27-inch-2K-120Hz-IPS-Office-Monitor_wr_01a.jpg"
    },
    {
@@ -760,7 +760,7 @@
     "price": "R442",
     "handle": "lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
     "url": "https://ubratech.co.za/products/lalela-r1800-wi-fi-ups-for-router-and-ont-48-8wh-4-6-hour-runtime",
-    "qty": 43,
+    "qty": 42,
     "image": "https://s3.amazonaws.com/tarsus.co.za/LAL-R1818_default.jpg",
     "sku": "LAL-R1818"
    },
@@ -1218,7 +1218,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 36,
+    "qty": 35,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1304,7 +1304,7 @@
     "price": "R8 723",
     "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
     "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 36,
+    "qty": 35,
     "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
     "sku": "2Z629A"
    },
@@ -1392,7 +1392,7 @@
     "sku": "WX-HB111",
     "handle": "winx-connect-pro-6-in-1-type-c-hub",
     "url": "/products/winx-connect-pro-6-in-1-type-c-hub",
-    "qty": 249,
+    "qty": 244,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/WINX_WX-HB111_Connect-Pro-6-in-1-Type-C-Hub-45-0116-Edit1500x1500-96DPI.jpg"
    },
    {
@@ -1492,7 +1492,7 @@
     "sku": "CR113-20290",
     "handle": "ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
     "url": "/products/ugreen-4-port-usb-3-0-hub-5gbps-data-transfer-0-5m",
-    "qty": 18,
+    "qty": 118,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CR113-20290_UGREEN-4-Port-USB-3.0-Hub-with-Micro-USB_wr_01a.jpg"
    },
    {
@@ -1755,15 +1755,15 @@
    },
    {
     "brand": "Kingston",
-    "title": "Kingston 480GB A400 SATA3 2.5 SSD",
+    "title": "Kingston 500GB M.2 NVME Internal SSD",
     "spec": "Storage",
     "price": "R2 716",
     "price_n": 2716,
-    "sku": "SA400S37/480G",
-    "handle": "kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
-    "url": "/products/kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
-    "qty": 49,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SA400S37/480G_default.jpg"
+    "sku": "SNV3S-500G",
+    "handle": "kingston-500gb-m-2-nvme-internal-ssd",
+    "url": "/products/kingston-500gb-m-2-nvme-internal-ssd",
+    "qty": 83,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/S/N/SNV3S_500G_1_13d1.png"
    },
    {
     "brand": "Proline",
@@ -1960,7 +1960,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 72,
+    "qty": 71,
     "sku": "BHR9664EU"
    },
    {
@@ -2092,7 +2092,7 @@
     "handle": "gizzu-2-port-65w-gan-wall-charger",
     "url": "https://ubratech.co.za/products/gizzu-2-port-65w-gan-wall-charger",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/GWCCU65W_Gizzu-2-Port-65W-GaN-Wall-Charger-White_wr_01b.jpg",
-    "qty": 267,
+    "qty": 264,
     "sku": "GWCCU65W"
    },
    {
@@ -2119,16 +2119,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Anycubic",
-    "title": "Anycubic Kobra 3 Max 0.4mm Stainless Steel Nozzle",
-    "spec": "Accessories",
-    "price": "R144",
-    "price_n": 144,
-    "sku": "S010364",
-    "handle": "anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
-    "url": "/products/anycubic-kobra-3-max-0-4mm-stainless-steel-nozzle",
-    "qty": 17,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/S010364_Anycubic_Kobra_3_Max_04mm_Stainless_Stee_wr_01.jpg"
+    "brand": "Ugreen",
+    "title": "UGREEN Mini DP to 4K@30Hz HDMI Adapter, Thunderbolt 2.0",
+    "spec": "Cables And Adapters",
+    "price": "R142",
+    "price_n": 142,
+    "sku": "MD112-40360",
+    "handle": "ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
+    "url": "/products/ugreen-mini-dp-to-4k-30hz-hdmi-adapter-thunderbolt-2-0",
+    "qty": 117,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/MD112-wr-01.jpg"
    },
    {
     "brand": "Hdcvt",
@@ -2192,27 +2192,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Purple Mouse",
+    "title": "HP 400 Quiet Wireless Black Mouse",
     "spec": "Wired Mouse",
-    "price": "R368",
-    "price_n": 368,
-    "sku": "AZ7B7AA",
-    "handle": "hp-400-quiet-wireless-purple-mouse",
-    "url": "/products/hp-400-quiet-wireless-purple-mouse",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
+    "price": "R371",
+    "price_n": 371,
+    "sku": "AZ7B2AA",
+    "handle": "hp-400-quiet-wireless-black-mouse",
+    "url": "/products/hp-400-quiet-wireless-black-mouse",
+    "qty": 84,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B2AA_dac7.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON MECHANICAL Pollux Wired Gaming Keyboard",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K628WG-RGB",
-    "handle": "redragon-mechanical-pollux-wired-gaming-keyboard",
-    "url": "/products/redragon-mechanical-pollux-wired-gaming-keyboard",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-K628WG-RGB_wr_01.jpg"
+    "price": "R729",
+    "price_n": 729,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2351,7 +2351,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 994,
+    "qty": 989,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -2389,7 +2389,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2896,
+    "qty": 2894,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2439,7 +2439,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2896,
+    "qty": 2894,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -2489,7 +2489,7 @@
     "sku": "DS-2CE16D0T-EXIPF2.8MM",
     "handle": "hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
     "url": "/products/hikvision-2mp-2-8mm-20m-ir-bullet-analog-camera",
-    "qty": 2896,
+    "qty": 2894,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CE16D0T_EXIPF2.8MM_be9e.jpg"
    },
    {
@@ -3159,6 +3159,6 @@
    "total": "R30 774"
   }
  ],
- "generated": "2026-12-21T07:02:57Z",
+ "generated": "2026-12-21T08:04:18Z",
  "v": 3
 }
