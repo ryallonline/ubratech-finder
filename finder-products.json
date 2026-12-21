@@ -499,7 +499,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 73,
+    "qty": 76,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -1095,15 +1095,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Mesh System AC1200 - 3 Pack",
-    "spec": "Router",
-    "price": "R2 516",
-    "price_n": 2516,
-    "sku": "DVB4484GL",
-    "handle": "xiaomi-mesh-system-ac1200-3-pack",
-    "url": "/products/xiaomi-mesh-system-ac1200-3-pack",
-    "qty": 60,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/DVB4484GL_wr_01.jpg"
+    "title": "Xiaomi Mesh System AX3000 NE Whole-Home Wi-Fi 6 Router (2-Pack) – White",
+    "spec": "Wi-Fi 6",
+    "price": "R2 420",
+    "price_n": 2420,
+    "sku": "DVB4458GL",
+    "handle": "xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "url": "/products/xiaomi-mesh-system-ax3000-ne-whole-home-wi-fi-6-router-2-pack-white",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/DVB4458GL_Xiaomi-Mesh-AX3000-NE-Wi-Fi-6-Router-2-Pck_001-1.jpeg"
    },
    {
     "brand": "Xiaomi",
@@ -1173,15 +1173,15 @@
    },
    {
     "brand": "Cudy",
-    "title": "Cudy BE3600 Gigabit Mesh Wi-Fi 7 System – 2 Pack",
+    "title": "Cudy BE11000 Wi-Fi7 Tri-band Mesh Wi-Fi System - 1 Pack",
     "spec": "Wi-Fi 7",
     "price": "R2 707",
     "price_n": 2707,
-    "sku": "M3600 2PACK",
-    "handle": "cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
-    "url": "/products/cudy-be3600-gigabit-mesh-wi-fi-7-system-2-pack",
-    "qty": 122,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M3600-2PACK_Cudy-BE3600-Gigabit-Mesh-Wi-Fi-7-System-M3600-2-Pack_wr_01a.jpg"
+    "sku": "M11000 1PACK",
+    "handle": "cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-1-pack",
+    "url": "/products/cudy-be11000-wi-fi7-tri-band-mesh-wi-fi-system-1-pack",
+    "qty": 33,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/M11000-1PACK_Cudy-BE11000-Mesh-Kit-2.5G-Wifi7.jpeg"
    },
    {
     "brand": "Cudy",
@@ -1555,7 +1555,7 @@
     "sku": "RD-H889",
     "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
     "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 103,
+    "qty": 107,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
@@ -1727,7 +1727,7 @@
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 162,
+    "qty": 160,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -1766,16 +1766,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_S_1024G__2__5b16.png"
    },
    {
-    "brand": "Seagate",
-    "title": "Seagate Ironwolf Pro 4TB 256MB 7200 RPM 3.5″ SATA HDD",
-    "spec": "3.5\" screen",
-    "price": "R5 319",
-    "price_n": 5319,
-    "sku": "ST4000NT001",
-    "handle": "seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "url": "/products/seagate-ironwolf-pro-4tb-256mb-7200-rpm-3-5-sata-hdd",
-    "qty": 14,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/ST4000NT001_Seagate-Ironwolf-Pro-4TB-256MB-7200-RPM-3.5%E2%80%B3-SATA-HDD_wr_01a.jpg"
+    "brand": "Kingston",
+    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "spec": "Storage",
+    "price": "R5 159",
+    "price_n": 5159,
+    "sku": "SXS1000/1000G",
+    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1897,7 +1897,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 12,
+    "qty": 11,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -2130,28 +2130,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu 4-in-1 Type-C to HDMI/VGA/USB3.0 Hub",
-    "spec": "Cables And Adapters",
-    "price": "R120",
-    "price_n": 120,
-    "sku": "GAPCHVUPD",
-    "handle": "gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
-    "url": "/products/gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
-    "qty": 112,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GAPCHVUPD_wr_01a.jpg"
+    "brand": "Redragon",
+    "title": "REDRAGON METEOR L Gaming WristPad 435x73x20mm",
+    "spec": "Accessories",
+    "price": "R121",
+    "price_n": 121,
+    "sku": "RD-P037",
+    "handle": "redragon-meteor-l-gaming-wristpad-435x73x20mm",
+    "url": "/products/redragon-meteor-l-gaming-wristpad-435x73x20mm",
+    "qty": 75,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/RD-P037_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Tag Bluetooth Smart Tracker White – (BHR08SPGL)",
+    "brand": "SanDisk",
+    "title": "SanDisk Ultra Shift USB 3.2 100MB/s - 128GB Yellow",
     "spec": "Accessories",
-    "price": "R374",
-    "price_n": 374,
-    "sku": "BHR08SPGL",
-    "handle": "xiaomi-tag-bluetooth-smart-tracker-white-bhr08spgl",
-    "url": "/products/xiaomi-tag-bluetooth-smart-tracker-white-bhr08spgl",
-    "qty": 32,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR08SPGL_Xiaomi-Tag-Bluetooth-Smart-Tracker-White-%E2%80%93-1-Pack_01.jpeg"
+    "price": "R376",
+    "price_n": 376,
+    "sku": "SDCZ410-128G-G46EP",
+    "handle": "sandisk-ultra-shift-usb-3-2-100mb-s-128gb-yellow",
+    "url": "/products/sandisk-ultra-shift-usb-3-2-100mb-s-128gb-yellow",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__6__1d53.png"
    },
    {
     "brand": "HP",
@@ -2347,7 +2347,7 @@
     "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
     "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
     "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "qty": 47,
+    "qty": 45,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
    }
   ],
@@ -2373,7 +2373,7 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 989,
+    "qty": 983,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-21T12:02:27Z",
+ "generated": "2026-12-21T13:02:05Z",
  "v": 3
 }
