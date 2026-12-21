@@ -21,7 +21,7 @@
     "sku": "ZL.OTH11.055",
     "handle": "acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
     "url": "/products/acer-etbook-14-celeron-8gb-256gb-14in-fhd-16-9-windows-11-home-64bit-single-language",
-    "qty": 96,
+    "qty": 17,
     "image": "https://s3.amazonaws.com/tarsus.co.za/ZL.OTH11.055_default.png"
    },
    {
@@ -148,16 +148,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
+    "brand": "Dell",
+    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R42 185",
-    "price_n": 42185,
-    "sku": "21WT001TZA",
-    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
-    "qty": 12,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
+    "price": "R41 225",
+    "price_n": 41225,
+    "sku": "BTO206_PA13250_EMEA",
+    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
    },
    {
     "brand": "Lenovo",
@@ -387,7 +387,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 22,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
@@ -487,7 +487,7 @@
     "sku": "PCB_BASE_01",
     "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 22,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
@@ -550,7 +550,7 @@
     "sku": "20U401A-B.AFB",
     "handle": "lg-essential-20-wsxga-tn-75hz-monitor",
     "url": "/products/lg-essential-20-wsxga-tn-75hz-monitor",
-    "qty": 41,
+    "qty": 31,
     "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
@@ -684,7 +684,7 @@
     "sku": "34U601B-B.AFBQ",
     "handle": "lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
     "url": "/products/lg-34-inch-ultrawide-wqhd-1800r-curved-120hz-monitor",
-    "qty": 23,
+    "qty": 18,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/34U601B-B_AFBQ_LG_34_Inch_UltraWide_WQHD_1800R_Curved_1_wr_01.png"
    },
    {
@@ -1543,7 +1543,7 @@
     "sku": "WX-HS104",
     "handle": "winx-call-clear-usb-headset",
     "url": "/products/winx-call-clear-usb-headset",
-    "qty": 237,
+    "qty": 295,
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
@@ -1555,7 +1555,7 @@
     "sku": "RD-H889",
     "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
     "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 107,
+    "qty": 117,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
@@ -1835,7 +1835,7 @@
     "sku": "GP432GB3200C22SC",
     "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
     "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 48,
+    "qty": 58,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
@@ -1897,7 +1897,7 @@
     "handle": "deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "url": "https://ubratech.co.za/products/deepcool-ak400-g2-120mm-cpu-air-cooler-white",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/R-AK400G2-WHNNMN-GJD_DeepCool-AK400-G2-120mm-CPU-Air-Cooler-White_wr_01.jpg",
-    "qty": 11,
+    "qty": 12,
     "sku": "R-AK400G2-WHNNMN-GJD"
    },
    {
@@ -2142,16 +2142,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/RD-P037_wr_01.jpg"
    },
    {
-    "brand": "SanDisk",
-    "title": "SanDisk Ultra Shift USB 3.2 100MB/s - 128GB Yellow",
+    "brand": "Xiaomi",
+    "title": "Xiaomi Tag Bluetooth Smart Tracker White – (BHR08SPGL)",
     "spec": "Accessories",
-    "price": "R376",
-    "price_n": 376,
-    "sku": "SDCZ410-128G-G46EP",
-    "handle": "sandisk-ultra-shift-usb-3-2-100mb-s-128gb-yellow",
-    "url": "/products/sandisk-ultra-shift-usb-3-2-100mb-s-128gb-yellow",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__6__1d53.png"
+    "price": "R374",
+    "price_n": 374,
+    "sku": "BHR08SPGL",
+    "handle": "xiaomi-tag-bluetooth-smart-tracker-white-bhr08spgl",
+    "url": "/products/xiaomi-tag-bluetooth-smart-tracker-white-bhr08spgl",
+    "qty": 32,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/BHR08SPGL_Xiaomi-Tag-Bluetooth-Smart-Tracker-White-%E2%80%93-1-Pack_01.jpeg"
    },
    {
     "brand": "HP",
@@ -2225,16 +2225,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B6AA_e2c9.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect Bluetooth Wireless and Rechargeable Executive Mouse - Black",
-    "spec": "Mice",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
+    "spec": "Keyboards",
     "price": "R729",
     "price_n": 729,
-    "sku": "900716",
-    "handle": "port-executive-wireless-black-mouse",
-    "url": "/products/port-executive-wireless-black-mouse",
-    "qty": 97,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/900716_Port-Connect-Wireless-Rechargeable-Executive-Bluetooth-Mouse_wr_05.jpg"
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2721,7 +2721,7 @@
     "sku": "SDSQQNR-128G-GN6IA",
     "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 278,
+    "qty": 23,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
    }
   ]
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-21T13:02:05Z",
+ "generated": "2026-12-21T14:02:14Z",
  "v": 3
 }
