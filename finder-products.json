@@ -554,28 +554,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
-    "brand": "Samsung",
-    "title": "Samsung Value G3 Flat 24in Monitor 144Hz 3Y warranty",
-    "spec": "Monitors And Displays",
-    "price": "R2 014",
-    "price_n": 2014,
-    "sku": "LS24HG314EAXXA",
-    "handle": "samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "url": "/products/samsung-value-g3-flat-24in-monitor-144hz-3y-warranty",
-    "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/LS24HG314EAXXA_default.png"
+    "brand": "Lenovo",
+    "title": "Lenovo ThinkVision S24 4e 23.8\" Monitor",
+    "spec": "23.8\" screen",
+    "price": "R2 141",
+    "price_n": 2141,
+    "sku": "64B5KAT1SA",
+    "handle": "lenovo-thinkvision-s24-4e-23-8inch-tilt-stand-windows-11-3-year-cci-highest-position-539-8-x-180-0-x-402-9-mm-21-25-x-7-08-x-15-86-inches",
+    "url": "/products/lenovo-thinkvision-s24-4e-23-8inch-tilt-stand-windows-11-3-year-cci-highest-position-539-8-x-180-0-x-402-9-mm-21-25-x-7-08-x-15-86-inches",
+    "qty": 16,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/64B5KAT1SA_default.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port Connect 15.6\" Full HD Touchscreen Portable Monitor",
-    "spec": "15.6\" screen",
-    "price": "R3 280",
-    "price_n": 3280,
-    "sku": "902101T",
-    "handle": "port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "url": "/products/port-connect-15-6-full-hd-touchscreen-portable-monitor",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/902101T-WR-01b.jpg"
+    "brand": "HP",
+    "title": "HP Series 3 Pro 24\" FHD Monitor",
+    "spec": "24\" screen",
+    "price": "R3 235",
+    "price_n": 3235,
+    "sku": "9U5C1AA",
+    "handle": "hp-series-3-pro-24-fhd-monitor",
+    "url": "/products/hp-series-3-pro-24-fhd-monitor",
+    "qty": 28,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/U/9U5C1AA_1ac3.jpg"
    },
    {
     "brand": "Dell",
@@ -2166,16 +2166,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "PWR",
-    "title": "PWR Dedicated to 3 Headed Cable 3.8m",
+    "brand": "Ugreen",
+    "title": "UGREEN DisplayPort to HDMI Adapter – 1080P@60Hz, Male to Female Converter",
     "spec": "Cables And Adapters",
-    "price": "R122",
-    "price_n": 122,
-    "sku": "PC-6D3IC13BK3.8",
-    "handle": "pwr-dedicated-to-3-headed-cable-3-8m",
-    "url": "/products/pwr-dedicated-to-3-headed-cable-3-8m",
-    "qty": 114,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2016/01/PC-6D3IC13BK3.8_wr_01.jpg"
+    "price": "R121",
+    "price_n": 121,
+    "sku": "MM137-40362",
+    "handle": "ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
+    "url": "/products/ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
+    "qty": 99,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm137-40632-wr-01.jpg"
    },
    {
     "brand": "Ugreen",
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T16:02:03Z",
+ "generated": "2026-12-22T17:02:11Z",
  "v": 3
 }
