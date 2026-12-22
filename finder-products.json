@@ -1280,7 +1280,7 @@
     "sku": "BHR9974GL",
     "handle": "xiaomi-portable-photo-printer-1s-silver",
     "url": "/products/xiaomi-portable-photo-printer-1s-silver",
-    "qty": 116,
+    "qty": 112,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9974GL_Xiaomi-Portable-Photo-Printer-S1_04.jpeg"
    },
    {
@@ -1492,7 +1492,7 @@
     "sku": "CM219-70336",
     "handle": "ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
     "url": "/products/ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
-    "qty": 179,
+    "qty": 178,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/cm219-70336-wr-01a.jpg"
    },
    {
@@ -1886,7 +1886,7 @@
     "handle": "asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "url": "https://ubratech.co.za/products/asus-prime-750w-80-plus-bronze-atx-non-modular-power-supply",
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/PRIME-750B-BLACK_Asus-PRIME-750W-80-PLUS-Bronze-ATX-Non-modular-Power-Supply_wr_01a.jpg",
-    "qty": 6,
+    "qty": 5,
     "sku": "PRIME-750B-BLACK"
    },
    {
@@ -2007,7 +2007,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 80,
+    "qty": 76,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    },
    {
@@ -2150,7 +2150,7 @@
     "sku": "US216-30768",
     "handle": "ugreen-usb-3-0-4-port-switch-box-with-1-5m-usb-cables",
     "url": "/products/ugreen-usb-3-0-4-port-switch-box-with-1-5m-usb-cables",
-    "qty": 73,
+    "qty": 72,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/US216-30767-wr-02.jpg"
    },
    {
@@ -2221,7 +2221,7 @@
     "sku": "AZ7B7AA",
     "handle": "hp-400-quiet-wireless-purple-mouse",
     "url": "/products/hp-400-quiet-wireless-purple-mouse",
-    "qty": 6,
+    "qty": 7,
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
@@ -2695,7 +2695,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 80,
+    "qty": 76,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
@@ -2704,12 +2704,12 @@
     "brand": "SanDisk",
     "title": "Sandisk High Endurance 64GB Class 3 MicroSDXC Card with Adapter",
     "spec": "Storage",
-    "price": "R454",
-    "price_n": 454,
+    "price": "R451",
+    "price_n": 451,
     "sku": "SDSQQNR-064G-GN6IA",
     "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
     "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 35,
+    "qty": 5,
     "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
    },
    {
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T09:02:47Z",
+ "generated": "2026-12-22T10:04:35Z",
  "v": 3
 }
