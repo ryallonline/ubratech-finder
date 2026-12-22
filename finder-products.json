@@ -2909,17 +2909,17 @@
     "enquiry": true
    },
    {
-    "brand": "Grandstream",
-    "title": "Grandstream Enterprise L2++ 24 port Managed GbE PoE Switch 400W",
-    "spec": "Layer 2++ Managed Network switch, 24x Gb RJ45 PoE, 2 x SFP+",
-    "price": "R4 596",
-    "price_n": 4596,
-    "uid": "UT-821E13E9",
-    "pn": "GWN7803PH-PRO",
-    "handle": "grandstream-enterprise-l2-24-port-managed-gbe-poe-switch-400w",
-    "url": "/pages/grandstream-enterprise-l2-24-port-managed-gbe-poe-switch-400w",
+    "brand": "TP-Link",
+    "title": "TP-Link Jetstream 24-Port Gigabit Smart PoE+ Switch",
+    "spec": "802.3at/af, 250W Power Budget. L2+ Feature, L2/L3/L4 QoS, IGMP snoopin",
+    "price": "R4 607",
+    "price_n": 4607,
+    "uid": "UT-4C0CC5D4",
+    "pn": "SG2428P",
+    "handle": "tp-link-jetstream-24-port-gigabit-smart-poe-switch",
+    "url": "/pages/tp-link-jetstream-24-port-gigabit-smart-poe-switch",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/44/449512ecbcb9d1c5b174b91d272ec1005b591c5d.webp",
+    "image": "https://www.miro.co.za/storage/media/images/33/33780698380a84f0e603f794ae2d7b24cb5a2338.jpg",
     "enquiry": true
    },
    {
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T17:02:11Z",
+ "generated": "2026-12-22T18:01:45Z",
  "v": 3
 }
