@@ -379,16 +379,16 @@
  "gaming": {
   "entry": [
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R10 842",
-    "price_n": 10842,
-    "sku": "PCB_BASE_01",
-    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+    "brand": "NearStream",
+    "title": "NearStream All-In-One USB & XLR Dynamic Microphone for Gaming & Studio",
+    "spec": "Desktops",
+    "price": "R1 301",
+    "price_n": 1301,
+    "sku": "AW-AM10X-P",
+    "handle": "nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
+    "url": "/products/nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
+    "qty": 19,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/W/AW_AM10X_P_c8f1.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -403,16 +403,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 5 · 16GB · 512GB SSD · RTX 5050",
-    "spec": "Ryzen 5 · 512GB SSD",
-    "price": "R22 668",
-    "price_n": 22668,
-    "sku": "NH.U3NEA.001",
-    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 30,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R22 663",
+    "price_n": 22663,
+    "sku": "PCB_SCOUT_05",
+    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
     "brand": "Acer",
@@ -479,16 +479,16 @@
   ],
   "desktop": [
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R10 842",
-    "price_n": 10842,
-    "sku": "PCB_BASE_01",
-    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
-    "qty": 21,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
+    "brand": "NearStream",
+    "title": "NearStream All-In-One USB & XLR Dynamic Microphone for Gaming & Studio",
+    "spec": "Desktops",
+    "price": "R1 301",
+    "price_n": 1301,
+    "sku": "AW-AM10X-P",
+    "handle": "nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
+    "url": "/products/nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
+    "qty": 19,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/W/AW_AM10X_P_c8f1.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -504,15 +504,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
+    "title": "PCBuilder Ryzen 5 8600G WARDEN Windows 11 Gaming PC",
     "spec": "Ryzen 5",
-    "price": "R22 663",
-    "price_n": 22663,
-    "sku": "PCB_SCOUT_05",
-    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "price": "R17 739",
+    "price_n": 17739,
+    "sku": "PCB_WARDEN_02",
+    "handle": "pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
     "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -550,7 +550,7 @@
     "sku": "UM.IV6EE.024",
     "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
     "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 15,
+    "qty": 20,
     "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
    },
    {
@@ -1547,28 +1547,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon H889 SPECTRA PRO Over-Ear Wireless Headphones - Black",
+    "brand": "HP",
+    "title": "HP Poly Mission 425 Stereo USB Wired Headset Classic.",
     "spec": "Headsets",
-    "price": "R824",
-    "price_n": 824,
-    "sku": "RD-H889",
-    "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
-    "qty": 117,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
+    "price": "R842",
+    "price_n": 842,
+    "sku": "C01B3AA",
+    "handle": "hp-poly-mission-425-stereo-usb-wired-headset-classic",
+    "url": "/products/hp-poly-mission-425-stereo-usb-wired-headset-classic",
+    "qty": 73,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
    },
    {
-    "brand": "Logitech",
-    "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
+    "brand": "Nearity",
+    "title": "Nearity AW-EP320 Wireless Headset Microphone",
     "spec": "Headsets",
-    "price": "R1 423",
-    "price_n": 1423,
-    "sku": "981-001407",
-    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
-    "qty": 41,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
+    "price": "R1 573",
+    "price_n": 1573,
+    "sku": "AW-EP320",
+    "handle": "nearity-aw-ep320-wireless-headset-microphone",
+    "url": "/products/nearity-aw-ep320-wireless-headset-microphone",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_Design__66__4814.png"
    },
    {
     "brand": "HP",
@@ -1853,16 +1853,40 @@
   ],
   "graphics": [
    {
-    "brand": "MSI",
-    "title": "MSI Nvidia GeForce RTX 3060 VENTUS 2X 12G OC 192-Bit Graphics Card",
+    "brand": "Asus",
+    "title": "Asus GeForce GT 710 2GB GDDR5 EVO Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R12 266",
-    "price_n": 12266,
-    "sku": "RTX3060VENTUS2X12GOC",
-    "handle": "msi-nvidia-geforce-rtx-3060-ventus-2x-12g-oc-192-bit-graphics-card",
-    "url": "/products/msi-nvidia-geforce-rtx-3060-ventus-2x-12g-oc-192-bit-graphics-card",
+    "price": "R1 258",
+    "price_n": 1258,
+    "sku": "GT710-SL-2GD5-BRK-EVO",
+    "handle": "asus-geforce-gt-710-2gb-gddr5-evo-graphics-card",
+    "url": "/products/asus-geforce-gt-710-2gb-gddr5-evo-graphics-card",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/ASUS_GT710-SL-2GD5-BRK-EVO_wr_01a.jpg"
+   },
+   {
+    "brand": "MSI",
+    "title": "MSI GeForce RTX 3050 VENTUS 2X E 6GB OC Graphics Card",
+    "spec": "Graphics Cards",
+    "price": "R7 353",
+    "price_n": 7353,
+    "sku": "RTX3050VENTUS2XE6GOC",
+    "handle": "msi-geforce-rtx-3050-ventus-2x-e-6gb-oc-graphics-card",
+    "url": "/products/msi-geforce-rtx-3050-ventus-2x-e-6gb-oc-graphics-card",
+    "qty": 47,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/RTX3050VENTUS2XE6GOC-WR-01.jpg"
+   },
+   {
+    "brand": "Asus",
+    "title": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 Graphics Card",
+    "spec": "Graphics Cards",
+    "price": "R21 825",
+    "price_n": 21825,
+    "sku": "PRIME-RX9070GRE-O12G",
+    "handle": "asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
+    "url": "/products/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
     "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2021/02/GF-RTX3060-VENTUS-2X-12G_wr_01.jpg"
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PRIME-RX9070GRE-O12G_ASUS-Prime-Radeon-RX-9070-GRE-EVO-OC-Edition-12GB-GDDR6-Graphics-Card_wr_01a.jpg"
    },
    {
     "brand": "Asus",
@@ -2070,16 +2094,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/BHR8930GL_wr_01.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder ZENITH 7.1 Surround Sound Wireless Gaming Headset",
+    "brand": "Redragon",
+    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
     "spec": "Headsets",
     "price": "R655",
     "price_n": 655,
-    "sku": "PCB-HS-ZENITH",
-    "handle": "pcbuilder-zenith-7-1-surround-sound-wireless-gaming-headset",
-    "url": "/products/pcbuilder-zenith-7-1-surround-sound-wireless-gaming-headset",
-    "qty": 199,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/PCB-HS-ZENITH_PCBuilder-ZENITH-Wireless-Gaming-Headset-Black_wr_01a.jpg"
+    "sku": "RD-H894",
+    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
+    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
+    "qty": 143,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
+   },
+   {
+    "brand": "Port",
+    "title": "Port 912001 Wired Headset",
+    "spec": "Headsets",
+    "price": "R1 349",
+    "price_n": 1349,
+    "sku": "912001",
+    "handle": "port-912001-wired-headset",
+    "url": "/products/port-912001-wired-headset",
+    "qty": 101,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
    },
    {
     "brand": "HP",
@@ -2130,28 +2166,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Gizzu",
-    "title": "Gizzu 4-in-1 Type-C to HDMI/VGA/USB3.0 Hub",
+    "brand": "PWR",
+    "title": "PWR Dedicated to 3 Headed Cable 3.8m",
     "spec": "Cables And Adapters",
-    "price": "R120",
-    "price_n": 120,
-    "sku": "GAPCHVUPD",
-    "handle": "gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
-    "url": "/products/gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
-    "qty": 112,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GAPCHVUPD_wr_01a.jpg"
+    "price": "R122",
+    "price_n": 122,
+    "sku": "PC-6D3IC13BK3.8",
+    "handle": "pwr-dedicated-to-3-headed-cable-3-8m",
+    "url": "/products/pwr-dedicated-to-3-headed-cable-3-8m",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2016/01/PC-6D3IC13BK3.8_wr_01.jpg"
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN USB 3.0 4-Port Switch Box, with 1.5m USB Cables",
-    "spec": "4 ports",
-    "price": "R374",
-    "price_n": 374,
-    "sku": "US216-30768",
-    "handle": "ugreen-usb-3-0-4-port-switch-box-with-1-5m-usb-cables",
-    "url": "/products/ugreen-usb-3-0-4-port-switch-box-with-1-5m-usb-cables",
-    "qty": 72,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/US216-30767-wr-02.jpg"
+    "title": "UGREEN USB-A 3.2 Gen 1 to 2.5G Ethernet Adapter",
+    "spec": "Cables And Adapters",
+    "price": "R385",
+    "price_n": 385,
+    "sku": "CM648-25051",
+    "handle": "ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
+    "url": "/products/ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
+    "qty": 95,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM648-25051_UGREEN-USB-A-3.2-Gen-1-to-2.5G-Ethernet-Adapter_wr01.jpeg"
    },
    {
     "brand": "HP",
@@ -2197,7 +2233,7 @@
     "handle": "logitech-c920s-pro-full-hd-usb-webcam",
     "url": "https://ubratech.co.za/products/logitech-c920s-pro-full-hd-usb-webcam",
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/6/960_001252_9ebb.jpg",
-    "qty": 16,
+    "qty": 14,
     "sku": "960-001252"
    },
    {
@@ -2214,15 +2250,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Purple Mouse",
+    "title": "HP 400 Quiet Wireless Maple Mouse",
     "spec": "Wired Mouse",
     "price": "R368",
     "price_n": 368,
-    "sku": "AZ7B7AA",
-    "handle": "hp-400-quiet-wireless-purple-mouse",
-    "url": "/products/hp-400-quiet-wireless-purple-mouse",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
+    "sku": "AZ7B6AA",
+    "handle": "hp-400-quiet-wireless-maple-mouse",
+    "url": "/products/hp-400-quiet-wireless-maple-mouse",
+    "qty": 52,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B6AA_e2c9.jpg"
    },
    {
     "brand": "Redragon",
@@ -2278,15 +2314,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP Fixed Bullet Network Camera",
     "spec": "4MP",
-    "price": "R3 003",
-    "price_n": 3003,
-    "sku": "DS-2CD2T46G2H-2I-4MM",
-    "handle": "hikvision-4mp-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-mini-bullet-network-camera",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_4MM_1_306c.png"
+    "price": "R3 248",
+    "price_n": 3248,
+    "sku": "DS-2CD2T46G2H-2I-2.8MM",
+    "handle": "hikvision-4mp-fixed-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
+    "qty": 86,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
    },
    {
     "brand": "Hikvision",
@@ -2316,15 +2352,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Smart Hybrid Light with ColorVu Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 839",
-    "price_n": 2839,
-    "sku": "DS-2CD2047G2H-LI-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 374,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
+    "price": "R2 895",
+    "price_n": 2895,
+    "sku": "DS-2CD2046G2H-I-2.8MM",
+    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
+    "qty": 982,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
     "brand": "Hikvision",
@@ -2361,7 +2397,7 @@
     "sku": "DS-2DE2C200MWG-E",
     "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
     "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 65,
+    "qty": 63,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
    },
    {
@@ -2373,20 +2409,20 @@
     "sku": "DS-2CD2046G2H-I-2.8MM",
     "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
     "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 983,
+    "qty": 982,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Fixed Mini Dome IP Camera",
+    "title": "Hikvision 4MP Acusense Bullet Camera",
     "spec": "4MP",
-    "price": "R3 628",
-    "price_n": 3628,
-    "sku": "DS-2CD2546G2-IS2.8MM",
-    "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
-    "qty": 49,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
+    "price": "R3 653",
+    "price_n": 3653,
+    "sku": "DS-2CD2T46G2H-4I-2.8MM",
+    "handle": "hikvision-4mp-acusense-bullet-camera",
+    "url": "/products/hikvision-4mp-acusense-bullet-camera",
+    "qty": 227,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
    },
    {
     "brand": "Hikvision",
@@ -3181,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T10:04:35Z",
+ "generated": "2026-12-22T11:02:26Z",
  "v": 3
 }
