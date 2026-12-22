@@ -1948,28 +1948,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
-    "brand": "Antec",
-    "title": "Antec Atom G750 Semi-Modular Power Supply",
+    "brand": "DeepCool",
+    "title": "DeepCool PF650-X 650W 80 PLUS Bronze Non-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R1 114",
-    "price_n": 1114,
-    "sku": "ATOM G750",
-    "handle": "antec-atom-g750-semi-modular-power-supply",
-    "url": "/products/antec-atom-g750-semi-modular-power-supply",
-    "qty": 126,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
+    "price": "R902",
+    "price_n": 902,
+    "sku": "R-PF650X-HD0B-JGEU",
+    "handle": "deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
+    "url": "/products/deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/R-PF650X-HD0B-JGEU_DeepCool_PF650-X_650W_80_PLUS_Bronze_Non_wr_01.png"
    },
    {
-    "brand": "Asus",
-    "title": "ASUS TUF Gaming 1200W Gold PSU",
+    "brand": "Corsair",
+    "title": "Corsair RMe Series RM1000e Fully Modular Low-Noise ATX Power Supply",
     "spec": "Power Supplies",
-    "price": "R3 537",
-    "price_n": 3537,
-    "sku": "TUF-GAMING-1200G",
-    "handle": "asus-tuf-gaming-1200w-gold-psu",
-    "url": "/products/asus-tuf-gaming-1200w-gold-psu",
-    "qty": 23,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/TUF-GAMING-1200G-WR-01.jpg"
+    "price": "R3 839",
+    "price_n": 3839,
+    "sku": "CP-9020297-WW",
+    "handle": "corsair-rme-series-rm1000e-fully-modular-low-noise-atx-power-supply",
+    "url": "/products/corsair-rme-series-rm1000e-fully-modular-low-noise-atx-power-supply",
+    "qty": 5,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/CP-9020297-WW_Corsair_RMe_Series_RM1000e_Fully_Modular_wr_01.png"
    },
    {
     "brand": "Asus",
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T13:02:45Z",
+ "generated": "2026-12-22T14:02:00Z",
  "v": 3
 }
