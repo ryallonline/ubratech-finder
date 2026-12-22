@@ -144,7 +144,7 @@
     "sku": "PV14255_KRK_501",
     "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
     "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 27,
+    "qty": 24,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
    },
    {
@@ -586,7 +586,7 @@
     "sku": "210-BXCB",
     "handle": "dell-34-qhd-monitor-210-bxcb",
     "url": "/products/dell-34-qhd-monitor-210-bxcb",
-    "qty": 23,
+    "qty": 19,
     "image": "https://s3.amazonaws.com/tarsus.co.za/210-BXCB_default.jpg"
    }
   ],
@@ -1280,7 +1280,7 @@
     "sku": "BHR9974GL",
     "handle": "xiaomi-portable-photo-printer-1s-silver",
     "url": "/products/xiaomi-portable-photo-printer-1s-silver",
-    "qty": 112,
+    "qty": 109,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9974GL_Xiaomi-Portable-Photo-Printer-S1_04.jpeg"
    },
    {
@@ -1827,16 +1827,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
    },
    {
-    "brand": "GeIL",
-    "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
+    "brand": "Patriot",
+    "title": "Patriot Vipersteel 32GB KIT (2x16GB) 3600MHz DDR4 Desktop Gaming Memory RGB",
     "spec": "Memory",
-    "price": "R4 784",
-    "price_n": 4784,
-    "sku": "GP432GB3200C22SC",
-    "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
-    "qty": 58,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
+    "price": "R5 036",
+    "price_n": 5036,
+    "sku": "PVSR432G360C8K",
+    "handle": "patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "url": "/products/patriot-vipersteel-32gb-kit-2x16gb-3600mhz-ddr4-desktop-gaming-memory-rgb",
+    "qty": 152,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PVSR432G360C8K_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -2222,7 +2222,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 22,
+    "qty": 21,
     "sku": "920-008685"
    },
    {
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T14:02:00Z",
+ "generated": "2026-12-22T15:02:12Z",
  "v": 3
 }
