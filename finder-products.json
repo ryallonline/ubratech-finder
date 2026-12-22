@@ -136,16 +136,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP 15S 15.6\" FHD UltraSlim Core 7-150U 16GB 512GB Win 11 Home Silver Notebook",
-    "spec": "Core 7 · 15.6\" screen · 16GB RAM",
-    "price": "R28 965",
-    "price_n": 28965,
-    "sku": "D6ZS9EA",
-    "handle": "hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
-    "url": "/products/hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
+    "brand": "Dell",
+    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
+    "spec": "1TB SSD",
+    "price": "R29 001",
+    "price_n": 29001,
+    "sku": "PV14255_KRK_501",
+    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
+    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
     "qty": 27,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
    },
    {
     "brand": "Dell",
@@ -187,15 +187,15 @@
    },
    {
     "brand": "Asus",
-    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
-    "spec": "Ryzen 7 · 512GB SSD",
-    "price": "R35 636",
-    "price_n": 35636,
-    "sku": "FA608UMI-716512G0W",
-    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "qty": 41,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
+    "title": "Asus Zenbook 14 UX3405CA 14\" 3K OLED 120Hz Core U9-285H 16GB 1TB Win 11 Pro Notebook",
+    "spec": "14\" screen · 16GB RAM",
+    "price": "R33 998",
+    "price_n": 33998,
+    "sku": "UX3405CA-OU91610BL1X",
+    "handle": "asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
+    "url": "/products/asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
+    "qty": 67,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/Z/e/Zenbook_14_UX3405CA_Product_photo_3B_Ponder_Blue_03_62bf.jpg"
    },
    {
     "brand": "HP",
@@ -898,7 +898,7 @@
     "sku": "5E2200UI",
     "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
-    "qty": 4,
+    "qty": 3,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    }
   ],
@@ -923,7 +923,7 @@
     "sku": "5E2200UI",
     "handle": "eaton-5e-2200va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-2200va-gen2-usb-iec-ups",
-    "qty": 4,
+    "qty": 3,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E2200UI_1_03c6.png"
    },
    {
@@ -1727,7 +1727,7 @@
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 160,
+    "qty": 149,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -1766,16 +1766,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_S_1024G__2__5b16.png"
    },
    {
-    "brand": "Kingston",
-    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
-    "spec": "Storage",
-    "price": "R5 159",
-    "price_n": 5159,
-    "sku": "SXS1000/1000G",
-    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
+    "brand": "Patriot",
+    "title": "Patriot P220 2TB 2.5\" SSD",
+    "spec": "2.5\" screen",
+    "price": "R5 036",
+    "price_n": 5036,
+    "sku": "P220S2TB25",
+    "handle": "patriot-p220-2tb-2-5-ssd",
+    "url": "/products/patriot-p220-2tb-2-5-ssd",
+    "qty": 10,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/P220S2TB25_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T06:02:42Z",
+ "generated": "2026-12-22T07:02:49Z",
  "v": 3
 }
