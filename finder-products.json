@@ -511,7 +511,7 @@
     "sku": "PCB_SCOUT_05",
     "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 10,
+    "qty": 9,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
@@ -523,7 +523,7 @@
     "sku": "PCB_SENTINEL_01",
     "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
-    "qty": 11,
+    "qty": 12,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ]
@@ -773,7 +773,7 @@
     "sku": "GU30WPRO",
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
-    "qty": 245,
+    "qty": 244,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg"
    },
    {
@@ -1012,7 +1012,7 @@
     "sku": "WR1300",
     "handle": "cudy-ac1200-gigabit-wi-fi-mesh-router",
     "url": "/products/cudy-ac1200-gigabit-wi-fi-mesh-router",
-    "qty": 293,
+    "qty": 283,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/02/WR1300_wr_01.jpg"
    },
    {
@@ -1280,7 +1280,7 @@
     "sku": "BHR9974GL",
     "handle": "xiaomi-portable-photo-printer-1s-silver",
     "url": "/products/xiaomi-portable-photo-printer-1s-silver",
-    "qty": 76,
+    "qty": 116,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9974GL_Xiaomi-Portable-Photo-Printer-S1_04.jpeg"
    },
    {
@@ -1396,16 +1396,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/6941876239986_CM888-35998.jpg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN CM639 100W PD 10-in-1 USB Type-C Hub",
+    "brand": "Port",
+    "title": "Port 100W USB-C Travel Docking Station (901913)",
     "spec": "Docking Station",
-    "price": "R970",
-    "price_n": 970,
-    "sku": "CM639-45380",
-    "handle": "ugreen-cm639-100w-pd-10-in-1-usb-type-c-hub",
-    "url": "/products/ugreen-cm639-100w-pd-10-in-1-usb-type-c-hub",
-    "qty": 85,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/CM639-45380_UGreen-CM639-100W-PD-9-in-1-USB-Type-C-Hub_wr_01a.jpg"
+    "price": "R943",
+    "price_n": 943,
+    "sku": "901913",
+    "handle": "port-100w-usb-c-travel-docking-station-901913",
+    "url": "/products/port-100w-usb-c-travel-docking-station-901913",
+    "qty": 9,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/901913_128f.jpg"
    },
    {
     "brand": "Targus",
@@ -1442,7 +1442,7 @@
     "sku": "CM841-65487",
     "handle": "ugreen-mac-mini-m4-11-in-1-dock-with-ssd-enclosure",
     "url": "/products/ugreen-mac-mini-m4-11-in-1-dock-with-ssd-enclosure",
-    "qty": 94,
+    "qty": 89,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM841-65487_UGREEN-Mac-Mini-M4-11-in-1-Dock-with-SSD-Enclosure-Silver_wr_01a.jpg"
    },
    {
@@ -1484,16 +1484,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/CM219-25851-WR-01.jpg"
    },
    {
-    "brand": "Port",
-    "title": "Port USB-C Mini with HDMI Docking Station",
+    "brand": "Ugreen",
+    "title": "UGREEN 4-in-1 Type-C Hub · USB 3.0",
     "spec": "Docking Station",
-    "price": "R213",
-    "price_n": 213,
-    "sku": "900140",
-    "handle": "port-usb-c-mini-with-hdmi-docking-station",
-    "url": "/products/port-usb-c-mini-with-hdmi-docking-station",
-    "qty": 138,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/0/900140_0708.jpg"
+    "price": "R195",
+    "price_n": 195,
+    "sku": "CM219-70336",
+    "handle": "ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
+    "url": "/products/ugreen-4-in-1-type-c-hub-usb-3-0-type-c",
+    "qty": 179,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/cm219-70336-wr-01a.jpg"
    },
    {
     "brand": "Ugreen",
@@ -1508,16 +1508,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/6941876239986_CM888-35998.jpg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN CM681 Revodok Pro 13-in-1 USB Type-C HDMI and DisplayPort Docking Station",
+    "brand": "Targus",
+    "title": "Targus USB C Dual HDMI 4K Docking Station",
     "spec": "Docking Station",
-    "price": "R1 289",
-    "price_n": 1289,
-    "sku": "CM681-15978",
-    "handle": "ugreen-cm681-revodok-pro-13-in-1-usb-type-c-hdmi-and-displayport-docking-station",
-    "url": "/products/ugreen-cm681-revodok-pro-13-in-1-usb-type-c-hdmi-and-displayport-docking-station",
-    "qty": 26,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/CM681-15978_UGreen-CM681-Revodok-Pro-13-in-1-USB-Type-C-HDMI-and-DisplayPort-Docking-Station-Silver_wr_01.jpg"
+    "price": "R1 196",
+    "price_n": 1196,
+    "sku": "DOCK427GL",
+    "handle": "targus-usb-c-dual-hdmi-4k-docking-station",
+    "url": "/products/targus-usb-c-dual-hdmi-4k-docking-station",
+    "qty": 35,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/DOCK427GL_default.jpg"
    }
   ]
  },
@@ -1727,7 +1727,7 @@
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 110,
+    "qty": 108,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -1908,7 +1908,7 @@
     "handle": "gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "url": "https://ubratech.co.za/products/gizzu-30w-38wh-10400mah-mini-dc-ups-black",
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/GU30WPRO_wr_01a.jpg",
-    "qty": 245,
+    "qty": 244,
     "sku": "GU30WPRO"
    },
    {
@@ -1924,16 +1924,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/ATOM-V350_wr_01a.jpg"
    },
    {
-    "brand": "DeepCool",
-    "title": "DeepCool PF650-X 650W 80 PLUS Bronze Non-Modular Power Supply",
+    "brand": "Antec",
+    "title": "Antec Atom G750 Semi-Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R902",
-    "price_n": 902,
-    "sku": "R-PF650X-HD0B-JGEU",
-    "handle": "deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
-    "url": "/products/deepcool-pf650-x-650w-80-plus-bronze-non-modular-power-supply",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/R-PF650X-HD0B-JGEU_DeepCool_PF650-X_650W_80_PLUS_Bronze_Non_wr_01.png"
+    "price": "R1 114",
+    "price_n": 1114,
+    "sku": "ATOM G750",
+    "handle": "antec-atom-g750-semi-modular-power-supply",
+    "url": "/products/antec-atom-g750-semi-modular-power-supply",
+    "qty": 126,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/11/Antec_ATOM-G750_wr_01a.jpg"
    },
    {
     "brand": "Asus",
@@ -1971,7 +1971,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 71,
+    "qty": 72,
     "sku": "BHR9664EU"
    },
    {
@@ -2007,7 +2007,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 56,
+    "qty": 80,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    },
    {
@@ -2573,7 +2573,7 @@
     "sku": "BHR07VOGL",
     "handle": "xiaomi-smart-camera-c100",
     "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 84,
+    "qty": 96,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
    },
    {
@@ -2671,7 +2671,7 @@
     "sku": "BHR07UIEU",
     "handle": "xiaomi-outdoor-camera-cw100-dual",
     "url": "/products/xiaomi-outdoor-camera-cw100-dual",
-    "qty": 49,
+    "qty": 97,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07UIEU_Xiaomi-Outdoor-Camera-CW100-Dual-White_wr_01a.jpg"
    },
    {
@@ -2683,7 +2683,7 @@
     "sku": "BHR8303GL",
     "handle": "xiaomi-outdoor-camera-bw300",
     "url": "/products/xiaomi-outdoor-camera-bw300",
-    "qty": 43,
+    "qty": 60,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/09/BHR8303GL_wr_01.jpg"
    },
    {
@@ -2695,7 +2695,7 @@
     "sku": "BHR9402EU",
     "handle": "xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
     "url": "/products/xiaomi-cw500-dual-outdoor-2-5k-wi-fi-6-smart-security-camera-white",
-    "qty": 56,
+    "qty": 80,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
@@ -3181,6 +3181,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T08:04:50Z",
+ "generated": "2026-12-22T09:02:47Z",
  "v": 3
 }
