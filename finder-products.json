@@ -2624,15 +2624,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart Camera C100",
+    "title": "Xiaomi Smart C302 2K Indoor Wi-Fi Security Camera-White",
     "spec": "Smart Home",
-    "price": "R793",
-    "price_n": 793,
-    "sku": "BHR07VOGL",
-    "handle": "xiaomi-smart-camera-c100",
-    "url": "/products/xiaomi-smart-camera-c100",
-    "qty": 96,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR07VOGL_Xiaomi-Smart-Camera-C100-White_wr_01a.jpg"
+    "price": "R928",
+    "price_n": 928,
+    "sku": "BHR08SVGL",
+    "handle": "xiaomi-smart-c302-2k-indoor-wi-fi-security-camera-white",
+    "url": "/products/xiaomi-smart-c302-2k-indoor-wi-fi-security-camera-white",
+    "qty": 117,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08SVGL_Xiaomi-Smart-C302-2K-Indoor-Wi-Fi-Security-Camera_wr_01a.jpg"
    },
    {
     "brand": "TP-Link",
@@ -2648,15 +2648,15 @@
    },
    {
     "brand": "Xiaomi",
-    "title": "Xiaomi Smart C301 2K Indoor Wi-Fi Security Camera-White",
+    "title": "Xiaomi Smart Camera C400",
     "spec": "Smart Home",
-    "price": "R1 122",
-    "price_n": 1122,
-    "sku": "BHR8683GL",
-    "handle": "xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
-    "url": "/products/xiaomi-smart-c301-2k-indoor-wi-fi-security-camera-white",
-    "qty": 117,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR8683GL_Xiaomi-Smart-Camera-C301_03-1.jpeg"
+    "price": "R1 214",
+    "price_n": 1214,
+    "sku": "BHR6619GL",
+    "handle": "xiaomi-smart-camera-c400",
+    "url": "/products/xiaomi-smart-camera-c400",
+    "qty": 132,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/12/BHR6619GL_wr_01a.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -2697,30 +2697,6 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/T/A/TAPO_C310_2b4b.png"
    },
    {
-    "brand": "Hikvision",
-    "title": "Hikvision Fixed Dome Outdoor Security Camera, 4mm Lens, 2MP",
-    "spec": "2MP",
-    "price": "R1 119",
-    "price_n": 1119,
-    "sku": "DS-2CV2121G2-IDW-4",
-    "handle": "hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
-    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-4mm-lens-2mp",
-    "qty": 15,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision Fixed Dome Outdoor Security Camera, 2.8mm Lens, 4MP",
-    "spec": "4MP",
-    "price": "R1 206",
-    "price_n": 1206,
-    "sku": "DS-2CV2141G2-IDW-2.8",
-    "handle": "hikvision-fixed-dome-outdoor-security-camera-2-8mm-lens-4mp",
-    "url": "/products/hikvision-fixed-dome-outdoor-security-camera-2-8mm-lens-4mp",
-    "qty": 11,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DS-2CV2121G2-IDW-wr-03.jpg"
-   },
-   {
     "brand": "Xiaomi",
     "title": "Xiaomi Outdoor Camera CW100 Dual",
     "spec": "Smart Home",
@@ -2743,6 +2719,18 @@
     "url": "/products/xiaomi-outdoor-camera-bw300",
     "qty": 60,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/09/BHR8303GL_wr_01.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Outdoor Camera CW300",
+    "spec": "Smart Home",
+    "price": "R1 579",
+    "price_n": 1579,
+    "sku": "BHR8097EU",
+    "handle": "xiaomi-outdoor-camera-cw300",
+    "url": "/products/xiaomi-outdoor-camera-cw300",
+    "qty": 144,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/05/BHR8097EU_wr_01.jpg"
    },
    {
     "brand": "Xiaomi",
@@ -3004,6 +2992,232 @@
    }
   ]
  },
+ "alarm": {
+  "hub4g": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - Hub White, 4G with Control Panel, 1x Sim and Ethernet Port",
+    "spec": "Support Up to 100 Devices, 50 Users & 9 Groups, 2,3, 4G Sim Cards, Bui",
+    "price": "R3 354",
+    "price_n": 3354,
+    "uid": "UT-13796DBE",
+    "pn": "1992210-259-WH1",
+    "handle": "ajax-security-hub-white-4g-with-control-panel-1x-sim-and-ethernet-port-ajax-hub-4g-w",
+    "url": "/pages/ajax-security-hub-white-4g-with-control-panel-1x-sim-and-ethernet-port-ajax-hub-4g-w",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/b3/b3ec70163620477228e336f00764fd6a97e14515.jpg",
+    "enquiry": true
+   }
+  ],
+  "hub2": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - Hub 2 4G 2 x SIM and Ethernet Port and Photo Verification Support White",
+    "spec": "Support Up to 100 Devices, 50 Users & 9 Groups, 2G, 3G, 4G Sim Cards, ",
+    "price": "R5 165",
+    "price_n": 5165,
+    "uid": "UT-D198594C",
+    "pn": "1938241-108-WH1",
+    "handle": "ajax-security-hub-2-4g-2-x-sim-and-ethernet-port-and-photo-verification-support-white",
+    "url": "/pages/ajax-security-hub-2-4g-2-x-sim-and-ethernet-port-and-photo-verification-support-white",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/70/708336638b3c933fab679ffad3dc9ea6987a9802.jpg",
+    "enquiry": true
+   }
+  ],
+  "door": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - DoorProtect Wireless magnetic opening detector white",
+    "spec": "Up to 7 years battery life, Suitable for doors and windows, Battery Po",
+    "price": "R632",
+    "price_n": 632,
+    "uid": "UT-2C3514FA",
+    "pn": "1938099-03-WH1",
+    "handle": "ajax-security-doorprotect-wireless-magnetic-opening-detector-white-ajax-dp-indr-w",
+    "url": "/pages/ajax-security-doorprotect-wireless-magnetic-opening-detector-white-ajax-dp-indr-w",
+    "qty": 9,
+    "image": "https://www.miro.co.za/storage/media/images/c1/c118d69f16ee7abee703b0e1dc965c8e90e9e3f1.jpg",
+    "enquiry": true
+   }
+  ],
+  "motion": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - MotionProtect Wireless Motion Detector Pet Immune White",
+    "spec": "Detection up to 12m, 88.5° horizontal and 80° vertical viewing, Pets I",
+    "price": "R916",
+    "price_n": 916,
+    "uid": "UT-7EA6FD4F",
+    "pn": "1938193-09-WH1",
+    "handle": "ajax-security-motionprotect-wireless-motion-detector-pet-immune-white-ajax-mp-indr-w",
+    "url": "/pages/ajax-security-motionprotect-wireless-motion-detector-pet-immune-white-ajax-mp-indr-w",
+    "qty": 9,
+    "image": "https://www.miro.co.za/storage/media/images/93/93a6bfde59250f399be3ebc6979d42ea0905275c.jpg",
+    "enquiry": true
+   }
+  ],
+  "motioncam": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - MotionCam Jeweller - White Wireless Indoor Motion Detector with Photo Camera",
+    "spec": "1 x PIR Sensor, Motion up to 12m, horizontal 88.5° & vertical 80°,Pet ",
+    "price": "R2 578",
+    "price_n": 2578,
+    "uid": "UT-440BB926",
+    "pn": "1910309-23-WH1",
+    "handle": "ajax-security-motioncam-jeweller-white-wireless-indoor-motion-detector-with-photo-camera-a",
+    "url": "/pages/ajax-security-motioncam-jeweller-white-wireless-indoor-motion-detector-with-photo-camera-a",
+    "qty": 9,
+    "image": "https://www.miro.co.za/storage/media/images/46/463df777cacf081d6bf2048efcf3a44531f8d3f5.jpg",
+    "enquiry": true
+   }
+  ],
+  "out": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - MotionProtect - White Wireless Outdoor Motion Detector with Anti-Masking & Pet Immunity",
+    "spec": "Detection up to 15m, Horizontal — 90°, 3 Adjustable Levels, Battery li",
+    "price": "R2 708",
+    "price_n": 2708,
+    "uid": "UT-CD390A9F",
+    "pn": "1938197-33-WH1",
+    "handle": "ajax-security-motionprotect-white-wireless-outdoor-motion-detector-with-anti-masking-pet-i",
+    "url": "/pages/ajax-security-motionprotect-white-wireless-outdoor-motion-detector-with-anti-masking-pet-i",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/5e/5efb64d6084269422e03acd02326a33f4a0ce99d.jpg",
+    "enquiry": true
+   }
+  ],
+  "outcam": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - MotionCam Jeweller - White Wireless Outdoor Motion Detector with Photo Verification",
+    "spec": "2x PIR Sensors, Horizontal 90° & Vertical 80° Motion, Pet Immunity, Al",
+    "price": "R4 500",
+    "price_n": 4500,
+    "uid": "UT-006975E9",
+    "pn": "1938192-84-WH1",
+    "handle": "ajax-security-motioncam-jeweller-white-wireless-outdoor-motion-detector-with-photo-verific",
+    "url": "/pages/ajax-security-motioncam-jeweller-white-wireless-outdoor-motion-detector-with-photo-verific",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/7c/7cbfddffef96550612299c23ac58ebc3bd3cb25b.jpg",
+    "enquiry": true
+   }
+  ],
+  "siren_in": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - HomeSiren Jeweller - White Indoor Compact Wireless Siren",
+    "spec": "Ajustable Volume: 80-98 dB, Opening Door Notifications, up to 5 years ",
+    "price": "R1 078",
+    "price_n": 1078,
+    "uid": "UT-484D1B19",
+    "pn": "1938111-11-WH1",
+    "handle": "ajax-security-homesiren-jeweller-white-indoor-compact-wireless-siren-ajax-hs-indr-w",
+    "url": "/pages/ajax-security-homesiren-jeweller-white-indoor-compact-wireless-siren-ajax-hs-indr-w",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/5f/5fa7a4d4d1d9c7bf85d305cae6ae1a555ebc9e86.jpg",
+    "enquiry": true
+   }
+  ],
+  "siren_out": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - StreetSiren Jeweller - Black Outdoor Wireless Siren",
+    "spec": "Ajustable Volume: 88-113 dB, IP54 Rating, up to 5 years battery life, ",
+    "price": "R2 125",
+    "price_n": 2125,
+    "uid": "UT-161022D8",
+    "pn": "1938179-07-BL1",
+    "handle": "ajax-security-streetsiren-jeweller-black-outdoor-wireless-siren",
+    "url": "/pages/ajax-security-streetsiren-jeweller-black-outdoor-wireless-siren",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/9e/9eed6637aeb4850a00a960d91d7ed4bea530fd1c.jpg",
+    "enquiry": true
+   }
+  ],
+  "fire": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - Wireless Indoor FireProtect 2 White",
+    "spec": "Dual-Spectrum Optical Sensor to prevent false alarms, Built-in Siren, ",
+    "price": "R2 056",
+    "price_n": 2056,
+    "uid": "UT-CFE650DA",
+    "pn": "1943378-137-WH1",
+    "handle": "ajax-security-wireless-indoor-fireprotect-2-white-ajax-fp-2-rb-indr-w",
+    "url": "/pages/ajax-security-wireless-indoor-fireprotect-2-white-ajax-fp-2-rb-indr-w",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/6e/6eff1b3a61fcbb09a2932123609f08f3b3ff2eb1.png",
+    "enquiry": true
+   }
+  ],
+  "leak": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - LeaksProtect - White Wireless Leak Detector",
+    "spec": "Tool-Free Installation, Notifies when water is drying, IP65, Up to 5 y",
+    "price": "R975",
+    "price_n": 975,
+    "uid": "UT-880C3C75",
+    "pn": "1938255-08-WH1",
+    "handle": "ajax-security-leaksprotect-white-wireless-leak-detector-ajax-lp-w",
+    "url": "/pages/ajax-security-leaksprotect-white-wireless-leak-detector-ajax-lp-w",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/d8/d850f0f7cfbc44326cf1d8c28d5fc85477b7a8a4.png",
+    "enquiry": true
+   }
+  ],
+  "keypad": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - Keypad Jeweller - Wireless White Indoor Keypad",
+    "spec": "Up to 2 years of battery life, Remote control via App, Panic button, T",
+    "price": "R1 746",
+    "price_n": 1746,
+    "uid": "UT-CEC17EB7",
+    "pn": "1938249-12-WH1",
+    "handle": "ajax-security-keypad-jeweller-wireless-white-indoor-keypad-ajax-kp-w",
+    "url": "/pages/ajax-security-keypad-jeweller-wireless-white-indoor-keypad-ajax-kp-w",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/17/17b96bca305d9837883d2ce9b4a6c85d283b2df3.jpg",
+    "enquiry": true
+   }
+  ],
+  "remote": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - SpaceControl Wireless Fob Remote White",
+    "spec": "Up to 5 years battery life, Four Buttons, Support Panic Button",
+    "price": "R562",
+    "price_n": 562,
+    "uid": "UT-7B9238DC",
+    "pn": "1938166-04-WH1",
+    "handle": "ajax-security-spacecontrol-wireless-fob-remote-white-ajax-sc-fob-w",
+    "url": "/pages/ajax-security-spacecontrol-wireless-fob-remote-white-ajax-sc-fob-w",
+    "qty": 9,
+    "image": "https://www.miro.co.za/storage/media/images/51/51297ace365bc94ea4e837d7dd62dc5af9592c70.jpg",
+    "enquiry": true
+   }
+  ],
+  "panic": [
+   {
+    "brand": "AJAX",
+    "title": "AJAX Security - DoubleButton Jeweller - Double White Wireless Smart Button for Panic and Control Modes",
+    "spec": "Panic & Control Modes, False alarm prevention, Up to 5 years in batter",
+    "price": "R562",
+    "price_n": 562,
+    "uid": "UT-71E073AA",
+    "pn": "1938103-79-WH1",
+    "handle": "ajax-security-doublebutton-jeweller-double-white-wireless-smart-button-for-panic-and-contr",
+    "url": "/pages/ajax-security-doublebutton-jeweller-double-white-wireless-smart-button-for-panic-and-contr",
+    "qty": 1,
+    "image": "https://www.miro.co.za/storage/media/images/8e/8ea2bab75ef0ffdf9f8adcfdcdb80b2903d3fb89.jpg",
+    "enquiry": true
+   }
+  ]
+ },
  "companions": {
   "cctv": [
    [
@@ -3239,6 +3453,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T13:02:03Z",
+ "generated": "2026-12-23T14:02:11Z",
  "v": 3
 }
