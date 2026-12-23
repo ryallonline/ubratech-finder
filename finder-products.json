@@ -307,7 +307,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 79,
+    "qty": 85,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -521,7 +521,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 79,
+    "qty": 85,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -545,7 +545,7 @@
     "sku": "PCB_SENTINEL_01",
     "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
-    "qty": 17,
+    "qty": 18,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ]
@@ -2802,31 +2802,31 @@
    "enquiry": true
   },
   {
-   "brand": "Grandstream",
-   "title": "Grandstream Enterprise WiFi 7 Indoor Access Point",
-   "spec": "3.6Gbps, Dual-band 2x2:2 MU-MIMO, 256 client devices, 2x 2.5GbE, BLE, ",
-   "price": "R2 037",
-   "price_n": 2037,
-   "uid": "UT-B21A4B32",
-   "pn": "GWN7670E",
-   "handle": "grandstream-enterprise-wifi-7-indoor-access-point-gwn7670e",
-   "url": "/pages/grandstream-enterprise-wifi-7-indoor-access-point-gwn7670e",
+   "brand": "MikroTik",
+   "title": "Mikrotik cAP AC XL Dual Band 1200Mbps Wi-Fi 5 Ceiling AP",
+   "spec": "802.11 b/g/n/ac, 6dBi (2.4GHz) 5.5dBi (5GHz), Dual chain, PoE-in 802.3",
+   "price": "R1 910",
+   "price_n": 1910,
+   "uid": "UT-A8D55F55",
+   "pn": "RBcAPGi-5acD2nD-XL",
+   "handle": "mikrotik-cap-ac-xl-dual-band-1200mbps-wi-fi-5-ceiling-ap-mt-rbcap-ac-xl",
+   "url": "/pages/mikrotik-cap-ac-xl-dual-band-1200mbps-wi-fi-5-ceiling-ap-mt-rbcap-ac-xl",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/e8/e894fd7f77bf9faefd4a76c6973e1c8ff864690d.webp",
+   "image": "https://www.miro.co.za/storage/media/images/a8/a80af4b811d2a3460f76c2a1ef2be29d697a6f24.jpg",
    "enquiry": true
   },
   {
-   "brand": "TP-Link Omada",
-   "title": "TP-Link Omada BE3600 Wi-Fi 7 Wall Plate AP",
-   "spec": "2× 2.5G Ports + 2× Gigabit Ports, 688Mbps at 2.4 GHz + 2882 Mbps at 5 ",
-   "price": "R2 550",
-   "price_n": 2550,
-   "uid": "UT-84ABEEBD",
-   "pn": "EAP725-Wall",
-   "handle": "tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
-   "url": "/pages/tp-link-omada-be3600-wi-fi-7-wall-plate-ap-eap725-w",
+   "brand": "HPE Networking Instant On",
+   "title": "HPE Networking Instant On WiFi 6 Indoor Access Point",
+   "spec": "Dual band, 802.11ax, 1774Mbps, PoE excl, GbE uplink port, 2X2:2 MU-MIM",
+   "price": "R2 522",
+   "price_n": 2522,
+   "uid": "UT-A00C11C3",
+   "pn": "R4W02A",
+   "handle": "hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
+   "url": "/pages/hpe-networking-instant-on-wifi-6-indoor-access-point-ap22",
    "qty": 9,
-   "image": "https://www.miro.co.za/storage/media/images/cb/cbd4a503e02a09fd09045dec10be508aaef8875e.webp",
+   "image": "https://www.miro.co.za/storage/media/images/f9/f90366506081287b0479ed57ac03d19f7b5dafec.webp",
    "enquiry": true
   },
   {
@@ -2963,17 +2963,17 @@
     "enquiry": true
    },
    {
-    "brand": "Grandstream",
-    "title": "Grandstream Enterprise WiFi 6 Indoor Access Point",
-    "spec": "5.40Gbps,2×2 2.4G,4×4 5G,1x GbE,1x 2,5G,PoE, 175m coverage,256 clients",
-    "price": "R2 396",
-    "price_n": 2396,
-    "uid": "UT-ACBB16B3",
-    "pn": "GWN7662",
-    "handle": "grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
-    "url": "/pages/grandstream-enterprise-wifi-6-indoor-access-point-gwn7662",
+    "brand": "TP-Link Omada",
+    "title": "TP-Link AX5400 Indoor WiFi 6 Ceiling Mount Access Point",
+    "spec": "574 Mbps at 2.4GHz + 4804 Mbps at 5 GHz, 802.3at PoE+ and DC Power(Pow",
+    "price": "R2 303",
+    "price_n": 2303,
+    "uid": "UT-00937137",
+    "pn": "EAP673",
+    "handle": "tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
+    "url": "/pages/tp-link-ax5400-indoor-wifi-6-ceiling-mount-access-point-tp-eap673",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/76/76a8c7dfc3cc9820d7fd5c0b83d965ef60141dab.png",
+    "image": "https://www.miro.co.za/storage/media/images/df/dff80ef3f94457711d867e279c07d086213597b4.webp",
     "enquiry": true
    },
    {
@@ -3227,6 +3227,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T09:03:01Z",
+ "generated": "2026-12-23T10:02:06Z",
  "v": 3
 }
