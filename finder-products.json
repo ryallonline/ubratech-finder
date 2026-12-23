@@ -144,7 +144,7 @@
     "sku": "PV14255_KRK_501",
     "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
     "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 24,
+    "qty": 23,
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
    },
    {
@@ -182,7 +182,7 @@
     "sku": "NH.U3NEA.001",
     "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
     "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
-    "qty": 30,
+    "qty": 29,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
@@ -276,28 +276,39 @@
   ],
   "mid": [
    {
-    "brand": "PCBuilder",
-    "title": "PCBUiLDER™ CUBE Ryzen 5 3500U 16GB DDR4 512GB Windows 11 Pro Mini PC",
-    "spec": "Ryzen 5 · 16GB RAM",
-    "price": "R12 813",
-    "price_n": 12813,
-    "sku": "PCB_CUBE_3500U16GB_OFFICE",
-    "handle": "pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
-    "url": "/products/pcbuilder-cube-ryzen-5-3500u-16gb-ddr4-512gb-windows-11-pro-mini-pc",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/PCB_CUBE_3500U16GB_OFFICE_PCBuilder-CUBE-Ryzen-5-3500U-16GB-DDR4-512GB-Windows-11-Pro-Mini-PC_wr_01.jpg"
+    "brand": "Dell",
+    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
+    "spec": "Performance desktop",
+    "price": "R34 054",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder CUBE Intel i5-1235U 16GB DDR4 1TB Windows 11 Home Mini PC",
-    "spec": "16GB RAM",
-    "price": "R13 796",
-    "price_n": 13796,
-    "sku": "PCB_CUBE_I516G_HOME",
-    "handle": "pcbuilder-cube-intel-i5-1235u-16gb-ddr4-1tb-windows-11-home-mini-pc",
-    "url": "/products/pcbuilder-cube-intel-i5-1235u-16gb-ddr4-1tb-windows-11-home-mini-pc",
-    "qty": 8,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/PCB_CUBE_I516G_HOME_PCBuilder-CUBE-i5-1235U-16GB-DDR4-1TB-Windows-11-Home-Mini-PC_wr_01a.jpg"
+    "title": "PCBuilder Intel i5-12400 HOME MASTER Windows 11 Desktop PC",
+    "spec": "Desktops",
+    "price": "R12 814",
+    "price_n": 12814,
+    "sku": "PCB_HOME_I516G",
+    "handle": "pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
+    "url": "/products/pcbuilder-intel-i5-12400-home-master-windows-11-desktop-pc",
+    "qty": 27,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/04/PCB_HOME_I516G_wr_01a.jpg"
+   },
+   {
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 5600GT DEFENDER Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R15 768",
+    "price_n": 15768,
+    "sku": "PCB_DEFENDER_05",
+    "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
+    "qty": 79,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -326,6 +337,17 @@
   ],
   "high": [
    {
+    "brand": "Dell",
+    "title": "Dell Pro Slim QCS1250 Desktop — Core Ultra 5 · 512GB SSD",
+    "spec": "Premium desktop",
+    "price": "R34 054",
+    "handle": "dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "url": "https://ubratech.co.za/products/dell-pro-slim-qcs1250-desktop-pc-core-ultra-5-512gb-ssd-bto105_qcs1250_emea",
+    "qty": 5,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO105_QCS1250_EMEA_default.png",
+    "sku": "BTO105_QCS1250_EMEA"
+   },
+   {
     "brand": "PCBuilder",
     "title": "PCBuilder FUSION 24″ Intel Core i5-12400 16GB DDR5 1TB Windows 11 Pro AiO Desktop PC",
     "spec": "Core i5 · 24\" screen · 16GB RAM",
@@ -351,15 +373,15 @@
    },
    {
     "brand": "Dell",
-    "title": "Dell Pro Slim QCS1250 AI Core U5-235 16GB 512GB Win 11 Pro Desktop",
+    "title": "Dell Pro Micro QCM1250 Core U5-235T 16GB 512GB Win 11 Pro Desktop",
     "spec": "16GB RAM",
-    "price": "R31 937",
-    "price_n": 31937,
-    "sku": "BTO105_QCS1250",
-    "handle": "dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
-    "url": "/products/dell-pro-slim-qcs1250-ai-core-u5-235-16gb-512gb-win-11-pro-desktop",
-    "qty": 41,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO105_QCS1250_da7d.jpg"
+    "price": "R32 211",
+    "price_n": 32211,
+    "sku": "BTO106_QCM1250",
+    "handle": "dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
+    "url": "/products/dell-pro-micro-qcm1250-core-u5-235t-16gb-512gb-win-11-pro-desktop",
+    "qty": 52,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/B/T/BTO106_QCM1250_2eba.jpg"
    },
    {
     "brand": "HP",
@@ -499,7 +521,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 76,
+    "qty": 79,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -615,16 +637,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/PA248CNV_Asus-ProArt-Display-PA248CNV-24.1-inch-WUXGA-IPS-75Hz-Monitor-Black_wr_01.jpg"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi G Pro 27i 27\" 2K 1440p Mini LED IPS Gaming Monitor (180Hz, 1ms)",
-    "spec": "27\" screen",
-    "price": "R8 570",
-    "price_n": 8570,
-    "sku": "ELA5585EU",
-    "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
-    "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
-    "qty": 26,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
+    "brand": "Dell",
+    "title": "Dell Alienware 27 QHD Monitor (210-BVWB)",
+    "spec": "Monitors And Displays",
+    "price": "R8 897",
+    "price_n": 8897,
+    "sku": "210-BVWB",
+    "handle": "dell-alienware-27-qhd-monitor-210-bvwb",
+    "url": "/products/dell-alienware-27-qhd-monitor-210-bvwb",
+    "qty": 8,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BVWB_default.jpg"
    },
    {
     "brand": "Dell",
@@ -1380,7 +1402,7 @@
     "sku": "900160",
     "handle": "port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
     "url": "/products/port-connect-usb-type-c-to-4-port-usb-a-3-0-2-0-hub",
-    "qty": 14,
+    "qty": 13,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/08/900160_Port-Connect-USB-Type-C-to-4-port-USB-A-3.0-2.0-Hub_wr_01a.jpg"
    },
    {
@@ -1866,39 +1888,39 @@
    },
    {
     "brand": "Asus",
-    "title": "ASUS Nvidia GeForce RTX 3050 Dual OC 6G Graphic Card",
+    "title": "Asus Dual Radeon RX 9060 XT 16GB GDDR6 Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R7 491",
-    "price_n": 7491,
-    "sku": "DUAL-RTX3050-O6G",
-    "handle": "asus-nvidia-geforce-rtx-3050-dual-oc-6g-graphic-card",
-    "url": "/products/asus-nvidia-geforce-rtx-3050-dual-oc-6g-graphic-card",
-    "qty": 25,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/DUAL-RTX3050-O6G_wr_01.jpg"
+    "price": "R19 542",
+    "price_n": 19542,
+    "sku": "DUAL-RX9060XT-16G",
+    "handle": "asus-dual-radeon-rx-9060-xt-16gb-gddr6-graphics-card",
+    "url": "/products/asus-dual-radeon-rx-9060-xt-16gb-gddr6-graphics-card",
+    "qty": 31,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/DUAL-RX9060XT-16G_Asus-Dual-Radeon-RX-9060-XT-16GB-GDDR6-Graphics-Card_wr_01.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 Graphics Card",
+    "brand": "ASRock",
+    "title": "ASRock AMD Radeon RX 9070 XT Steel Legend 16GB Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R21 825",
-    "price_n": 21825,
-    "sku": "PRIME-RX9070GRE-O12G",
-    "handle": "asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
-    "url": "/products/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PRIME-RX9070GRE-O12G_ASUS-Prime-Radeon-RX-9070-GRE-EVO-OC-Edition-12GB-GDDR6-Graphics-Card_wr_01a.jpg"
+    "price": "R27 081",
+    "price_n": 27081,
+    "sku": "RX9070XTSTEELLEGEND16G",
+    "handle": "asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card",
+    "url": "/products/asrock-amd-radeon-rx-9070-xt-steel-legend-16gb-graphics-card",
+    "qty": 19,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/01/ASRock_RX9070XTSTEELLEGEND16G_wr_01a.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "ASUS PRIME GeForce RTX 5080 16GB OC Edition GDDR7 Graphics Card",
+    "brand": "MSI",
+    "title": "MSI GeForce RTX 5080 VENTUS 3X OC 16G Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R43 746",
-    "price_n": 43746,
-    "sku": "PRIME-RTX5080-O16G",
-    "handle": "asus-prime-geforce-rtx-5080-16gb-oc-edition-gddr7-graphics-card",
-    "url": "/products/asus-prime-geforce-rtx-5080-16gb-oc-edition-gddr7-graphics-card",
-    "qty": 3,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/PRIME-RTX5080-O16G-WR-01.jpg"
+    "price": "R49 331",
+    "price_n": 49331,
+    "sku": "RTX5080VENTUS3XOC16GB",
+    "handle": "msi-geforce-rtx-5080-ventus-3x-oc-16g-graphics-card",
+    "url": "/products/msi-geforce-rtx-5080-ventus-3x-oc-16g-graphics-card",
+    "qty": 7,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/01/MSI_RTX5080VENTUS3XOC16GB_wr_01.jpg"
    }
   ],
   "power": [
@@ -2078,7 +2100,7 @@
     "handle": "winx-call-elite-ai-noise-cancelling-wireless-headset",
     "url": "https://ubratech.co.za/products/winx-call-elite-ai-noise-cancelling-wireless-headset",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/WX-HS114_WINX-CALL-Elite-AI-Noise-Cancelling-Wireless-Headset-Black_wr_01a.jpg",
-    "qty": 281,
+    "qty": 280,
     "sku": "WX-HS114"
    },
    {
@@ -3205,6 +3227,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T08:03:20Z",
+ "generated": "2026-12-23T09:03:01Z",
  "v": 3
 }
