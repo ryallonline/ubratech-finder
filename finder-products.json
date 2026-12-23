@@ -98,16 +98,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
-    "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "brand": "Acer",
+    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R19 013",
+    "price_n": 19013,
+    "sku": "NX.EMBEA.004",
+    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
    },
    {
     "brand": "HP",
@@ -1559,16 +1559,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
    },
    {
-    "brand": "Logitech",
-    "title": "Logitech Zone Vibe 100 Bluetooth Headset Graphite. Bluetooth 5.2… (981-001213)",
+    "brand": "HP",
+    "title": "HP POLY 5220 Stereo USB-A Wired Black Headset",
     "spec": "Headsets",
-    "price": "R1 799",
-    "price_n": 1799,
-    "sku": "981-001213",
-    "handle": "logitech-zone-vibe-100-bluetooth-headset-graphite-bluetooth-5-2-981-001213",
-    "url": "/products/logitech-zone-vibe-100-bluetooth-headset-graphite-bluetooth-5-2-981-001213",
-    "qty": 16,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001213_default.jpg"
+    "price": "R1 737",
+    "price_n": 1737,
+    "sku": "8X231AA",
+    "handle": "hp-poly-5220-stereo-usb-a-wired-black-headset",
+    "url": "/products/hp-poly-5220-stereo-usb-a-wired-black-headset",
+    "qty": 24,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/8/X/8X231AA_4dd6.png"
    },
    {
     "brand": "HP",
@@ -1878,27 +1878,27 @@
    },
    {
     "brand": "Asus",
-    "title": "ASUS Dual GeForce RTX 5060 Ti OC Edition 16GB GDDR7 Graphics Card",
+    "title": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6 Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R20 013",
-    "price_n": 20013,
-    "sku": "DUAL-RTX5060TI-O16G",
-    "handle": "asus-dual-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-graphics-card",
-    "url": "/products/asus-dual-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-graphics-card",
-    "qty": 13,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/DUAL-RTX5060TI-O16G-WR-01.jpg"
+    "price": "R21 825",
+    "price_n": 21825,
+    "sku": "PRIME-RX9070GRE-O12G",
+    "handle": "asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
+    "url": "/products/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6-graphics-card",
+    "qty": 9,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/05/PRIME-RX9070GRE-O12G_ASUS-Prime-Radeon-RX-9070-GRE-EVO-OC-Edition-12GB-GDDR6-Graphics-Card_wr_01a.jpg"
    },
    {
     "brand": "Asus",
-    "title": "ASUS UGen Intel Arc Pro B70 32GB GDDR6 Graphics Card",
+    "title": "ASUS PRIME GeForce RTX 5080 16GB OC Edition GDDR7 Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R38 163",
-    "price_n": 38163,
-    "sku": "UGEN-ARC-PRO-B70-32G",
-    "handle": "asus-ugen-intel-arc-pro-b70-32gb-gddr6-graphics-card",
-    "url": "/products/asus-ugen-intel-arc-pro-b70-32gb-gddr6-graphics-card",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/11/UGEN-ARC-PRO-B70-32G_ASUS-UGen-Intel-Arc-Pro-B70-32GB-GDDR6-Graphics-Card_wr_0.jpg"
+    "price": "R43 746",
+    "price_n": 43746,
+    "sku": "PRIME-RTX5080-O16G",
+    "handle": "asus-prime-geforce-rtx-5080-16gb-oc-edition-gddr7-graphics-card",
+    "url": "/products/asus-prime-geforce-rtx-5080-16gb-oc-edition-gddr7-graphics-card",
+    "qty": 3,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/PRIME-RTX5080-O16G-WR-01.jpg"
    }
   ],
   "power": [
@@ -2106,18 +2106,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
-    "brand": "Port",
-    "title": "Port 912001 Wired Headset",
-    "spec": "Headsets",
-    "price": "R1 349",
-    "price_n": 1349,
-    "sku": "912001",
-    "handle": "port-912001-wired-headset",
-    "url": "/products/port-912001-wired-headset",
-    "qty": 101,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
-   },
-   {
     "brand": "HP",
     "title": "Poly Sync 60 Microsoft Teams Certified Speakerphone",
     "spec": "Headsets",
@@ -2222,7 +2210,7 @@
     "handle": "logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "url": "https://ubratech.co.za/products/logitech-mk540-advanced-wireless-mouse-keyboard-combo-black-ergonomic-keyboard-with-palm-rest-ambidextrous-mouse-unifying-receiver",
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-008685_default.jpg",
-    "qty": 21,
+    "qty": 19,
     "sku": "920-008685"
    },
    {
@@ -3217,6 +3205,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T06:01:58Z",
+ "generated": "2026-12-23T07:02:52Z",
  "v": 3
 }
