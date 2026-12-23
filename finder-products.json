@@ -1569,16 +1569,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX CALL Pro 2 Mono AI Noise Cancelling Headset",
+    "brand": "HP",
+    "title": "HP Poly Mission 425 Stereo USB Wired Headset Classic.",
     "spec": "Headsets",
-    "price": "R844",
-    "price_n": 844,
-    "sku": "WX-HS113",
-    "handle": "winx-call-pro-2-mono-ai-noise-cancelling-headset",
-    "url": "/products/winx-call-pro-2-mono-ai-noise-cancelling-headset",
-    "qty": 299,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/WX-HS113_WINX-CALL-Pro-Wireless-Noise-Cancelling-Mic-Headset-Black_wr_01a.jpg"
+    "price": "R842",
+    "price_n": 842,
+    "sku": "C01B3AA",
+    "handle": "hp-poly-mission-425-stereo-usb-wired-headset-classic",
+    "url": "/products/hp-poly-mission-425-stereo-usb-wired-headset-classic",
+    "qty": 73,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
    },
    {
     "brand": "HP",
@@ -2117,27 +2117,15 @@
    },
    {
     "brand": "Redragon",
-    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
+    "title": "REDRAGON Over-Ear AURORA Gaming Headset - Black",
     "spec": "Headsets",
     "price": "R655",
     "price_n": 655,
-    "sku": "RD-H894",
-    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
-    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
-    "qty": 142,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
-   },
-   {
-    "brand": "Port",
-    "title": "Port 912001 Wired Headset",
-    "spec": "Headsets",
-    "price": "R1 349",
-    "price_n": 1349,
-    "sku": "912001",
-    "handle": "port-912001-wired-headset",
-    "url": "/products/port-912001-wired-headset",
-    "qty": 101,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
+    "sku": "RD-H376BR",
+    "handle": "redragon-over-ear-aurora-gaming-headset-black",
+    "url": "/products/redragon-over-ear-aurora-gaming-headset-black",
+    "qty": 202,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-H376BR_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2272,15 +2260,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Purple Mouse",
+    "title": "HP 400 Quiet Wireless Black Mouse",
     "spec": "Wired Mouse",
-    "price": "R368",
-    "price_n": 368,
-    "sku": "AZ7B7AA",
-    "handle": "hp-400-quiet-wireless-purple-mouse",
-    "url": "/products/hp-400-quiet-wireless-purple-mouse",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
+    "price": "R371",
+    "price_n": 371,
+    "sku": "AZ7B2AA",
+    "handle": "hp-400-quiet-wireless-black-mouse",
+    "url": "/products/hp-400-quiet-wireless-black-mouse",
+    "qty": 83,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B2AA_dac7.jpg"
    },
    {
     "brand": "Winx",
@@ -3453,6 +3441,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T16:01:51Z",
+ "generated": "2026-12-23T17:02:04Z",
  "v": 3
 }
