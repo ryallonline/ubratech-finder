@@ -2201,15 +2201,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN USB-A 3.2 Gen 1 to 2.5G Ethernet Adapter",
-    "spec": "Cables And Adapters",
+    "title": "UGreen X860 GaN 65W PD USB Type-C Fast Charger",
+    "spec": "Power Adapter",
     "price": "R385",
     "price_n": 385,
-    "sku": "CM648-25051",
-    "handle": "ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "url": "/products/ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "qty": 95,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM648-25051_UGREEN-USB-A-3.2-Gen-1-to-2.5G-Ethernet-Adapter_wr01.jpeg"
+    "sku": "X860-95437B",
+    "handle": "ugreen-x860-gan-65w-pd-usb-type-c-fast-charger",
+    "url": "/products/ugreen-x860-gan-65w-pd-usb-type-c-fast-charger",
+    "qty": 85,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/X860-95437B_UGreen-X860-GaN-65W-PD-USB-Type-C-Fast-Charger_wr_01b.jpg"
    },
    {
     "brand": "HP",
@@ -3239,6 +3239,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T11:02:26Z",
+ "generated": "2026-12-23T12:01:56Z",
  "v": 3
 }
