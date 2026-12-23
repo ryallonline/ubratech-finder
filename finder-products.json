@@ -307,7 +307,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 85,
+    "qty": 87,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -521,7 +521,7 @@
     "sku": "PCB_DEFENDER_05",
     "handle": "pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600gt-defender-windows-11-gaming-pc",
-    "qty": 85,
+    "qty": 87,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_DEFENDER_05_wr_01e.jpg"
    },
    {
@@ -545,7 +545,7 @@
     "sku": "PCB_SENTINEL_01",
     "handle": "pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
     "url": "/products/pcbuilder-ryzen-5-5600xt-sentinel-windows-11-gaming-pc",
-    "qty": 18,
+    "qty": 21,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SENTINEL_01_wr_01e.jpg"
    }
   ]
@@ -637,16 +637,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/PA248CNV_Asus-ProArt-Display-PA248CNV-24.1-inch-WUXGA-IPS-75Hz-Monitor-Black_wr_01.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 27 QHD Monitor (210-BVWB)",
-    "spec": "Monitors And Displays",
-    "price": "R8 897",
-    "price_n": 8897,
-    "sku": "210-BVWB",
-    "handle": "dell-alienware-27-qhd-monitor-210-bvwb",
-    "url": "/products/dell-alienware-27-qhd-monitor-210-bvwb",
-    "qty": 8,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BVWB_default.jpg"
+    "brand": "Xiaomi",
+    "title": "Xiaomi G Pro 27i 27\" 2K 1440p Mini LED IPS Gaming Monitor (180Hz, 1ms)",
+    "spec": "27\" screen",
+    "price": "R8 570",
+    "price_n": 8570,
+    "sku": "ELA5585EU",
+    "handle": "xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "url": "/products/xiaomi-g-pro-27i-27-2k-1440p-mini-led-ips-gaming-monitor-180hz-1ms",
+    "qty": 26,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/ELA5585EU_Xiaomi-G-Pro-27i_27-inch_2k_qhd_gaming_monitor_wr_01b.jpg"
    },
    {
     "brand": "Dell",
@@ -1277,7 +1277,7 @@
     "sku": "537P5C",
     "handle": "hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
     "url": "/products/hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
-    "qty": 43,
+    "qty": 42,
     "image": "https://s3.amazonaws.com/tarsus.co.za/537P5C_default.png"
    }
   ],
@@ -1569,16 +1569,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Poly Mission 425 Stereo USB Wired Headset Classic.",
+    "brand": "Winx",
+    "title": "WINX CALL Pro 2 Mono AI Noise Cancelling Headset",
     "spec": "Headsets",
-    "price": "R842",
-    "price_n": 842,
-    "sku": "C01B3AA",
-    "handle": "hp-poly-mission-425-stereo-usb-wired-headset-classic",
-    "url": "/products/hp-poly-mission-425-stereo-usb-wired-headset-classic",
-    "qty": 73,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
+    "price": "R844",
+    "price_n": 844,
+    "sku": "WX-HS113",
+    "handle": "winx-call-pro-2-mono-ai-noise-cancelling-headset",
+    "url": "/products/winx-call-pro-2-mono-ai-noise-cancelling-headset",
+    "qty": 299,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/06/WX-HS113_WINX-CALL-Pro-Wireless-Noise-Cancelling-Mic-Headset-Black_wr_01a.jpg"
    },
    {
     "brand": "HP",
@@ -2128,6 +2128,18 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
    },
    {
+    "brand": "Port",
+    "title": "Port 912001 Wired Headset",
+    "spec": "Headsets",
+    "price": "R1 349",
+    "price_n": 1349,
+    "sku": "912001",
+    "handle": "port-912001-wired-headset",
+    "url": "/products/port-912001-wired-headset",
+    "qty": 101,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__29__7439.png"
+   },
+   {
     "brand": "HP",
     "title": "Poly Sync 60 Microsoft Teams Certified Speakerphone",
     "spec": "Headsets",
@@ -2176,16 +2188,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN DisplayPort to HDMI Adapter – 1080P@60Hz, Male to Female Converter",
+    "brand": "PWR",
+    "title": "PWR Dedicated to 3 Headed Cable 3.8m",
     "spec": "Cables And Adapters",
-    "price": "R121",
-    "price_n": 121,
-    "sku": "MM137-40362",
-    "handle": "ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
-    "url": "/products/ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
-    "qty": 99,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm137-40632-wr-01.jpg"
+    "price": "R122",
+    "price_n": 122,
+    "sku": "PC-6D3IC13BK3.8",
+    "handle": "pwr-dedicated-to-3-headed-cable-3-8m",
+    "url": "/products/pwr-dedicated-to-3-headed-cable-3-8m",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2016/01/PC-6D3IC13BK3.8_wr_01.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2243,7 +2255,7 @@
     "handle": "logitech-c920s-pro-full-hd-usb-webcam",
     "url": "https://ubratech.co.za/products/logitech-c920s-pro-full-hd-usb-webcam",
     "image": "https://www.pinnacle.co.za/media/catalog/product/9/6/960_001252_9ebb.jpg",
-    "qty": 14,
+    "qty": 12,
     "sku": "960-001252"
    },
    {
@@ -2861,31 +2873,31 @@
  "smallbiz": {
   "router": [
    {
-    "brand": "MikroTik",
-    "title": "MikroTik 8 Gigabit 1x2.5Gbps SFP Dual Core Router",
-    "spec": "USB 3.0, 512MB RAM, Dual-Core ARM CPU, Console Port",
-    "price": "R2 338",
-    "price_n": 2338,
-    "uid": "UT-AFDA8080",
-    "pn": "L009UiGS-RM",
-    "handle": "mikrotik-8-gigabit-1x2-5gbps-sfp-dual-core-router-mt-rbl009uigs-rm",
-    "url": "/pages/mikrotik-8-gigabit-1x2-5gbps-sfp-dual-core-router-mt-rbl009uigs-rm",
+    "brand": "Ubiquiti",
+    "title": "Ubiquiti UniFi Multi-WAN Cloud Gateway Ultra",
+    "spec": "30+ UniFi Network device management, 1Gbps routing with IDS/IPS",
+    "price": "R2 468",
+    "price_n": 2468,
+    "uid": "UT-A62145E4",
+    "pn": "UCG-Ultra-EU",
+    "handle": "ubiquiti-unifi-multi-wan-cloud-gateway-ultra-ucg-ultra",
+    "url": "/pages/ubiquiti-unifi-multi-wan-cloud-gateway-ultra-ucg-ultra",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/69/691f84e6d9c91c77e2d173ef5530e172e067b27e.jpg",
+    "image": "https://www.miro.co.za/storage/media/images/dd/dd70c3f461d561d7f4c3a8a5ee957c36e988f636.png",
     "enquiry": true
    },
    {
-    "brand": "Ubiquiti",
-    "title": "Ubiquiti UniFi 4-Port Security Gateway Pro-version",
-    "spec": "4 Gbps full line rate Layer 3 forwarding, 1+ million packets per secon",
-    "price": "R3 794",
-    "price_n": 3794,
-    "uid": "UT-47FF06C6",
-    "pn": "USG-PRO-4-U",
-    "handle": "ubiquiti-unifi-4-port-security-gateway-pro-version-usg-pro-4",
-    "url": "/pages/ubiquiti-unifi-4-port-security-gateway-pro-version-usg-pro-4",
+    "brand": "MikroTik",
+    "title": "MikroTik Heavy Duty 7 Gigabit 1x2.5Gbps 1 SFP+ Router",
+    "spec": "4x 1.4GHz CPU, 1GB RAM, RouterOS L5, 802.3af/at",
+    "price": "R4 465",
+    "price_n": 4465,
+    "uid": "UT-7966E2A8",
+    "pn": "RB5009UG+S+IN",
+    "handle": "mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
+    "url": "/pages/mikrotik-heavy-duty-7-gigabit-1x2-5gbps-1-sfp-router-mt-rb5009ug-s-in",
     "qty": 9,
-    "image": "https://www.miro.co.za/storage/media/images/0d/0da769f683676ab853060991853e4900ac83e3fa.jpg",
+    "image": "https://www.miro.co.za/storage/media/images/2f/2fc9da49d325eacf2bf08db32636859405f397a5.jpg",
     "enquiry": true
    },
    {
@@ -3227,6 +3239,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T10:02:06Z",
+ "generated": "2026-12-23T11:02:26Z",
  "v": 3
 }
