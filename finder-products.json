@@ -2166,28 +2166,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN DisplayPort to HDMI Adapter – 1080P@60Hz, Male to Female Converter",
+    "brand": "PWR",
+    "title": "PWR Dedicated to 3 Headed Cable 3.8m",
     "spec": "Cables And Adapters",
-    "price": "R121",
-    "price_n": 121,
-    "sku": "MM137-40362",
-    "handle": "ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
-    "url": "/products/ugreen-displayport-to-hdmi-adapter-1080p-60hz-male-to-female-converter",
-    "qty": 99,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/02/mm137-40632-wr-01.jpg"
+    "price": "R122",
+    "price_n": 122,
+    "sku": "PC-6D3IC13BK3.8",
+    "handle": "pwr-dedicated-to-3-headed-cable-3-8m",
+    "url": "/products/pwr-dedicated-to-3-headed-cable-3-8m",
+    "qty": 114,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2016/01/PC-6D3IC13BK3.8_wr_01.jpg"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN USB-A 3.2 Gen 1 to 2.5G Ethernet Adapter",
-    "spec": "Cables And Adapters",
-    "price": "R385",
-    "price_n": 385,
-    "sku": "CM648-25051",
-    "handle": "ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "url": "/products/ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "qty": 95,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM648-25051_UGREEN-USB-A-3.2-Gen-1-to-2.5G-Ethernet-Adapter_wr01.jpeg"
+    "brand": "Port",
+    "title": "Port Eco-Responsible Universal Folio Yosemite Table Cover",
+    "spec": "Accessories",
+    "price": "R383",
+    "price_n": 383,
+    "sku": "400713",
+    "handle": "port-eco-responsible-universal-folio-yosemite-table-cover",
+    "url": "/products/port-eco-responsible-universal-folio-yosemite-table-cover",
+    "qty": 23,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/4/0/400713_9479.png"
    },
    {
     "brand": "HP",
@@ -2250,15 +2250,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Purple Mouse",
+    "title": "HP 400 Quiet Wireless Maple Mouse",
     "spec": "Wired Mouse",
     "price": "R368",
     "price_n": 368,
-    "sku": "AZ7B7AA",
-    "handle": "hp-400-quiet-wireless-purple-mouse",
-    "url": "/products/hp-400-quiet-wireless-purple-mouse",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
+    "sku": "AZ7B6AA",
+    "handle": "hp-400-quiet-wireless-maple-mouse",
+    "url": "/products/hp-400-quiet-wireless-maple-mouse",
+    "qty": 52,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B6AA_e2c9.jpg"
    },
    {
     "brand": "Winx",
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T04:01:32Z",
+ "generated": "2026-12-23T05:02:12Z",
  "v": 3
 }
