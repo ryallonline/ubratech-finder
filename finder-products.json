@@ -2017,7 +2017,7 @@
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
-    "qty": 71,
+    "qty": 70,
     "sku": "BHR9664EU"
    },
    {
@@ -2189,15 +2189,15 @@
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN NW111 RJ45 Cat6 Ethernet Network Head 100 Pack - Silver/Transparent",
+    "title": "UGREEN VG101 VGA Male to Male Cable 1.5M",
     "spec": "Cables And Adapters",
     "price": "R122",
     "price_n": 122,
-    "sku": "NW111-50248",
-    "handle": "ugreen-nw111-rj45-cat6-ethernet-network-head-100-pack-silver-transparent",
-    "url": "/products/ugreen-nw111-rj45-cat6-ethernet-network-head-100-pack-silver-transparent",
-    "qty": 53,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/NW111-50248_UGreen-NW111-RJ45-Cat6-Ethernet-Network-Head_wr_01.jpg"
+    "sku": "VG101-11630",
+    "handle": "ugreen-vg101-vga-male-to-male-cable-1-5m",
+    "url": "/products/ugreen-vg101-vga-male-to-male-cable-1-5m",
+    "qty": 172,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/VG101-11630_UGreen-VGA-Cable-1.5M_wr_01a.jpg"
    },
    {
     "brand": "Ugreen",
@@ -2283,16 +2283,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Redragon",
+    "title": "REDRAGON MECHANICAL Pollux Wired Gaming Keyboard",
     "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "price": "R737",
+    "price_n": 737,
+    "sku": "RD-K628WG-RGB",
+    "handle": "redragon-mechanical-pollux-wired-gaming-keyboard",
+    "url": "/products/redragon-mechanical-pollux-wired-gaming-keyboard",
+    "qty": 7,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-K628WG-RGB_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -3453,6 +3453,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T14:02:11Z",
+ "generated": "2026-12-23T15:01:55Z",
  "v": 3
 }
