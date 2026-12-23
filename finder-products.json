@@ -542,16 +542,16 @@
     "sku": "210-BQMZ"
    },
    {
-    "brand": "Acer",
-    "title": "Acer V206H 19.5\" HD Monitor (UM.IV6EE.024)",
-    "spec": "19.5\" screen",
-    "price": "R1 258",
-    "price_n": 1258,
-    "sku": "UM.IV6EE.024",
-    "handle": "acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "url": "/products/acer-v206h-19-5-hd-monitor-um-iv6ee-024",
-    "qty": 20,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/UM.IV6EE.024_default.jpg"
+    "brand": "LG",
+    "title": "LG Essential 20\" WSXGA TN 75Hz Monitor",
+    "spec": "20\" screen",
+    "price": "R1 456",
+    "price_n": 1456,
+    "sku": "20U401A-B.AFB",
+    "handle": "lg-essential-20-wsxga-tn-75hz-monitor",
+    "url": "/products/lg-essential-20-wsxga-tn-75hz-monitor",
+    "qty": 31,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/2/0/20U401A_B.AFB_c983.jpg"
    },
    {
     "brand": "Lenovo",
@@ -1559,16 +1559,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
    },
    {
-    "brand": "Nearity",
-    "title": "Nearity AW-EP320 Wireless Headset Microphone",
+    "brand": "Logitech",
+    "title": "Logitech Zone Vibe 100 Bluetooth Headset Graphite. Bluetooth 5.2… (981-001213)",
     "spec": "Headsets",
-    "price": "R1 573",
-    "price_n": 1573,
-    "sku": "AW-EP320",
-    "handle": "nearity-aw-ep320-wireless-headset-microphone",
-    "url": "/products/nearity-aw-ep320-wireless-headset-microphone",
-    "qty": 9,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_Design__66__4814.png"
+    "price": "R1 799",
+    "price_n": 1799,
+    "sku": "981-001213",
+    "handle": "logitech-zone-vibe-100-bluetooth-headset-graphite-bluetooth-5-2-981-001213",
+    "url": "/products/logitech-zone-vibe-100-bluetooth-headset-graphite-bluetooth-5-2-981-001213",
+    "qty": 16,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001213_default.jpg"
    },
    {
     "brand": "HP",
@@ -2261,16 +2261,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "REDRAGON MECHANICAL Pollux Wired Gaming Keyboard",
+    "brand": "Winx",
+    "title": "WINX ELITE Wireless and BT Keyboard",
     "spec": "Keyboards",
-    "price": "R737",
-    "price_n": 737,
-    "sku": "RD-K628WG-RGB",
-    "handle": "redragon-mechanical-pollux-wired-gaming-keyboard",
-    "url": "/products/redragon-mechanical-pollux-wired-gaming-keyboard",
-    "qty": 7,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-K628WG-RGB_wr_01.jpg"
+    "price": "R729",
+    "price_n": 729,
+    "sku": "WX-KB104",
+    "handle": "winx-elite-wireless-and-bt-keyboard",
+    "url": "/products/winx-elite-wireless-and-bt-keyboard",
+    "qty": 208,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
    },
    {
     "brand": "Keychron",
@@ -2314,15 +2314,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Bullet Network Camera",
+    "title": "Hikvision 4MP Fixed Mini Bullet Network Camera",
     "spec": "4MP",
-    "price": "R3 248",
-    "price_n": 3248,
-    "sku": "DS-2CD2T46G2H-2I-2.8MM",
-    "handle": "hikvision-4mp-fixed-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
-    "qty": 86,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
+    "price": "R3 003",
+    "price_n": 3003,
+    "sku": "DS-2CD2T46G2H-2I-4MM",
+    "handle": "hikvision-4mp-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-mini-bullet-network-camera",
+    "qty": 4,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_4MM_1_306c.png"
    },
    {
     "brand": "Hikvision",
@@ -2352,15 +2352,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Smart Hybrid Light with ColorVu Fixed Mini Bullet Network Camera",
     "spec": "4MP",
-    "price": "R2 895",
-    "price_n": 2895,
-    "sku": "DS-2CD2046G2H-I-2.8MM",
-    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 982,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
+    "price": "R2 839",
+    "price_n": 2839,
+    "sku": "DS-2CD2047G2H-LI-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
+    "qty": 374,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2414,15 +2414,15 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
+    "title": "Hikvision 4MP Acusense Fixed Mini Dome IP Camera",
     "spec": "4MP",
-    "price": "R3 653",
-    "price_n": 3653,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 227,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
+    "price": "R3 628",
+    "price_n": 3628,
+    "sku": "DS-2CD2546G2-IS2.8MM",
+    "handle": "hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
+    "qty": 49,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
    },
    {
     "brand": "Hikvision",
@@ -3217,6 +3217,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-22T20:01:19Z",
+ "generated": "2026-12-23T02:59:42Z",
  "v": 3
 }
