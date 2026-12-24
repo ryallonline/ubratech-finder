@@ -86,28 +86,28 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R16 369",
-    "price_n": 16369,
-    "sku": "NX.EMHEA.001",
-    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
-    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "brand": "HP",
+    "title": "HP 205R G9 15.6\" Core i3-100U 16GB 256GB Win 11 Pro Silver Notebook",
+    "spec": "Core i3 · 15.6\" screen · 16GB RAM",
+    "price": "R15 916",
+    "price_n": 15916,
+    "sku": "DF6L7ET",
+    "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
+    "url": "/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/F/DF6L7ET_4f9d.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
-    "spec": "Core Ultra 5 · 512GB SSD",
-    "price": "R19 013",
-    "price_n": 19013,
-    "sku": "NX.EMBEA.004",
-    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
-    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "brand": "Dell",
+    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "spec": "Core i5 · 512GB SSD",
+    "price": "R19 853",
+    "price_n": 19853,
+    "sku": "PV15250_RPLU_001_P8L_HOM",
+    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
    },
    {
     "brand": "HP",
@@ -136,28 +136,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_002_M_HOM_default.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 14 Essential PV14255 Laptop — 16GB · 1TB SSD (PV14255_KRK_501)",
-    "spec": "1TB SSD",
-    "price": "R29 001",
-    "price_n": 29001,
-    "sku": "PV14255_KRK_501",
-    "handle": "dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "url": "/products/dell-pro-14-essential-pv14255-laptop-16gb-pv14255_krk_501",
-    "qty": 23,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV14255_KRK_501_default.jpg"
+    "brand": "HP",
+    "title": "HP 15S 15.6\" FHD UltraSlim Core 7-150U 16GB 512GB Win 11 Home Silver Notebook",
+    "spec": "Core 7 · 15.6\" screen · 16GB RAM",
+    "price": "R28 965",
+    "price_n": 28965,
+    "sku": "D6ZS9EA",
+    "handle": "hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
+    "url": "/products/hp-15s-15-6-fhd-ultraslim-core-7-150u-16gb-512gb-win-11-home-silver-notebook",
+    "qty": 27,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/6/D6ZS9EA_cc0d.jpg"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Pro 13 Premium PA13250 Laptop — Core Ultra 7 · 16GB · 512GB SSD (BTO206_PA13250_EMEA)",
+    "brand": "Lenovo",
+    "title": "Lenovo T16 G5 PTL Laptop — Core Ultra 7 · 16GB · 512GB SSD (21WT001TZA)",
     "spec": "Core Ultra 7 · 512GB SSD",
-    "price": "R41 225",
-    "price_n": 41225,
-    "sku": "BTO206_PA13250_EMEA",
-    "handle": "dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "url": "/products/dell-pro-13-premium-pa13250-laptop-core-ultra-7-bto206_pa13250_emea",
-    "qty": 6,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/BTO206_PA13250_EMEA_default.jpg"
+    "price": "R42 185",
+    "price_n": 42185,
+    "sku": "21WT001TZA",
+    "handle": "lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "url": "/products/lenovo-t16-g5-ptl-laptop-core-ultra-7-16gb-512gb-ssd-21wt001tza",
+    "qty": 12,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/21WT001TZA_default.png"
    },
    {
     "brand": "Lenovo",
@@ -187,15 +187,15 @@
    },
    {
     "brand": "Asus",
-    "title": "Asus Zenbook 14 UX3405CA 14\" 3K OLED 120Hz Core U9-285H 16GB 1TB Win 11 Pro Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R33 998",
-    "price_n": 33998,
-    "sku": "UX3405CA-OU91610BL1X",
-    "handle": "asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
-    "url": "/products/asus-zenbook-14-ux3405ca-14-3k-oled-120hz-core-u9-285h-16gb-1tb-win-11-pro-notebook",
-    "qty": 67,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/Z/e/Zenbook_14_UX3405CA_Product_photo_3B_Ponder_Blue_03_62bf.jpg"
+    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
+    "spec": "Ryzen 7 · 512GB SSD",
+    "price": "R35 636",
+    "price_n": 35636,
+    "sku": "FA608UMI-716512G0W",
+    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "qty": 41,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
    },
    {
     "brand": "Asus",
@@ -1776,28 +1776,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/CM767-35267_UGreen-CM767-M.2-NVMe-SSD-Enclosure-10Gbps-%E2%80%93-Silver_wr_01a.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Wave Series 1TB 3D NAND SATA Internal SSD",
+    "brand": "Kingston",
+    "title": "Kingston 480GB A400 SATA3 2.5 SSD",
     "spec": "Storage",
-    "price": "R2 321",
-    "price_n": 2321,
-    "sku": "HS-SSD-WAVE-S-1024G",
-    "handle": "hiksemi-wave-series-1tb-3d-nand-sata-internal-ssd",
-    "url": "/products/hiksemi-wave-series-1tb-3d-nand-sata-internal-ssd",
-    "qty": 271,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_S_1024G__2__5b16.png"
+    "price": "R2 716",
+    "price_n": 2716,
+    "sku": "SA400S37/480G",
+    "handle": "kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
+    "url": "/products/kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
+    "qty": 49,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SA400S37/480G_default.jpg"
    },
    {
-    "brand": "Kingston",
-    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "brand": "Proline",
+    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
     "spec": "Storage",
-    "price": "R5 159",
-    "price_n": 5159,
-    "sku": "SXS1000/1000G",
-    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
-    "qty": 4,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
+    "price": "R5 344",
+    "price_n": 5344,
+    "sku": "SNV3SM3-1T0",
+    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
+    "qty": 27,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1837,23 +1837,23 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Hiker 8GB DDR5 4800MHz Desktop Memory",
+    "brand": "Patriot",
+    "title": "Patriot Signature Line 16GB DDR4 3200MHz Desktop Memory",
     "spec": "Memory",
-    "price": "R2 788",
-    "price_n": 2788,
-    "sku": "HSC508U48Z1-8G",
-    "handle": "hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
-    "url": "/products/hiksemi-hiker-8gb-ddr5-4800mhz-desktop-memory",
-    "qty": 161,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/HSC508U48Z1-8G_Hiksemi-Hiker-8GB-DDR5-4800MHz-Desktop-Memory_wr_01a.jpg"
+    "price": "R3 122",
+    "price_n": 3122,
+    "sku": "PSD416G32002",
+    "handle": "patriot-signature-line-16gb-ddr4-3200mhz-desktop-memory",
+    "url": "/products/patriot-signature-line-16gb-ddr4-3200mhz-desktop-memory",
+    "qty": 6,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/PSD416G32002_Patriot-Signature-Line-DDR4-16GB-3200MHz-Single-Rank-UDIMM-Black_wr_01.jpg"
    },
    {
     "brand": "GeIL",
     "title": "GeIL Pristine 32GB DDR4 3200MHz UDIMM Desktop Memory",
     "spec": "Memory",
-    "price": "R4 784",
-    "price_n": 4784,
+    "price": "R5 124",
+    "price_n": 5124,
     "sku": "GP432GB3200C22SC",
     "handle": "geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
     "url": "/products/geil-pristine-32gb-ddr4-3200mhz-udimm-desktop-memory",
@@ -1982,16 +1982,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/R-PF650X-HD0B-JGEU_DeepCool_PF650-X_650W_80_PLUS_Bronze_Non_wr_01.png"
    },
    {
-    "brand": "Corsair",
-    "title": "Corsair RMe Series RM1000e Fully Modular Low-Noise ATX Power Supply",
+    "brand": "Asus",
+    "title": "ASUS TUF Gaming 1000W 80 PLUS Platinum ATX 3.1 Modular Power Supply",
     "spec": "Power Supplies",
-    "price": "R3 839",
-    "price_n": 3839,
-    "sku": "CP-9020297-WW",
-    "handle": "corsair-rme-series-rm1000e-fully-modular-low-noise-atx-power-supply",
-    "url": "/products/corsair-rme-series-rm1000e-fully-modular-low-noise-atx-power-supply",
-    "qty": 5,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/CP-9020297-WW_Corsair_RMe_Series_RM1000e_Fully_Modular_wr_01.png"
+    "price": "R3 910",
+    "price_n": 3910,
+    "sku": "TUF-GAMING-1000P",
+    "handle": "asus-tuf-gaming-1000w-80-plus-platinum-atx-3-1-modular-power-supply",
+    "url": "/products/asus-tuf-gaming-1000w-80-plus-platinum-atx-3-1-modular-power-supply",
+    "qty": 6,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/TUF-GAMING-1000P_ASUS_TUF_Gaming_1000W_80_PLUS_Platinum_A_wr_01.png"
    },
    {
     "brand": "Asus",
@@ -2013,7 +2013,7 @@
     "brand": "Xiaomi",
     "title": "Xiaomi Robot Vacuum S40C",
     "spec": "App control · auto cleaning",
-    "price": "R2 790",
+    "price": "R3 765",
     "handle": "xiaomi-robot-vacuum-s40c",
     "url": "https://ubratech.co.za/products/xiaomi-robot-vacuum-s40c",
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/BHR9664EU_Xiaomi-Robot-Vacuum-S40C_wr_02a-1.jpg",
@@ -2260,27 +2260,27 @@
    },
    {
     "brand": "HP",
-    "title": "HP 400 Quiet Wireless Black Mouse",
+    "title": "HP 400 Quiet Wireless Purple Mouse",
     "spec": "Wired Mouse",
-    "price": "R371",
-    "price_n": 371,
-    "sku": "AZ7B2AA",
-    "handle": "hp-400-quiet-wireless-black-mouse",
-    "url": "/products/hp-400-quiet-wireless-black-mouse",
-    "qty": 83,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B2AA_dac7.jpg"
+    "price": "R368",
+    "price_n": 368,
+    "sku": "AZ7B7AA",
+    "handle": "hp-400-quiet-wireless-purple-mouse",
+    "url": "/products/hp-400-quiet-wireless-purple-mouse",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
-    "brand": "Winx",
-    "title": "WINX ELITE Wireless and BT Keyboard",
+    "brand": "Redragon",
+    "title": "Redragon NOVA K709 65% Wired Gasket RGB Gaming Keyboard - Black",
     "spec": "Keyboards",
-    "price": "R729",
-    "price_n": 729,
-    "sku": "WX-KB104",
-    "handle": "winx-elite-wireless-and-bt-keyboard",
-    "url": "/products/winx-elite-wireless-and-bt-keyboard",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-KB104_wr_01.jpg"
+    "price": "R743",
+    "price_n": 743,
+    "sku": "RD-K709-RGB",
+    "handle": "redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
+    "url": "/products/redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
+    "qty": 52,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-K709-RGB-WR-02.jpg"
    },
    {
     "brand": "Keychron",
@@ -3441,6 +3441,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-23T20:01:12Z",
+ "generated": "2026-12-24T02:58:29Z",
  "v": 3
 }
