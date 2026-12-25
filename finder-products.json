@@ -1234,17 +1234,6 @@
  "printers": {
   "docs": [
    {
-    "brand": "HP",
-    "title": "HP LaserJet Pro MFP 4103FDW Mono All-in-One",
-    "spec": "Laser · sharp text · low running cost",
-    "price": "R8 723",
-    "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 28,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
-    "sku": "2Z629A"
-   },
-   {
     "brand": "Canon",
     "title": "Canon PIXMA MG2541S All-in-One Printer (0727C067AA)",
     "spec": "Printers",
@@ -1269,16 +1258,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/CF413A_default.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP OfficeJet Pro 9730 Wide Format Printer. Fun All-in-One Printer (537P5C)",
+    "brand": "Canon",
+    "title": "Canon GX2040 Megatank maxify business range Wireless All-in-One Printer (6171C021AA)",
     "spec": "Printers",
-    "price": "R5 606",
-    "price_n": 5606,
-    "sku": "537P5C",
-    "handle": "hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
-    "url": "/products/hp-officejet-pro-9730-wide-format-printer-fun-all-in-one-printer-537p5c",
-    "qty": 42,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/537P5C_default.png"
+    "price": "R4 854",
+    "price_n": 4854,
+    "sku": "6171C021AA",
+    "handle": "canon-gx2040-megatank-maxify-business-range-wireless-all-in-one-printer-6171c021aa",
+    "url": "/products/canon-gx2040-megatank-maxify-business-range-wireless-all-in-one-printer-6171c021aa",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/6171C021AA_default.png"
+   },
+   {
+    "brand": "Lexmark",
+    "title": "Lexmark Light Printer (29S0215)",
+    "spec": "Printers",
+    "price": "R8 667",
+    "price_n": 8667,
+    "sku": "29S0215",
+    "handle": "lexmark-light-compact-and-fast-the-mx431adn-multifunction-29s0215",
+    "url": "/products/lexmark-light-compact-and-fast-the-mx431adn-multifunction-29s0215",
+    "qty": 23,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/29S0215_default.jpg"
    }
   ],
   "photo": [
@@ -1319,17 +1320,6 @@
    }
   ],
   "volume": [
-   {
-    "brand": "HP",
-    "title": "HP LaserJet Pro MFP 4103FDW Mono All-in-One",
-    "spec": "All-in-one · built for an office",
-    "price": "R8 723",
-    "handle": "hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "url": "https://ubratech.co.za/products/hp-laserjet-pro-mfp-4103fdw-mono-printer-40-ppm-1-10-users-mobile-print-wi-fi-50-page-auto-feeder-capacitive-2-7-touchscreen-flatbed-scanner-monthly-duty-cycle-80000-pages",
-    "qty": 28,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/2Z629A_default.jpg",
-    "sku": "2Z629A"
-   },
    {
     "brand": "HP",
     "title": "HP LaserJet Pro M501dn 5 15 Users Printer (J8H61A)",
@@ -1749,7 +1739,7 @@
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 108,
+    "qty": 110,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -5163,6 +5153,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-24T20:01:36Z",
+ "generated": "2026-12-25T02:51:05Z",
  "v": 3
 }
