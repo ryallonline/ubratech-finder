@@ -3471,16 +3471,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/11/WX-CO102_wr_01.jpg"
    },
    {
-    "brand": "Logitech",
-    "title": "Logitech MK235 Wireless Mouse & Keyboard Combo - Black.…",
-    "spec": "Wired Mouse",
-    "price": "R359",
-    "price_n": 359,
-    "sku": "920-007931",
-    "handle": "logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
-    "url": "/products/logitech-mk235-wireless-mouse-keyboard-combo-black-spill-resistant-keyboard-smooth-mouse-long-battery-life-one-usb-nano-receiver",
-    "qty": 91,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/920-007931_default.jpg"
+    "brand": "Winx",
+    "title": "WINX DO Simple Wireless Keyboard and Mouse Combo",
+    "spec": "Keyboards",
+    "price": "R371",
+    "price_n": 371,
+    "sku": "WX-CO101",
+    "handle": "winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "url": "/products/winx-do-simple-wireless-keyboard-and-mouse-combo",
+    "qty": 236,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-CO101_wr_01.jpg"
    },
    {
     "brand": "Logitech",
@@ -3495,16 +3495,16 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/920-013519_default.png"
    },
    {
-    "brand": "Winx",
-    "title": "WINX DO Business Backlit Wireless Keyboard and Mouse Combo",
+    "brand": "Xiaomi",
+    "title": "Xiaomi Wireless Keyboard and Mouse Combo",
     "spec": "Keyboards",
-    "price": "R654",
-    "price_n": 654,
-    "sku": "WX-CO104",
-    "handle": "winx-do-business-backlit-wireless-keyboard-and-mouse-combo",
-    "url": "/products/winx-do-business-backlit-wireless-keyboard-and-mouse-combo",
-    "qty": 267,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/WX-CO104_WINX-DO-Business-Backlit-Wireless-Keyboard-and-Mouse-Combo-Black_wr_01a.jpg"
+    "price": "R696",
+    "price_n": 696,
+    "sku": "BHR6100GL",
+    "handle": "xiaomi-wireless-keyboard-and-mouse-combo",
+    "url": "/products/xiaomi-wireless-keyboard-and-mouse-combo",
+    "qty": 143,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2022/07/BHR6100GL_wr_01a.jpg"
    },
    {
     "brand": "Logitech",
@@ -5129,6 +5129,6 @@
    "total": "R31 718"
   }
  ],
- "generated": "2026-12-31T07:02:24Z",
+ "generated": "2026-12-31T08:02:21Z",
  "v": 3
 }
