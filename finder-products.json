@@ -38,27 +38,27 @@
    },
    {
     "brand": "Acer",
-    "title": "Acer LITE 14 R3 5400U 8 512 14\" FHD IPS SLIM BEZEL Windows 11 Home",
-    "spec": "14\" screen",
-    "price": "R10 073",
-    "price_n": 10073,
-    "sku": "NX.DQNEA.001",
-    "handle": "acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "url": "/products/acer-lite-14-r3-5400u-8-512-14-fhd-ips-slim-bezel-windows-11-home",
-    "qty": 9,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DQNEA.001_default.jpg"
+    "title": "Acer Lite 15 R3 5400U 8 256 15.6\" FHD IPS SLIM BEZEL Windows 11 Home",
+    "spec": "15.6\" screen",
+    "price": "R9 065",
+    "price_n": 9065,
+    "sku": "NX.DZAEA.002",
+    "handle": "acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
+    "url": "/products/acer-lite-15-r3-5400u-8-256-15-6-fhd-ips-slim-bezel-windows-11-home",
+    "qty": 6,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.DZAEA.002_default.png"
    },
    {
-    "brand": "Lenovo",
-    "title": "Lenovo Ideapad Slim 3 15.6\" Ryzen-3 8GB 256GB Win 11 Home Notebook",
-    "spec": "Ryzen 3 · 15.6\" screen · 8GB RAM",
-    "price": "R12 968",
-    "price_n": 12968,
-    "sku": "82XQ020KSA",
-    "handle": "lenovo-ideapad-slim-3-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
-    "url": "/products/lenovo-ideapad-slim-3-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
-    "qty": 165,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__82__8f75.png"
+    "brand": "Asus",
+    "title": "Asus VivoBook Go 15 E1504FA 15,6\" Ryzen-3 8GB 256GB Win 11 Home Notebook",
+    "spec": "Ryzen 3 · 6\" screen · 8GB RAM",
+    "price": "R10 312",
+    "price_n": 10312,
+    "sku": "E1504FA-382B1W",
+    "handle": "asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
+    "url": "/products/asus-vivobook-go-15-e1504fa-15-6-ryzen-3-8gb-256gb-win-11-home-notebook",
+    "qty": 67,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_Go_15_E1504F_E1504G_Product_photo_1K_Mixed_Black_05_Non_Fingerprint_No_3ed0.jpg"
    }
   ],
   "mid": [
@@ -74,40 +74,40 @@
     "sku": "83GW006CZA"
    },
    {
-    "brand": "Asus",
-    "title": "Asus VivoBook 15 X1504VAP 15.6\" Core 5-120U 8GB 512GB Win 11 Home Notebook - Quiet Blue",
-    "spec": "Core 5 · 15.6\" screen · 8GB RAM",
-    "price": "R13 347",
-    "price_n": 13347,
-    "sku": "X1504VAP-I58512BL4W",
-    "handle": "asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "url": "/products/asus-vivobook-15-x1504vap-15-6-core-5-120u-8gb-512gb-win-11-home-notebook-quiet-blue",
-    "qty": 75,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/V/i/Vivobook_15_X1504VAP_Product_photo_1B_Quite_Blue_05__1__b116.jpg"
-   },
-   {
-    "brand": "HP",
-    "title": "HP 205R G9 15.6\" Core i3-100U 16GB 256GB Win 11 Pro Silver Notebook",
-    "spec": "Core i3 · 15.6\" screen · 16GB RAM",
-    "price": "R15 916",
-    "price_n": 15916,
-    "sku": "DF6L7ET",
-    "handle": "hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
-    "url": "/products/hp-250rg9-bu-ids-uma-core3-100u-250r-g9-lcd-laptop-df6l7et",
-    "qty": 99,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/F/DF6L7ET_4f9d.jpg"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell Pro 15 Essential PV15250 Laptop — Core i5 · 8GB · 512GB SSD (PV15250_RPLU_001_P8L_HOM)",
+    "brand": "Lenovo",
+    "title": "Lenovo V15 G4 IRU Laptop — Core i5 · 8GB · 512GB SSD",
     "spec": "Core i5 · 512GB SSD",
-    "price": "R19 853",
-    "price_n": 19853,
-    "sku": "PV15250_RPLU_001_P8L_HOM",
-    "handle": "dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
-    "url": "/products/dell-pro-15-essential-pv15250-laptop-core-i5-8gb-512gb-ssd-pv15250_rplu_001_p8l_hom",
+    "price": "R13 725",
+    "price_n": 13725,
+    "sku": "83GW0077ZA",
+    "handle": "lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
+    "url": "/products/lenovo-v15-g4-iru-i5-13420h-8gb-base-ddr4-512gb-ssd-m-2-2242-qlc-g4-integrated-windows-11-home-64-15-6-fhd-tn-hd-camera-wi-fi-ax-2x2-bluetooth-n-fpr-2-cell-38whr-65w-3pin-za-kb-us-eng-1-year-carry-in",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/83GW0077ZA_default.jpg"
+   },
+   {
+    "brand": "Acer",
+    "title": "Acer EXO15 71 51FL Laptop — Core Ultra 5 · 8GB · 512GB SSD (NX.EMHEA.001)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R16 369",
+    "price_n": 16369,
+    "sku": "NX.EMHEA.001",
+    "handle": "acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
+    "url": "/products/acer-exo15-71-51fl-laptop-core-ultra-5-8gb-512gb-ssd-nx-emhea-001",
     "qty": 99,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/PV15250_RPLU_001_P8L_HOM_default.jpg"
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMHEA.001_default.png"
+   },
+   {
+    "brand": "Acer",
+    "title": "Acer EXO15 51 5183 Laptop — Core Ultra 5 · 16GB · 512GB SSD (NX.EMBEA.004)",
+    "spec": "Core Ultra 5 · 512GB SSD",
+    "price": "R19 013",
+    "price_n": 19013,
+    "sku": "NX.EMBEA.004",
+    "handle": "acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "url": "/products/acer-exo15-51-5183-laptop-core-ultra-5-16gb-512gb-ssd-nx-embea-004",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/NX.EMBEA.004_default.jpg"
    },
    {
     "brand": "HP",
@@ -137,15 +137,15 @@
    },
    {
     "brand": "HP",
-    "title": "HP Probook 4 14\" Ryzen-R7 16GB 512GB Win 11 Pro Notebook",
-    "spec": "14\" screen · 16GB RAM",
-    "price": "R29 231",
-    "price_n": 29231,
-    "sku": "E40XQET",
-    "handle": "hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
-    "url": "/products/hp-probook-4-14-ryzen-r7-16gb-512gb-win-11-pro-notebook",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__77__5e45.png"
+    "title": "HP ProBook 4 Ryzen-5 14\" 16GB 512GB Win 11 Pro Notebook",
+    "spec": "Ryzen 5 · 14\" screen · 16GB RAM",
+    "price": "R30 585",
+    "price_n": 30585,
+    "sku": "E40X9ET",
+    "handle": "hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "url": "/products/hp-probook-4-ryzen-5-14-16gb-512gb-win-11-pro-notebook",
+    "qty": 38,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__2__32c0.png"
    },
    {
     "brand": "Lenovo",
@@ -186,28 +186,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
-    "brand": "Asus",
-    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
-    "spec": "Ryzen 7 · 512GB SSD",
-    "price": "R35 636",
-    "price_n": 35636,
-    "sku": "FA608UMI-716512G0W",
-    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
-    "qty": 41,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
+    "brand": "Acer",
+    "title": "Acer NITRO V 15 Gaming Laptop — Core 7 · 16GB · 512GB SSD · RTX 5060",
+    "spec": "Core 7 · 512GB SSD",
+    "price": "R32 816",
+    "price_n": 32816,
+    "sku": "NH.QZAEA.006",
+    "handle": "acer-nitro-v-15-gaming-laptop-core-7-16gb-512gb-ssd-rtx-5060",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-core-7-16gb-512gb-ssd-rtx-5060",
+    "qty": 67,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZAEA_006_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
    },
    {
-    "brand": "Asus",
-    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
-    "spec": "Ryzen 9 · 1TB SSD",
-    "price": "R50 621",
-    "price_n": 50621,
-    "sku": "G614PP-91610GR0W",
-    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
-    "qty": 7,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
+    "brand": "Dell",
+    "title": "Dell Alienware 16 Aurora 16\" RTX 5060 Core-7 32GB 1TB Win 11 Pro Notebook",
+    "spec": "Core 7 · 16\" screen · 32GB RAM",
+    "price": "R64 627",
+    "price_n": 64627,
+    "sku": "AC16250_RPLH-R_010",
+    "handle": "dell-alienware-16-aurora-16-rtx-5060-core-7-32gb-1tb-win-11-pro-notebook",
+    "url": "/products/dell-alienware-16-aurora-16-rtx-5060-core-7-32gb-1tb-win-11-pro-notebook",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/C/AC16250_RPLH_R_010_7f52.jpg"
    },
    {
     "brand": "Dell",
@@ -401,16 +401,16 @@
  "gaming": {
   "entry": [
    {
-    "brand": "NearStream",
-    "title": "NearStream All-In-One USB & XLR Dynamic Microphone for Gaming & Studio",
-    "spec": "Desktops",
-    "price": "R1 301",
-    "price_n": 1301,
-    "sku": "AW-AM10X-P",
-    "handle": "nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
-    "url": "/products/nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
-    "qty": 19,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/W/AW_AM10X_P_c8f1.jpg"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R10 842",
+    "price_n": 10842,
+    "sku": "PCB_BASE_01",
+    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "qty": 21,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -425,16 +425,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
    },
    {
-    "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
-    "spec": "Ryzen 5",
-    "price": "R22 663",
-    "price_n": 22663,
-    "sku": "PCB_SCOUT_05",
-    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
-    "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
+    "brand": "Acer",
+    "title": "Acer NITRO V 15 Gaming Laptop — Ryzen 5 · 16GB · 512GB SSD · RTX 5050",
+    "spec": "Ryzen 5 · 512GB SSD",
+    "price": "R22 668",
+    "price_n": 22668,
+    "sku": "NH.U3NEA.001",
+    "handle": "acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
+    "url": "/products/acer-nitro-v-15-gaming-laptop-ryzen-5-16gb-512gb-ssd-rtx-5050",
+    "qty": 29,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/NH.U3NEA.001_Acr-NITRO-V-15-Gaming-Laptop-15.6inch_wr001.jpg"
    },
    {
     "brand": "Acer",
@@ -463,28 +463,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/NH_QZ9EA_00P_Acer_NITRO_V_15_Gaming_Laptop_156_Intel__wr_01.png"
    },
    {
-    "brand": "Dell",
-    "title": "Dell Alienware 15 Aurora 15.3\" Core-7 16GB 512GB Win 11 Home Notebook",
-    "spec": "Core 7 · 15.3\" screen · 16GB RAM",
-    "price": "R37 955",
-    "price_n": 37955,
-    "sku": "DA15260_MASTER_CTO",
-    "handle": "dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
-    "url": "/products/dell-alienware-15-aurora-15-3-core-7-16gb-512gb-win-11-home-notebook",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/1/_/1__16__1e12.png"
+    "brand": "Asus",
+    "title": "Asus TUF Gaming A16 FA608UMI Laptop — Ryzen 7 · 8GB · 512GB SSD · RTX 5060",
+    "spec": "Ryzen 7 · 512GB SSD",
+    "price": "R38 282",
+    "price_n": 38282,
+    "sku": "FA608UMI-716512G0W",
+    "handle": "asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "url": "/products/asus-tuf-gaming-a16-fa608umi-laptop-ryzen-7-8gb-512gb-ssd-rtx-5060",
+    "qty": 41,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/A/S/ASUS_TUF__GAMING_A16_Jaeger_Grey_02_L__1__f770.jpg"
    },
    {
-    "brand": "Acer",
-    "title": "Acer Predator HELIOS NEO 16 Gaming Laptop 16″ Laptop — Core Ultra 9 · 1024GB SSD",
-    "spec": "Core Ultra 9 · 16\" screen · 1024GB SSD",
-    "price": "R50 255",
-    "price_n": 50255,
-    "sku": "NH.U42EA.005",
-    "handle": "acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
-    "url": "/products/acer-predator-helios-neo-16-gaming-laptop-16-laptop-core-ultra-9-1024gb-ssd",
-    "qty": 19,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/NH_U42EA_005_Acer_Predator_HELIOS_NEO_16_Gaming_Lapto_wr_01.png"
+    "brand": "Asus",
+    "title": "Asus ROG Strix G16 G614PP Laptop — Ryzen 9 · 16GB · 1TB SSD · RTX 5070",
+    "spec": "Ryzen 9 · 1TB SSD",
+    "price": "R54 141",
+    "price_n": 54141,
+    "sku": "G614PP-91610GR0W",
+    "handle": "asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "url": "/products/asus-rog-strix-g16-g614pp-laptop-ryzen-9-16gb-1tb-ssd-rtx-5070",
+    "qty": 7,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/0/2/02_G_New_16_L__8__d684.png"
    },
    {
     "brand": "Dell",
@@ -501,16 +501,16 @@
   ],
   "desktop": [
    {
-    "brand": "NearStream",
-    "title": "NearStream All-In-One USB & XLR Dynamic Microphone for Gaming & Studio",
-    "spec": "Desktops",
-    "price": "R1 301",
-    "price_n": 1301,
-    "sku": "AW-AM10X-P",
-    "handle": "nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
-    "url": "/products/nearstream-all-in-one-usb-xlr-dynamic-microphone-for-gaming-studio",
-    "qty": 19,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/A/W/AW_AM10X_P_c8f1.jpg"
+    "brand": "PCBuilder",
+    "title": "PCBuilder Ryzen 5 3400G BASE Windows 11 Gaming PC",
+    "spec": "Ryzen 5",
+    "price": "R10 842",
+    "price_n": 10842,
+    "sku": "PCB_BASE_01",
+    "handle": "pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-3400g-base-windows-11-gaming-pc",
+    "qty": 21,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/PCB_BASE_01_PCBuilder-Ryzen-5-3400G-BASE-Windows-11-Gaming-PC_wr_01b.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -526,15 +526,15 @@
    },
    {
     "brand": "PCBuilder",
-    "title": "PCBuilder Ryzen 5 8600G WARDEN Windows 11 Gaming PC",
+    "title": "PCBuilder Ryzen 5 5500F SCOUT Windows 11 Gaming PC",
     "spec": "Ryzen 5",
-    "price": "R17 739",
-    "price_n": 17739,
-    "sku": "PCB_WARDEN_02",
-    "handle": "pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
-    "url": "/products/pcbuilder-ryzen-5-8600g-warden-windows-11-gaming-pc",
+    "price": "R22 663",
+    "price_n": 22663,
+    "sku": "PCB_SCOUT_05",
+    "handle": "pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
+    "url": "/products/pcbuilder-ryzen-5-5500f-scout-windows-11-gaming-pc",
     "qty": 9,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/PCB_WARDEN_02_PCBuilder-Ryzen-5-8600G-WARDEN-Windows-11-Gaming-PC_wr_01a.jpg"
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/PCB_SCOUT_05_wr_01e.jpg"
    },
    {
     "brand": "PCBuilder",
@@ -625,28 +625,28 @@
     "sku": "210-BKJF"
    },
    {
+    "brand": "Dell",
+    "title": "Dell Alienware 32 QHD Monitor (210-BWQD)",
+    "spec": "Monitors And Displays",
+    "price": "R7 302",
+    "price_n": 7302,
+    "sku": "210-BWQD",
+    "handle": "dell-alienware-32-qhd-monitor-210-bwqd",
+    "url": "/products/dell-alienware-32-qhd-monitor-210-bwqd",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/210-BWQD_default.jpg"
+   },
+   {
     "brand": "Asus",
     "title": "Asus ProArt Display PA248CNV 24.1\" WUXGA IPS 75Hz Monitor",
     "spec": "24.1\" screen",
-    "price": "R7 176",
-    "price_n": 7176,
+    "price": "R8 554",
+    "price_n": 8554,
     "sku": "PA248CNV",
     "handle": "asus-proart-display-pa248cnv-24-1-wuxga-ips-75hz-monitor",
     "url": "/products/asus-proart-display-pa248cnv-24-1-wuxga-ips-75hz-monitor",
     "qty": 17,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/03/PA248CNV_Asus-ProArt-Display-PA248CNV-24.1-inch-WUXGA-IPS-75Hz-Monitor-Black_wr_01.jpg"
-   },
-   {
-    "brand": "Dell",
-    "title": "Dell S3225QS 32\" UHD Monitor",
-    "spec": "32\" screen",
-    "price": "R8 495",
-    "price_n": 8495,
-    "sku": "210-BQWP",
-    "handle": "dell-s3225qs-32-uhd-monitor",
-    "url": "/products/dell-s3225qs-32-uhd-monitor",
-    "qty": 42,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/2/1/210_BQWP__1__883d.jpg"
    },
    {
     "brand": "Dell",
@@ -814,12 +814,12 @@
     "brand": "Eaton",
     "title": "Eaton 5E 900VA GEN2 USB IEC UPS",
     "spec": "Ups And Power",
-    "price": "R1 603",
-    "price_n": 1603,
+    "price": "R1 648",
+    "price_n": 1648,
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 70,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -879,12 +879,12 @@
     "brand": "Eaton",
     "title": "Eaton 5E 900VA GEN2 USB IEC UPS",
     "spec": "Ups And Power",
-    "price": "R1 603",
-    "price_n": 1603,
+    "price": "R1 648",
+    "price_n": 1648,
     "sku": "5E900UI",
     "handle": "eaton-5e-900va-gen2-usb-iec-ups",
     "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-    "qty": 70,
+    "qty": 19,
     "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png"
    },
    {
@@ -1356,17 +1356,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/09/D11-BL_wr_01a-1.jpg",
     "qty": 149,
     "sku": "D11-BL"
-   },
-   {
-    "brand": "Bixolon",
-    "title": "Bixolon XD3-40T 4\" Direct Thermal Label Printer",
-    "spec": "Desktop 4\" labels · barcodes & shipping",
-    "price": "R3 964",
-    "handle": "bixolon-xd3-40t-4-direct-thermal-label-printer",
-    "url": "https://ubratech.co.za/products/bixolon-xd3-40t-4-direct-thermal-label-printer",
-    "image": "https://www.pinnacle.co.za/media/catalog/product/X/D/XD3_40TEK_PNC_3_ca89.png",
-    "qty": 20,
-    "sku": "XD3-40TEK/PNC"
    }
   ]
  },
@@ -1559,28 +1548,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2021/07/WX-HS104_wr_01.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP Poly Mission 425 Stereo USB Wired Headset Classic.",
+    "brand": "Redragon",
+    "title": "Redragon H889 SPECTRA PRO Over-Ear Wireless Headphones - Black",
     "spec": "Headsets",
-    "price": "R842",
-    "price_n": 842,
-    "sku": "C01B3AA",
-    "handle": "hp-poly-mission-425-stereo-usb-wired-headset-classic",
-    "url": "/products/hp-poly-mission-425-stereo-usb-wired-headset-classic",
-    "qty": 73,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/C01B3AA_default.png"
+    "price": "R824",
+    "price_n": 824,
+    "sku": "RD-H889",
+    "handle": "redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
+    "url": "/products/redragon-h889-spectra-pro-over-ear-wireless-headphones-black",
+    "qty": 117,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/02/RD-H889_Redragon-H889-SPECTRA-PRO-Over-Ear-Wireless-Headphones-Black_wr_01a.jpg"
    },
    {
-    "brand": "HP",
-    "title": "HP POLY 5220 Stereo USB-A Wired Black Headset",
+    "brand": "Logitech",
+    "title": "Logitech Headset-Zone 300-Black- BT-N/A-EMEA28i-935, dual…",
     "spec": "Headsets",
-    "price": "R1 737",
-    "price_n": 1737,
-    "sku": "8X231AA",
-    "handle": "hp-poly-5220-stereo-usb-a-wired-black-headset",
-    "url": "/products/hp-poly-5220-stereo-usb-a-wired-black-headset",
-    "qty": 24,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/8/X/8X231AA_4dd6.png"
+    "price": "R1 423",
+    "price_n": 1423,
+    "sku": "981-001407",
+    "handle": "logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
+    "url": "/products/logitech-headset-zone-300-black-bt-n-a-emea28i-935-dual",
+    "qty": 47,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/981-001407_default.png"
    },
    {
     "brand": "HP",
@@ -1603,12 +1592,24 @@
     "brand": "TP-Link",
     "title": "TP-Link 5-Port Gigabit Desktop Switch",
     "spec": "More wired ports",
-    "price": "R130",
+    "price": "R133",
     "handle": "tp-link-5-port-desktop-switch",
     "url": "https://ubratech.co.za/products/tp-link-5-port-desktop-switch",
     "qty": 39,
     "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1005D_0617.jpg",
     "sku": "TL-SF1005D"
+   },
+   {
+    "brand": "TP-Link",
+    "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
+    "spec": "16 ports",
+    "price": "R393",
+    "price_n": 393,
+    "sku": "TL-SF1016D",
+    "handle": "tp-link-16-port-unmanaged-rackmount-switch",
+    "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
+    "qty": 24,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/L/TL_SF1016D_0652.png"
    },
    {
     "brand": "Cudy",
@@ -1623,28 +1624,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/08/POE40_Cudy_4_Port_Gigabit_PoE_1x_PoE_Input_60W_wr_02.png"
    },
    {
-    "brand": "Huawei",
-    "title": "Huawei S310 24P4S 24-Ports POE Switch",
-    "spec": "Networking And Wireless",
-    "price": "R3 776",
-    "price_n": 3776,
-    "sku": "98012201",
-    "handle": "huawei-s310-24p4s-24-ports-poe-switch",
-    "url": "/products/huawei-s310-24p4s-24-ports-poe-switch",
-    "qty": 157,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/h/u/huawei_switch_s310_24p4s_24ge_ports_4ge_sfp_ports_poe_ac_power_98012201_380436__c994.png"
-   },
-   {
-    "brand": "Huawei",
-    "title": "Huawei S310-48P4S Ekit 48 Port POE Switch",
-    "spec": "48 ports",
-    "price": "R6 925",
-    "price_n": 6925,
-    "sku": "98012384",
-    "handle": "huawei-s310-48p4s-ekit-48-port-poe-switch",
-    "url": "/products/huawei-s310-48p4s-ekit-48-port-poe-switch",
-    "qty": 104,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/9/8/98012383_1_12a1.png"
+    "brand": "Hikvision",
+    "title": "Hikvision 24 Port Gigabit Smart PoE Switch 2 Gigabit Fiber Ports",
+    "spec": "24 ports",
+    "price": "R6 352",
+    "price_n": 6352,
+    "sku": "DS-3E1526P-SI-24P2F",
+    "handle": "hikvision-24-port-gigabit-smart-poe-switch-2-gigabit-fiber-ports",
+    "url": "/products/hikvision-24-port-gigabit-smart-poe-switch-2-gigabit-fiber-ports",
+    "qty": 33,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__29__830e.png"
    },
    {
     "brand": "Tenda",
@@ -1691,8 +1680,8 @@
     "brand": "TP-Link",
     "title": "TP-Link 16 Port Unmanaged Rackmount Switch",
     "spec": "16 ports",
-    "price": "R384",
-    "price_n": 384,
+    "price": "R393",
+    "price_n": 393,
     "sku": "TL-SF1016D",
     "handle": "tp-link-16-port-unmanaged-rackmount-switch",
     "url": "/products/tp-link-16-port-unmanaged-rackmount-switch",
@@ -1735,11 +1724,11 @@
     "brand": "Hiksemi",
     "title": "Hiksemi Wave 1TB PCIe Gen3 NVMe SSD",
     "spec": "M.2 2280 · big speed boost",
-    "price": "R2 899",
+    "price": "R3 298",
     "handle": "hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "url": "https://ubratech.co.za/products/hiksemi-wave-series-1tb-pcie-gen-3-nvme-2280-internal-ssd",
     "image": "https://www.pinnacle.co.za/media/catalog/product/H/S/HS_SSD_WAVE_P_1024G__3__77ee.png",
-    "qty": 110,
+    "qty": 139,
     "sku": "HS-SSD-WAVE-P-1024G"
    },
    {
@@ -1766,28 +1755,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/CM767-35267_UGreen-CM767-M.2-NVMe-SSD-Enclosure-10Gbps-%E2%80%93-Silver_wr_01a.jpg"
    },
    {
-    "brand": "Kingston",
-    "title": "Kingston 480GB A400 SATA3 2.5 SSD",
+    "brand": "MSI",
+    "title": "MSI M461 500GB M.2 2280 NVMe SSD",
     "spec": "Storage",
-    "price": "R2 716",
-    "price_n": 2716,
-    "sku": "SA400S37/480G",
-    "handle": "kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
-    "url": "/products/kingston-480gb-a400-sata3-2-5-ssd-7mm-height",
-    "qty": 49,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SA400S37/480G_default.jpg"
+    "price": "R2 229",
+    "price_n": 2229,
+    "sku": "M461M2NVME500GB",
+    "handle": "msi-m461-500gb-m-2-2280-nvme-ssd",
+    "url": "/products/msi-m461-500gb-m-2-2280-nvme-ssd",
+    "qty": 30,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/M461M2NVME500GB_MSI_M641_500GB_M2_2280_NVMe_SSD_wr_01.png"
    },
    {
-    "brand": "Proline",
-    "title": "Proline KINGSTON 1000G NV3 M.2 PCIe 4.0 NVMe SSD",
+    "brand": "Ugreen",
+    "title": "UGREEN NASync DH2300 2-Bay NAS Storage",
     "spec": "Storage",
-    "price": "R5 344",
-    "price_n": 5344,
-    "sku": "SNV3SM3-1T0",
-    "handle": "proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "url": "/products/proline-kingston-1000g-nv3-m-2-pcie-4-0-nvme-ssd",
-    "qty": 27,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/SNV3SM3/1T0_default.jpg"
+    "price": "R4 600",
+    "price_n": 4600,
+    "sku": "DH2300-95998",
+    "handle": "ugreen-nasync-dh2300-2-bay-nas-storage",
+    "url": "/products/ugreen-nasync-dh2300-2-bay-nas-storage",
+    "qty": 39,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/DH2300-95998_UGREEN_NAS_DH2300_2_BAY_1GbE_wr_01.jpg"
    },
    {
     "brand": "Hiksemi",
@@ -1827,16 +1816,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HSC308S16Z1-8G_wr_-2.jpg"
    },
    {
-    "brand": "Patriot",
-    "title": "Patriot Signature Line 16GB DDR4 3200MHz Desktop Memory",
+    "brand": "GeIL",
+    "title": "GeIL Pristine V 8GB DDR5 5600MHz AMD EXPO Desktop Memory",
     "spec": "Memory",
-    "price": "R3 122",
-    "price_n": 3122,
-    "sku": "PSD416G32002",
-    "handle": "patriot-signature-line-16gb-ddr4-3200mhz-desktop-memory",
-    "url": "/products/patriot-signature-line-16gb-ddr4-3200mhz-desktop-memory",
-    "qty": 6,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/01/PSD416G32002_Patriot-Signature-Line-DDR4-16GB-3200MHz-Single-Rank-UDIMM-Black_wr_01.jpg"
+    "price": "R2 884",
+    "price_n": 2884,
+    "sku": "GAP58GB5600C46SC",
+    "handle": "geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
+    "url": "/products/geil-pristine-v-8gb-ddr5-5600mhz-amd-expo-desktop-memory",
+    "qty": 34,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/12/GAP58GB5600C46SC_GeIL_Pristine_V_8GB_DDR5_5600MHz_AMD_EXP_wr_01.png"
    },
    {
     "brand": "GeIL",
@@ -1851,30 +1840,30 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/07/GP432GB3200C22SC_GeIL-Pristine-32GB-DDR4-3200MHz-UDIMM-Desktop-Memory_wr_01.jpg"
    },
    {
-    "brand": "Hiksemi",
-    "title": "Hiksemi Future 32GB 6400MHz 16GB X 2 UDIMM Memory Module",
+    "brand": "Kingston",
+    "title": "Kingston 32GB DDR5 5600MT/s SODIMM",
     "spec": "Memory",
-    "price": "R18 889",
-    "price_n": 18889,
-    "sku": "HSC532U64C5-16G-2",
-    "handle": "hiksemi-future-32gb-6400mhz-16gb-x-2-udimm-memory-module",
-    "url": "/products/hiksemi-future-32gb-6400mhz-16gb-x-2-udimm-memory-module",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/U/n/Untitled_design__27__b52a.png"
+    "price": "R15 482",
+    "price_n": 15482,
+    "sku": "KCP556SD8-32",
+    "handle": "kingston-32gb-ddr5-5600mt-s-sodimm",
+    "url": "/products/kingston-32gb-ddr5-5600mt-s-sodimm",
+    "qty": 9,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/KCP556SD8-32_default.jpg"
    }
   ],
   "graphics": [
    {
-    "brand": "Asus",
-    "title": "Asus GeForce GT 710 2GB GDDR5 EVO Graphics Card",
+    "brand": "MSI",
+    "title": "MSI Nvidia GeForce GT 710 2GD3H 2GB 64-BIT 4x HDMI Graphics Card",
     "spec": "Graphics Cards",
-    "price": "R1 258",
-    "price_n": 1258,
-    "sku": "GT710-SL-2GD5-BRK-EVO",
-    "handle": "asus-geforce-gt-710-2gb-gddr5-evo-graphics-card",
-    "url": "/products/asus-geforce-gt-710-2gb-gddr5-evo-graphics-card",
-    "qty": 208,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/04/ASUS_GT710-SL-2GD5-BRK-EVO_wr_01a.jpg"
+    "price": "R1 350",
+    "price_n": 1350,
+    "sku": "GT7102GD3H4HDMI",
+    "handle": "msi-nvidia-geforce-gt-710-2gd3h-2gb-64-bit-4x-hdmi-graphics-card",
+    "url": "/products/msi-nvidia-geforce-gt-710-2gd3h-2gb-64-bit-4x-hdmi-graphics-card",
+    "qty": 203,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/09/GT7102GD3H4HDMI_wr_01.jpg"
    },
    {
     "brand": "Asus",
@@ -2011,16 +2000,16 @@
     "sku": "BHR9664EU"
    },
    {
-    "brand": "Xiaomi",
-    "title": "Xiaomi Smart Scent Diffuser Refill (Rose and Lychee) 135ml",
-    "spec": "Appliances",
-    "price": "R184",
-    "price_n": 184,
-    "sku": "BHR9479GL",
-    "handle": "xiaomi-smart-scent-diffuser-refill-rose-and-lychee-135ml",
-    "url": "/products/xiaomi-smart-scent-diffuser-refill-rose-and-lychee-135ml",
-    "qty": 151,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/03/BHR9479GL_Xiaomi-Smart-Scent-Diffuser-Refill-Rose-and-Lychee_wr_01.jpg"
+    "brand": "TP-Link",
+    "title": "TP-Link TAPO RVA411 Tapo Robot Vacuum Waterproof Mat",
+    "spec": "Smart Home",
+    "price": "R72",
+    "price_n": 72,
+    "sku": "TAPO-RVA411",
+    "handle": "tp-link-tapo-rva411-tapo-robot-vacuum-waterproof-mat",
+    "url": "/products/tp-link-tapo-rva411-tapo-robot-vacuum-waterproof-mat",
+    "qty": 6,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/T/A/TAPO_RVA411_64d6.jpg"
    },
    {
     "brand": "Hikvision",
@@ -2107,15 +2096,27 @@
    },
    {
     "brand": "Redragon",
-    "title": "REDRAGON Over-Ear AURORA Gaming Headset - Black",
+    "title": "Redragon H894 TITAN Wireless Gaming Headset - Black",
     "spec": "Headsets",
     "price": "R655",
     "price_n": 655,
-    "sku": "RD-H376BR",
-    "handle": "redragon-over-ear-aurora-gaming-headset-black",
-    "url": "/products/redragon-over-ear-aurora-gaming-headset-black",
-    "qty": 202,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/02/RD-H376BR_wr_01.jpg"
+    "sku": "RD-H894",
+    "handle": "redragon-h894-titan-wireless-gaming-headset-black",
+    "url": "/products/redragon-h894-titan-wireless-gaming-headset-black",
+    "qty": 139,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-H894_Redragon_H894_TITAN_Wireless_Gaming_Head_wr_01.png"
+   },
+   {
+    "brand": "Dell",
+    "title": "Dell WH3024 Wired Headset",
+    "spec": "Headsets",
+    "price": "R1 239",
+    "price_n": 1239,
+    "sku": "520-BBDH",
+    "handle": "dell-wh3024-wired-headset",
+    "url": "/products/dell-wh3024-wired-headset",
+    "qty": 99,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/5/2/520_BBDH_a863.png"
    },
    {
     "brand": "HP",
@@ -2166,28 +2167,28 @@
     "image": "https://s3.amazonaws.com/tarsus.co.za/SHUKO-PLUG_default.png"
    },
    {
-    "brand": "Ugreen",
-    "title": "UGREEN DP131 DisplayPort 2.1 Braided Cable 1M ( 80Gbps · 16K · 60Hz ) - Black/Grey",
+    "brand": "Gizzu",
+    "title": "Gizzu 4-in-1 Type-C to HDMI/VGA/USB3.0 Hub",
     "spec": "Cables And Adapters",
-    "price": "R127",
-    "price_n": 127,
-    "sku": "DP131-55567",
-    "handle": "ugreen-dp131-displayport-2-1-braided-cable-1m-80gbps-16k-60hz-black-grey",
-    "url": "/products/ugreen-dp131-displayport-2-1-braided-cable-1m-80gbps-16k-60hz-black-grey",
-    "qty": 99,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/DP131-55567_UGreen-DP131-DisplayPort-2.1-80Gbps-16K-60Hz-1M-Braided-Cable-Black-Grey_wr_01a.jpg"
+    "price": "R120",
+    "price_n": 120,
+    "sku": "GAPCHVUPD",
+    "handle": "gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
+    "url": "/products/gizzu-4-in-1-type-c-to-hdmi-vga-usb3-0-hub",
+    "qty": 112,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/07/GAPCHVUPD_wr_01a.jpg"
    },
    {
     "brand": "Ugreen",
-    "title": "UGREEN USB-A 3.2 Gen 1 to 2.5G Ethernet Adapter",
+    "title": "UGREEN CM106 Bluetooth 5.0 Receiver RCA Adapter - Black",
     "spec": "Cables And Adapters",
-    "price": "R385",
-    "price_n": 385,
-    "sku": "CM648-25051",
-    "handle": "ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "url": "/products/ugreen-usb-a-3-2-gen-1-to-2-5g-ethernet-adapter",
-    "qty": 95,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2026/04/CM648-25051_UGREEN-USB-A-3.2-Gen-1-to-2.5G-Ethernet-Adapter_wr01.jpeg"
+    "price": "R370",
+    "price_n": 370,
+    "sku": "CM106-40759",
+    "handle": "ugreen-cm106-bluetooth-5-0-receiver-rca-adapter-black",
+    "url": "/products/ugreen-cm106-bluetooth-5-0-receiver-rca-adapter-black",
+    "qty": 63,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/09/CM106-40759_UGreen-CM106-Bluetooth-5.0-Receiver-Adapter-Black_wr_01.jpg"
    },
    {
     "brand": "HP",
@@ -2261,16 +2262,16 @@
     "image": "https://www.pinnacle.co.za/media/catalog/product/A/Z/AZ7B7AA_428e.jpg"
    },
    {
-    "brand": "Redragon",
-    "title": "Redragon NOVA K709 65% Wired Gasket RGB Gaming Keyboard - Black",
-    "spec": "Keyboards",
+    "brand": "Targus",
+    "title": "Targus Midsize Antimicrobial Wireless Keyboard and Mouse Combo Black",
+    "spec": "Wired Mouse",
     "price": "R743",
     "price_n": 743,
-    "sku": "RD-K709-RGB",
-    "handle": "redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "url": "/products/redragon-nova-k709-65-wired-gasket-rgb-gaming-keyboard-black",
-    "qty": 52,
-    "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/RD-K709-RGB-WR-02.jpg"
+    "sku": "AKM619AMUSZ",
+    "handle": "targus-midsize-antimicrobial-wireless-keyboard-and-mouse-combo-black",
+    "url": "/products/targus-midsize-antimicrobial-wireless-keyboard-and-mouse-combo-black",
+    "qty": 99,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/AKM619AMUSZ_default.jpg"
    },
    {
     "brand": "Keychron",
@@ -2302,27 +2303,27 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Smart Hybrid Light with ColorVu Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Build-In Mic Fixed Dome Network Camera",
     "spec": "4MP",
-    "price": "R2 839",
-    "price_n": 2839,
-    "sku": "DS-2CD2047G2H-LI-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 374,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
+    "price": "R1 866",
+    "price_n": 1866,
+    "sku": "DS-2CD2141G0-LIU-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-build-in-mic-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-build-in-mic-fixed-dome-network-camera",
+    "qty": 1419,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2141G0_LIU_2.8MM_606e.png"
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP Fixed Bullet Network Camera",
     "spec": "4MP",
-    "price": "R3 003",
-    "price_n": 3003,
-    "sku": "DS-2CD2T46G2H-2I-4MM",
-    "handle": "hikvision-4mp-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-mini-bullet-network-camera",
-    "qty": 4,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_4MM_1_306c.png"
+    "price": "R3 248",
+    "price_n": 3248,
+    "sku": "DS-2CD2T46G2H-2I-2.8MM",
+    "handle": "hikvision-4mp-fixed-bullet-network-camera",
+    "url": "/products/hikvision-4mp-fixed-bullet-network-camera",
+    "qty": 86,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_2I_2.8MM_1_e9e9.png"
    },
    {
     "brand": "Hikvision",
@@ -2352,15 +2353,65 @@
    },
    {
     "brand": "Hikvision",
-    "title": "Hikvision 4MP 2.8mm Smart Hybrid Light with ColorVu Fixed Mini Bullet Network Camera",
+    "title": "Hikvision 4MP 2.8mm Build-In Mic Fixed Dome Network Camera",
     "spec": "4MP",
-    "price": "R2 839",
-    "price_n": 2839,
-    "sku": "DS-2CD2047G2H-LI-2.8MM",
-    "handle": "hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "url": "/products/hikvision-4mp-2-8mm-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera",
-    "qty": 374,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2047G2H_LI_2.8MM_e360.jpg"
+    "price": "R1 866",
+    "price_n": 1866,
+    "sku": "DS-2CD2141G0-LIU-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-build-in-mic-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-build-in-mic-fixed-dome-network-camera",
+    "qty": 1419,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2141G0_LIU_2.8MM_606e.png"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 4MP Darkfighter Fiexed Bullet IP Camera",
+    "spec": "4MP",
+    "price": "R3 578",
+    "price_n": 3578,
+    "sku": "DS-2CD2T46G2H-4I-4MM",
+    "handle": "hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "url": "/products/hikvision-4mp-darkfighter-fiexed-bullet-ip-camera",
+    "qty": 163,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_4MM_1_ef81.png"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 5MP Fixed Fish Eye Camera",
+    "spec": "5MP",
+    "price": "R4 205",
+    "price_n": 4205,
+    "sku": "DS-2CD2955G0-ISU-1.05MM",
+    "handle": "hikvision-5mp-fixed-fish-eye-camera",
+    "url": "/products/hikvision-5mp-fixed-fish-eye-camera",
+    "qty": 51,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2955G0_ISU_1.05MM_3_2199.png"
+   }
+  ],
+  "ip_large": [
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 2MP Fixed Dome Network Camera",
+    "spec": "2MP",
+    "price": "R1 370",
+    "price_n": 1370,
+    "sku": "DS-2CD2121G0-LIU-4MM",
+    "handle": "hikvision-2mp-fixed-dome-network-camera",
+    "url": "/products/hikvision-2mp-fixed-dome-network-camera",
+    "qty": 555,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2121G0_LIU_4MM_1_fa41.png"
+   },
+   {
+    "brand": "Hikvision",
+    "title": "Hikvision 4MP 2.8mm Powered by Darkfighter Fixed Dome Network Camera",
+    "spec": "4MP",
+    "price": "R2 955",
+    "price_n": 2955,
+    "sku": "DS-2CD2146G2H-I-2.8MM",
+    "handle": "hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "url": "/products/hikvision-4mp-2-8mm-powered-by-darkfighter-fixed-dome-network-camera",
+    "qty": 152,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2146G2H_I_2.8MM_8f84.png"
    },
    {
     "brand": "Hikvision",
@@ -2373,56 +2424,6 @@
     "url": "/products/hikvision-4mp-acusense-fixed-mini-dome-ip-camera",
     "qty": 49,
     "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2546G2_IS2.8MM__1__a2ef.png"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 4MP Smart-Hybrid Light with ColorVu Motorized Varifocal Bullet IP Camera",
-    "spec": "4MP",
-    "price": "R4 911",
-    "price_n": 4911,
-    "sku": "DS-2CD2647G3-LIZSY-2.8-12MM",
-    "handle": "hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "url": "/products/hikvision-4mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-ip-camera",
-    "qty": 45,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2647G3_LIZSY_2.8_12MM_b442.jpg"
-   }
-  ],
-  "ip_large": [
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 2MP IR and White Light Mini PT Network IP Camera",
-    "spec": "2MP",
-    "price": "R871",
-    "price_n": 871,
-    "sku": "DS-2DE2C200MWG-E",
-    "handle": "hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "url": "/products/hikvision-2mp-irandwhite-light-mini-ptz-network-ip-camera",
-    "qty": 63,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2DE2C200MWG_E_1_44a7.png"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 4MP Fixed Minin Bullet Network Camera",
-    "spec": "4MP",
-    "price": "R2 895",
-    "price_n": 2895,
-    "sku": "DS-2CD2046G2H-I-2.8MM",
-    "handle": "hikvision-4mp-fixed-minin-bullet-network-camera",
-    "url": "/products/hikvision-4mp-fixed-minin-bullet-network-camera",
-    "qty": 982,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2046G2H_I_2.8MM_1_1e43.png"
-   },
-   {
-    "brand": "Hikvision",
-    "title": "Hikvision 4MP Acusense Bullet Camera",
-    "spec": "4MP",
-    "price": "R3 653",
-    "price_n": 3653,
-    "sku": "DS-2CD2T46G2H-4I-2.8MM",
-    "handle": "hikvision-4mp-acusense-bullet-camera",
-    "url": "/products/hikvision-4mp-acusense-bullet-camera",
-    "qty": 227,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/D/S/DS_2CD2T46G2H_4I_2.8MM_9cd8.png"
    },
    {
     "brand": "Hikvision",
@@ -2601,6 +2602,18 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08NBGL_Xiaomi-C201-Smart-Camera_03.jpeg"
    },
    {
+    "brand": "TP-Link",
+    "title": "TP-Link 4MP 4mm Full Colour Turret Wi-Fi Camera",
+    "spec": "4MP",
+    "price": "R896",
+    "price_n": 896,
+    "sku": "VIGI-C440-W-4MM",
+    "handle": "tp-link-4mp-4mm-full-colour-turret-wi-fi-camera",
+    "url": "/products/tp-link-4mp-4mm-full-colour-turret-wi-fi-camera",
+    "qty": 5,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/V/I/VIGI_C440_W_4MM_e1e8.png"
+   },
+   {
     "brand": "Xiaomi",
     "title": "Xiaomi Smart C302 2K Indoor Wi-Fi Security Camera-White",
     "spec": "Smart Home",
@@ -2611,18 +2624,6 @@
     "url": "/products/xiaomi-smart-c302-2k-indoor-wi-fi-security-camera-white",
     "qty": 117,
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR08SVGL_Xiaomi-Smart-C302-2K-Indoor-Wi-Fi-Security-Camera_wr_01a.jpg"
-   },
-   {
-    "brand": "TP-Link",
-    "title": "TP-Link 4MP 4mm Full Colour Turret Wi-Fi Camera",
-    "spec": "4MP",
-    "price": "R1 028",
-    "price_n": 1028,
-    "sku": "VIGI-C440-W-4MM",
-    "handle": "tp-link-4mp-4mm-full-colour-turret-wi-fi-camera",
-    "url": "/products/tp-link-4mp-4mm-full-colour-turret-wi-fi-camera",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/V/I/VIGI_C440_W_4MM_e1e8.png"
    },
    {
     "brand": "Xiaomi",
@@ -2723,32 +2724,7 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/11/BHR9402EU_Xiaomi-CW500-Dual-Outdoor-Camera_07.jpeg"
    }
   ],
-  "wifi_card": [
-   {
-    "brand": "SanDisk",
-    "title": "Sandisk High Endurance 64GB Class 3 MicroSDXC Card with Adapter",
-    "spec": "Storage",
-    "price": "R451",
-    "price_n": 451,
-    "sku": "SDSQQNR-064G-GN6IA",
-    "handle": "sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "url": "/products/sandisk-high-endurance-64gb-class-3-microsdxc-card-with-adapter",
-    "qty": 5,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_064G_GN6IA_7411.jpg"
-   },
-   {
-    "brand": "SanDisk",
-    "title": "Sandisk High Endurance 128GB Class 3 MicroSDXC Card with Adapter",
-    "spec": "Storage",
-    "price": "R632",
-    "price_n": 632,
-    "sku": "SDSQQNR-128G-GN6IA",
-    "handle": "sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "url": "/products/sandisk-high-endurance-128gb-class-3-microsdxc-card-with-adapter",
-    "qty": 23,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/D/SDSQQNR_128G_GN6IA_0eee.png"
-   }
-  ]
+  "wifi_card": []
  },
  "wifi_ap": [
   {
@@ -3281,7 +3257,7 @@
     "sku": "RD-K617-RGB",
     "handle": "redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
     "url": "/products/redragon-k617-fizz-60-wired-rgb-gaming-keyboard-black",
-    "qty": 97,
+    "qty": 96,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/12/K617-RGB-WR-01.jpg"
    },
    {
@@ -3317,7 +3293,7 @@
     "sku": "RD-K668WBO-WL",
     "handle": "redragon-trundle-rgb-wireless-mechanical-keyboard-white",
     "url": "/products/redragon-trundle-rgb-wireless-mechanical-keyboard-white",
-    "qty": 110,
+    "qty": 109,
     "image": "https://www.syntech.co.za/wp-content/uploads/2026/10/RD-K668WBO-WL_Redragon_TRUNDLE_RGB_Wireless_Mechanical_wr_01.png"
    },
    {
@@ -3379,7 +3355,7 @@
     "sku": "RD-M690-PRO",
     "handle": "redragon-mirage-pro-8000dpi-rgb-wireless-gaming-mouse-black",
     "url": "/products/redragon-mirage-pro-8000dpi-rgb-wireless-gaming-mouse-black",
-    "qty": 54,
+    "qty": 52,
     "image": "https://www.syntech.co.za/wp-content/uploads/2022/11/RD-M690-PRO_wr_01.jpg"
    },
    {
@@ -3484,15 +3460,15 @@
    },
    {
     "brand": "Logitech",
-    "title": "Logitech MK250 Compact Bluetooth Wireless Combo with compact… (920-013519)",
+    "title": "Logitech MK345 Wireless Keyboard and Mouse Combo with Palm Rest.…",
     "spec": "Wired Mouse",
-    "price": "R439",
-    "price_n": 439,
-    "sku": "920-013519",
-    "handle": "logitech-mk250-compact-bluetooth-wireless-combo-with-compact-920-013519",
-    "url": "/products/logitech-mk250-compact-bluetooth-wireless-combo-with-compact-920-013519",
-    "qty": 46,
-    "image": "https://s3.amazonaws.com/tarsus.co.za/920-013519_default.png"
+    "price": "R523",
+    "price_n": 523,
+    "sku": "920-006489",
+    "handle": "logitech-mk345-wireless-keyboard-and-mouse-combo-with-palm-rest-keyboard-with-palm-rest-right-hand-mouse-spill-resistant-long-battery-life",
+    "url": "/products/logitech-mk345-wireless-keyboard-and-mouse-combo-with-palm-rest-keyboard-with-palm-rest-right-hand-mouse-spill-resistant-long-battery-life",
+    "qty": 98,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/920-006489_default.png"
    },
    {
     "brand": "Xiaomi",
@@ -3705,16 +3681,28 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL512GPEC_Patriot-Transporter-Lite-512GB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "Seagate",
-    "title": "LaCie Rugged 2TB USB-C Portable HDD",
-    "spec": "External Hdd",
-    "price": "R3 745",
-    "price_n": 3745,
-    "sku": "STFR2000800",
-    "handle": "lacie-rugged-2tb-usb-c-portable-hdd",
-    "url": "/products/lacie-rugged-2tb-usb-c-portable-hdd",
-    "qty": 48,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/T/STFR2000800_39e6.jpg"
+    "brand": "Hiksemi",
+    "title": "HIKSEMI T100 Pocket Series 1TB USB 3.0 Portable SSD",
+    "spec": "Storage",
+    "price": "R3 695",
+    "price_n": 3695,
+    "sku": "HS-ESSD-T100-1024G",
+    "handle": "hiksemi-t100-pocket-series-1tb-usb-3-0-portable-ssd",
+    "url": "/products/hiksemi-t100-pocket-series-1tb-usb-3-0-portable-ssd",
+    "qty": 156,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2024/08/HS-ESSD-T100-1024G_wr_-1.jpg"
+   },
+   {
+    "brand": "Patriot",
+    "title": "Patriot PDP31 1TB Type-C Portable SSD - Red / Black",
+    "spec": "Storage",
+    "price": "R4 213",
+    "price_n": 4213,
+    "sku": "PDP311TB23UCK",
+    "handle": "patriot-pdp31-1tb-type-c-portable-ssd-red-black",
+    "url": "/products/patriot-pdp31-1tb-type-c-portable-ssd-red-black",
+    "qty": 4,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2025/05/PDP311TB23UCK_Patriot-PDP31-1TB-Type-C-Portable-SSD-Red-Black_wr_03.jpg"
    },
    {
     "brand": "Patriot",
@@ -3729,28 +3717,16 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/PTPL1TBPEC_Patriot-Transporter-Lite-1TB-USB3.2-Type-C-External-Portable-SSD_wr_01.jpg"
    },
    {
-    "brand": "Seagate",
-    "title": "LaCie Rugged 5TB USB-C Portable HDD",
-    "spec": "External Hdd",
-    "price": "R5 898",
-    "price_n": 5898,
-    "sku": "STFR5000800",
-    "handle": "lacie-rugged-5tb-usb-c-portable-hdd",
-    "url": "/products/lacie-rugged-5tb-usb-c-portable-hdd",
-    "qty": 20,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/s/t/stfr5000800.jpg"
-   },
-   {
-    "brand": "Seagate",
-    "title": "Seagate Expansion 10TB USB-A External Desktop HDD",
-    "spec": "External Hdd",
-    "price": "R6 755",
-    "price_n": 6755,
-    "sku": "STKP10000400",
-    "handle": "seagate-expansion-10tb-usb-a-external-desktop-hdd",
-    "url": "/products/seagate-expansion-10tb-usb-a-external-desktop-hdd",
-    "qty": 21,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/S/T/STKP10000400_faed.jpg"
+    "brand": "Kingston",
+    "title": "Kingston 1TB XS1000 External USB 3.2 Gen 2 Portable Solid State Drive",
+    "spec": "Storage",
+    "price": "R5 159",
+    "price_n": 5159,
+    "sku": "SXS1000/1000G",
+    "handle": "kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "url": "/products/kingston-1tb-xs1000-external-usb-3-2-gen-2-portable-solid-state-drive",
+    "qty": 4,
+    "image": "https://s3.amazonaws.com/tarsus.co.za/SXS1000/1000G_default.jpg"
    }
   ],
   "software": [
@@ -3777,30 +3753,6 @@
     "url": "/products/microsoft-365-family-fpp-medialess-1-year-subscription",
     "qty": 141,
     "image": "https://www.pinnacle.co.za/media/catalog/product/E/P/EP2_36885_07af.jpg"
-   },
-   {
-    "brand": "Microsoft",
-    "title": "Microsoft Office 2024 Home FPP Lifetime License",
-    "spec": "Software",
-    "price": "R2 416",
-    "price_n": 2416,
-    "sku": "EP2-06816",
-    "handle": "microsoft-office-2024-home-fpp-lifetime-license",
-    "url": "/products/microsoft-office-2024-home-fpp-lifetime-license",
-    "qty": 49,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/E/P/EP2_06816_0da1.png"
-   },
-   {
-    "brand": "Microsoft",
-    "title": "Microsoft Office 2024 Home & Business FPP Lifetime License",
-    "spec": "Software",
-    "price": "R5 275",
-    "price_n": 5275,
-    "sku": "EP2-06635",
-    "handle": "microsoft-office-2024-home-business-fpp-lifetime-license",
-    "url": "/products/microsoft-office-2024-home-business-fpp-lifetime-license",
-    "qty": 23,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/e/p/ep2_06602_office_software_52909950337391_951d.png"
    }
   ],
   "projector": [
@@ -4187,18 +4139,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/10/BHR9041GL_Xiaomi-Smart-Temperature-and-Humidity-Monitor-3-White_wr_01a.jpg"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link TAPO 2-Gang- 1-Way Smart Light Switch",
-    "spec": "Lighting",
-    "price": "R368",
-    "price_n": 368,
-    "sku": "TAPO-S220",
-    "handle": "tp-link-tapo-2-gang-1-way-smart-light-switch",
-    "url": "/products/tp-link-tapo-2-gang-1-way-smart-light-switch",
-    "qty": 6,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/T/A/TAPO_S220_9812.jpg"
-   },
-   {
     "brand": "Xiaomi",
     "title": "Xiaomi Motion Sensor 2S",
     "spec": "Smart Home",
@@ -4209,6 +4149,18 @@
     "url": "/products/xiaomi-motion-sensor-2s",
     "qty": 186,
     "image": "https://www.syntech.co.za/wp-content/uploads/2024/10/BHR8995GL_wr_01b.jpg"
+   },
+   {
+    "brand": "Xiaomi",
+    "title": "Xiaomi Window and Door Sensor 2",
+    "spec": "Smart Home",
+    "price": "R369",
+    "price_n": 369,
+    "sku": "BHR5154GL",
+    "handle": "xiaomi-window-and-door-sensor-2",
+    "url": "/products/xiaomi-window-and-door-sensor-2",
+    "qty": 107,
+    "image": "https://www.syntech.co.za/wp-content/uploads/2021/11/BHR5154GL_wr_01.jpg"
    },
    {
     "brand": "TP-Link",
@@ -4563,18 +4515,6 @@
     "image": "https://www.syntech.co.za/wp-content/uploads/2025/12/RE1500_AX1500-Mesh-Wi-fi-6-Extender_03.jpeg"
    },
    {
-    "brand": "TP-Link",
-    "title": "TP-Link AC1750 Wall Plugged Range Extender",
-    "spec": "Networking And Wireless",
-    "price": "R883",
-    "price_n": 883,
-    "sku": "RE450",
-    "handle": "tp-link-ac1750-wall-plugged-range-extender",
-    "url": "/products/tp-link-ac1750-wall-plugged-range-extender",
-    "qty": 3,
-    "image": "https://www.pinnacle.co.za/media/catalog/product/R/E/RE450_6751.png"
-   },
-   {
     "brand": "Cudy",
     "title": "Cudy AX3000 WiFi Range Extender · Wall Plug",
     "spec": "Networking And Wireless",
@@ -4585,6 +4525,18 @@
     "url": "/products/cudy-ax3000-wifi-range-extender-wall-plug",
     "qty": 73,
     "image": "https://www.syntech.co.za/wp-content/uploads/2023/08/RE3000_wr_01a.jpg"
+   },
+   {
+    "brand": "TP-Link",
+    "title": "TP-Link AC1750 Wall Plugged Range Extender",
+    "spec": "Networking And Wireless",
+    "price": "R902",
+    "price_n": 902,
+    "sku": "RE450",
+    "handle": "tp-link-ac1750-wall-plugged-range-extender",
+    "url": "/products/tp-link-ac1750-wall-plugged-range-extender",
+    "qty": 3,
+    "image": "https://www.pinnacle.co.za/media/catalog/product/R/E/RE450_6751.png"
    },
    {
     "brand": "Cudy",
@@ -5113,22 +5065,22 @@
      "brand": "Eaton",
      "title": "Eaton 5E 900VA UPS",
      "spec": "Ups And Power",
-     "price": "R1 603",
-     "price_n": 1603,
+     "price": "R1 648",
+     "price_n": 1648,
      "sku": "5E900UI",
      "handle": "eaton-5e-900va-gen2-usb-iec-ups",
      "url": "/products/eaton-5e-900va-gen2-usb-iec-ups",
-     "qty": 70,
+     "qty": 19,
      "image": "https://www.pinnacle.co.za/media/catalog/product/5/E/5E900UI_761f.png",
      "role": "Backup power",
      "note": "Covers short power cuts. Not sized for load shedding",
      "kit_qty": 1
     }
    ],
-   "total_n": 31718,
-   "total": "R31 718"
+   "total_n": 31763,
+   "total": "R31 763"
   }
  ],
- "generated": "2026-12-31T20:01:18Z",
+ "generated": "2027-01-02T07:28:25Z",
  "v": 3
 }
